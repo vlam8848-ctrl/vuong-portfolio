@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vương Studio — Stitch AI Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./stitch.css" />
+</head>
+<body>
+  <!-- ==================== TOP UTILITY HEADER ==================== -->
+  <header class="st-topbar">
+    <a href="#top" class="st-brand">
+      <img src="./assets/icon-stitch.png" alt="Stitch Logo" />
+      <span>Vương Stitch</span>
+      <span class="st-tag">PORTFOLIO</span>
+    </a>
+
+    <nav class="st-utils" aria-label="Điều hướng Stitch Studio">
+      <a href="#about" class="st-util-btn">📄 Hồ sơ</a>
+      <a href="#works" class="st-util-btn">🎨 Dự án</a>
+      <a href="#tools" class="st-util-btn">🧩 Công cụ 3D</a>
+      <button type="button" class="st-util-btn st-dot-wrap" id="stThemeHeaderBtn" title="Đổi giao diện Sáng / Tối">🌓 Theme</button>
+      <a href="./index.html" class="st-util-btn is-pill">✨ Dreamland 3D ↗</a>
+      <a href="#contact" class="st-avatar" title="Lâm Quốc Vương — 0949 461 106">
+        <img src="./assets/designer-portrait.png" alt="Lâm Quốc Vương" />
+      </a>
+    </nav>
+  </header>
+
+  <main class="st-main" id="top">
+    <!-- ==================== 1. STITCH HERO & AI PROMPT COMPOSER ==================== -->
+    <section class="st-hero">
+      <a href="#works" class="st-announce">
+        <span class="st-new-badge">NEW</span>
+        <span>Lâm Quốc Vương · Graphic, Multimedia &amp; AI Creative Designer</span>
+        <span style="color:var(--muted)">03 Years Exp →</span>
+      </a>
+
+      <h1 class="st-hero-title">Welcome to Vương Studio..</h1>
+      <p class="st-hero-sub">CREATIVE THINKING • VISUAL DESIGN • AI TECHNOLOGY — DESIGN WITH PURPOSE. CREATE WITH PASSION.</p>
+
+      <!-- Quick Start Action Chips -->
+      <div class="st-chips">
+        <button type="button" class="st-chip" data-prompt="Thiết kế banner quảng cáo sản phẩm công nghệ ASUS ProArt">+ Banner Quảng cáo</button>
+        <button type="button" class="st-chip" data-prompt="Concept chiến dịch Black Friday và Giáng Sinh bùng nổ">+ Chiến dịch Marketing</button>
+        <button type="button" class="st-chip" data-prompt="Sản xuất video quảng cáo TVC, Motion Graphics và TikTok">+ Video &amp; Motion</button>
+        <button type="button" class="st-chip" data-prompt="Ứng dụng AI tạo ảnh, video và tự động hóa quy trình thiết kế">+ AI Creative Projects</button>
+      </div>
+
+      <!-- Central Stitch AI Prompt Composer -->
+      <div class="st-composer">
+        <textarea
+          id="stPromptInput"
+          placeholder="Bạn muốn tìm hiểu hoặc đặt thiết kế gì từ Vương? (VD: Banner công nghệ, Chiến dịch Black Friday, Video AI...)"
+        ></textarea>
+        <div class="st-comp-bar">
+          <div class="st-comp-left">
+            <button type="button" class="st-icon-btn" id="stSampleBtn" title="Điền gợi ý nhanh">+</button>
+            <div class="st-seg" role="tablist" aria-label="Lọc nhóm dự án">
+              <button type="button" class="is-on" data-filter="all">Tất cả</button>
+              <button type="button" data-filter="graphic">Graphic &amp; Web</button>
+              <button type="button" data-filter="video-ai">Video &amp; AI</button>
+            </div>
+            <button type="button" class="st-icon-btn" id="stPaletteBtn" title="Đổi nền Sáng / Tối">🎨</button>
+            <span class="st-mode-pill">✨ 03 Years Experience</span>
+          </div>
+          <div class="st-comp-right">
+            <a href="#contact" class="st-icon-btn" title="Liên hệ trực tiếp">✉</a>
+            <button type="button" class="st-submit" id="stSubmitBtn" title="Tìm dự án phù hợp">↑</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic AI Studio Suggestion Response -->
+      <div class="st-ai-reply" id="stAiReply" hidden>
+        <div class="st-ai-reply-text">
+          <b id="stAiMatchTitle">✨ Gợi ý từ Vương Studio</b>
+          <p id="stAiMatchDesc"></p>
+        </div>
+        <button type="button" class="st-btn-primary" id="stAiOpenCase">Xem chi tiết →</button>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT ME + RECENT PROJECTS ==================== -->
+    <section class="st-workspace-row" id="about">
+      <article class="st-card">
+        <div class="st-card-head">
+          <h2>01. About Me · Giới thiệu</h2>
+          <small>Thủ Đức, TP. HCM</small>
+        </div>
+        <div class="st-about-flex">
+          <div class="st-portrait-box">
+            <img src="./assets/designer-portrait.png" alt="Lâm Quốc Vương" />
+          </div>
+          <div class="st-about-copy">
+            <h3>LÂM QUỐC VƯƠNG</h3>
+            <p>
+              Graphic Designer với 3 năm kinh nghiệm thiết kế đồ họa, truyền thông đa phương tiện và sáng tạo nội dung số. Chủ động nghiên cứu &amp; ứng dụng AI vào quy trình sáng tạo để tối ưu hiệu suất và chất lượng.
+            </p>
+          </div>
+        </div>
+        <div class="st-pill-row">
+          <span class="st-mini-pill">💡 Creative Thinking</span>
+          <span class="st-mini-pill">👁️ Visual Communication</span>
+          <span class="st-mini-pill">🧩 Problem Solving</span>
+          <span class="st-mini-pill">🚀 Tech Adaptability</span>
+          <span class="st-mini-pill">⏱️ Time Management</span>
+          <span class="st-mini-pill">🤝 Teamwork</span>
+          <span class="st-mini-pill">📚 Continuous Learning</span>
+        </div>
+      </article>
+
+      <article class="st-card">
+        <div class="st-card-head">
+          <h2>Recent Projects · Danh mục nhanh</h2>
+          <small>07 hạng mục thực tế</small>
+        </div>
+        <div class="st-recent-list" id="stRecentList"></div>
+      </article>
+    </section>
+
+    <!-- ==================== 3. SELECTED WORKS ("Need inspiration?") ==================== -->
+    <section class="st-section" id="works">
+      <div class="st-sec-head">
+        <h2>05. Selected Works · Need inspiration?</h2>
+        <div class="st-comp-right">
+          <button type="button" class="st-icon-btn" id="stPrevWork" aria-label="Dự án trước">‹</button>
+          <button type="button" class="st-icon-btn" id="stNextWork" aria-label="Dự án sau">›</button>
+        </div>
+      </div>
+      <div class="st-works-grid" id="stWorksGrid"></div>
+    </section>
+
+    <!-- ==================== 4. 03. SOFTWARE & AI 3D ECOSYSTEM ==================== -->
+    <section class="st-section" id="tools">
+      <div class="st-sec-head">
+        <h2>03. Software Skills · 3D &amp; AI Ecosystem</h2>
+        <span style="font-size:13px;color:var(--muted)">Graphic · Video · AI Technology</span>
+      </div>
+      <div class="st-tools-grid" id="stToolsGrid"></div>
+    </section>
+
+    <!-- ==================== 5. 02. EXPERTISE & 04. EXPERIENCE ==================== -->
+    <section class="st-section" id="expertise">
+      <div class="st-sec-head">
+        <h2>02. My Expertise &amp; 04. Work Experience</h2>
+        <span style="font-size:13px;color:var(--muted)">3 Years of Professional Experience</span>
+      </div>
+
+      <div class="st-cols-3">
+        <article class="st-card">
+          <div class="st-card-head">
+            <h2>Graphic Design</h2>
+            <small>01</small>
+          </div>
+          <ul class="st-list">
+            <li>Advertising Banner Design</li>
+            <li>Social Media Design</li>
+            <li>E-commerce Design</li>
+            <li>Branding &amp; Visual Identity</li>
+            <li>Poster &amp; POSM Design</li>
+            <li>Typography &amp; Layout Design</li>
+            <li>Photo Manipulation &amp; Retouching</li>
+          </ul>
+        </article>
+
+        <article class="st-card">
+          <div class="st-card-head">
+            <h2>Multimedia &amp; Video</h2>
+            <small>02</small>
+          </div>
+          <ul class="st-list">
+            <li>Video Editing</li>
+            <li>Motion Graphics</li>
+            <li>Short-form Video Production</li>
+            <li>Visual Effects</li>
+            <li>Creative Storytelling</li>
+            <li>Script &amp; Storyboard Development</li>
+          </ul>
+        </article>
+
+        <article class="st-card">
+          <div class="st-card-head">
+            <h2>AI Creative &amp; Tech</h2>
+            <small>03</small>
+          </div>
+          <ul class="st-list">
+            <li>AI Image &amp; Video Generation</li>
+            <li>AI Content Creation &amp; Prompting</li>
+            <li>Google Stitch &amp; Antigravity UI</li>
+            <li>AI Workflow Optimization</li>
+            <li>AI-assisted Coding</li>
+            <li>Creative Automation</li>
+          </ul>
+        </article>
+      </div>
+
+      <article class="st-card">
+        <div class="st-card-head">
+          <h2>07. Career Objective · Mục tiêu nghề nghiệp</h2>
+          <small>Creative Designer đa năng</small>
+        </div>
+        <p style="margin:0;font-size:14.5px;line-height:1.68;color:var(--muted)">
+          Phát triển trở thành một Creative Designer đa năng, kết hợp giữa thiết kế đồ họa, truyền thông đa phương tiện và công nghệ AI — tạo ra những sản phẩm sáng tạo không chỉ có giá trị thẩm mỹ mà còn mang lại hiệu quả truyền thông, nâng cao giá trị thương hiệu và đáp ứng mục tiêu kinh doanh của doanh nghiệp.
+        </p>
+      </article>
+    </section>
+
+    <!-- ==================== 6. 08. CONTACT ==================== -->
+    <section class="st-contact-card" id="contact">
+      <div>
+        <h2>Thank you for watching — Let's create something extraordinary.</h2>
+        <p>LÂM QUỐC VƯƠNG · Graphic Designer | Multimedia Designer | AI Creative Designer · Thủ Đức, TP. Hồ Chí Minh</p>
+      </div>
+      <div class="st-contact-actions">
+        <a href="mailto:lamquocvuong0106@gmail.com" class="st-btn-primary">✉ lamquocvuong0106@gmail.com</a>
+        <a href="tel:0949461106" class="st-chip">📞 0949 461 106</a>
+        <a href="./index.html" class="st-chip">✨ Xem bản Dreamland 3D</a>
+      </div>
+    </section>
+  </main>
+
+  <a href="#contact" class="st-fab" title="Liên hệ Lâm Quốc Vương">💬</a>
+
+  <!-- ==================== CASE STUDY MODAL (MASONRY + VIDEO ROW) ==================== -->
+  <div class="st-modal" id="stModal" hidden role="dialog" aria-modal="true" aria-labelledby="stModalTitle">
+    <div class="st-modal-bar">
+      <b id="stModalCount">01 / 07</b>
+      <div>
+        <button type="button" id="stModalPrev">←</button>
+        <button type="button" id="stModalNext">→</button>
+        <button type="button" class="st-modal-close" id="stModalClose">Đóng ✕</button>
+      </div>
+    </div>
+    <div class="st-modal-body">
+      <div>
+        <span class="st-new-badge" id="stModalCat"></span>
+        <h2 id="stModalTitle" style="margin:10px 0 8px;font-size:clamp(26px,4vw,42px)"></h2>
+        <p id="stModalDesc" style="margin:0;color:var(--muted);line-height:1.6"></p>
+      </div>
+      <div class="st-modal-hero" id="stModalHero"></div>
+      <div id="stModalGallery"></div>
+    </div>
+  </div>
+
+  <script src="./stitch.js"></script>
+</body>
+</html>
