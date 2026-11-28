@@ -139,13 +139,26 @@
   const osWinBar = document.getElementById("osWinBar");
   const osWinDesc = document.getElementById("osWinDesc");
   const osWinClose = document.getElementById("osWinClose");
+  const osWinClosePill = document.getElementById("osWinClosePill");
+  const crtScreenEl = document.getElementById("crtScreen");
+
+  function closeOsWin() {
+    if (!osWin) return;
+    osWin.hidden = true;
+    osIcons?.querySelectorAll("button").forEach((b) => b.classList.remove("dl-os-on"));
+  }
 
   if (osIcons) {
     TOOLS.forEach((tool) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.innerHTML = `<img src="${tool.icon}" alt="${tool.name}" /><em>${tool.name}</em>`;
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (btn.classList.contains("dl-os-on") && !osWin.hidden) {
+          closeOsWin();
+          return;
+        }
         osIcons.querySelectorAll("button").forEach((b) => b.classList.remove("dl-os-on"));
         btn.classList.add("dl-os-on");
         osWinTitle.textContent = tool.name;
@@ -162,9 +175,12 @@
     });
   }
 
-  osWinClose?.addEventListener("click", () => {
-    osWin.hidden = true;
-    osIcons?.querySelectorAll("button").forEach((b) => b.classList.remove("dl-os-on"));
+  osWinClose?.addEventListener("click", closeOsWin);
+  osWinClosePill?.addEventListener("click", closeOsWin);
+  crtScreenEl?.addEventListener("click", (e) => {
+    if (osWin && !osWin.hidden && !e.target.closest("#osWin") && !e.target.closest("#osIcons button")) {
+      closeOsWin();
+    }
   });
 
   /* -------------------- 5. 05. Selected Works (Real Portfolio Assets) -------------------- */
@@ -351,9 +367,9 @@
   function renderCoverMarkup(cover, title, countLabel) {
     const pill = `<span class="dl-w-count-pill">${countLabel}</span>`;
     if (cover.type === "video") {
-      return `<video src="${cover.src}" autoplay muted loop playsinline preload="metadata" aria-label="${title}"></video>${pill}`;
+      return `<video class="dl-mask-fg" src="${cover.src}" autoplay muted loop playsinline preload="metadata" aria-label="${title}"></video>${pill}`;
     }
-    return `<img src="${cover.src}" alt="${title}" loading="lazy" />${pill}`;
+    return `<img class="dl-mask-blur" src="${cover.src}" alt="" aria-hidden="true" /><img class="dl-mask-fg" src="${cover.src}" alt="${title}" loading="lazy" />${pill}`;
   }
 
   const worksList = document.getElementById("worksList");
@@ -438,16 +454,21 @@
     `;
     caseDesc.textContent = p.summary;
     caseRes.textContent = p.result;
-    caseGalleryTitle.textContent = `Bộ sưu tập thực tế (${p.gallery.length} sản phẩm — bấm để phóng to)`;
-    caseGallery.innerHTML = p.gallery
-      .map((item, i) => {
-        const media =
-          item.type === "video"
-            ? `<video src="${item.src}" controls preload="metadata" playsinline></video>`
-            : `<img src="${item.src}" alt="${item.label}" loading="lazy" style="cursor:pointer" data-preview-idx="${i}" />`;
-        return `<div class="dl-gallery-item">${media}<span>${item.label}</span></div>`;
-      })
-      .join("");
+    caseGalleryTitle.textContent = `Bộ sưu tập thực tế (${p.gallery.length} sản phẩm — bấm ảnh để phóng to)`;
+    const videos = p.gallery.map((item, i) => ({ ...item, i })).filter((x) => x.type === "video");
+    const images = p.gallery.map((item, i) => ({ ...item, i })).filter((x) => x.type === "image");
+    let html = "";
+    if (videos.length) {
+      html += `<div><h4 class="dl-gallery-subhead">Video &amp; Motion (${videos.length})</h4><div class="dl-gallery-videos">` +
+        videos.map((v) => `<div class="dl-gallery-item"><video src="${v.src}" controls preload="metadata" playsinline></video><span>${v.label}</span></div>`).join("") +
+        `</div></div>`;
+    }
+    if (images.length) {
+      html += `<div><h4 class="dl-gallery-subhead">Hình ảnh thiết kế (${images.length})</h4><div class="dl-gallery-masonry">` +
+        images.map((im) => `<div class="dl-gallery-item"><img src="${im.src}" alt="${im.label}" loading="lazy" style="cursor:pointer" data-preview-idx="${im.i}" /><span>${im.label}</span></div>`).join("") +
+        `</div></div>`;
+    }
+    caseGallery.innerHTML = html;
     caseNextTitle.textContent = next.title;
     caseModal.scrollTop = 0;
   }
@@ -486,6 +507,10 @@
   document.getElementById("caseCloseBottom")?.addEventListener("click", closeCase);
 
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && caseModal.hidden && osWin && !osWin.hidden) {
+      closeOsWin();
+      return;
+    }
     if (caseModal.hidden) return;
     if (e.key === "Escape") closeCase();
     if (e.key === "ArrowLeft") renderCase(activeIdx - 1);
