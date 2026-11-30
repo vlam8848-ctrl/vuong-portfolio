@@ -497,7 +497,7 @@
 
   document.addEventListener("click", (e) => {
     const trigger = e.target.closest("[data-open-case]");
-    if (trigger) openCase(Number(trigger.dataset.openCase));
+    if (trigger) { const paths = ["01-commercial","02-campaign","03-social","04-ecommerce","05-event","06-video","07-ai"]; location.href = "./" + paths[Number(trigger.dataset.openCase)] + "/index.html"; }
   });
 
   document.getElementById("casePrev")?.addEventListener("click", () => renderCase(activeIdx - 1));
