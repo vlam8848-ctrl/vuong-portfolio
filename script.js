@@ -354,7 +354,7 @@
       summary:
         "Ứng dụng trí tuệ nhân tạo (ChatGPT, Claude, Grok AI, Google Antigravity) vào sáng tạo hình ảnh 3D, video AI chuyển động điện ảnh, nhân vật và tự động hóa quy trình thiết kế.",
       result: "✦ AI Video · AI Image · Antigravity Automation",
-      client: "R&D & Ứng dụng Thực tế Doanh nghiệp",
+      client: "SG.CR · R&D & Ứng dụng Thực tế Doanh nghiệp",
       year: "2024 — 2026",
       scope: "Prompt Engineering · AI Video · Workflow",
       tools: "ChatGPT, Claude, Antigravity, Grok AI, Gemini, Codex",
@@ -363,6 +363,8 @@
       gallery: [
         { type: "video", src: "./assets/works/06-video/media-03.mp4", label: "AI Video Generation 01 (Grok AI)" },
         { type: "video", src: "./assets/works/06-video/media-04.mp4", label: "AI Video Generation 02 (Grok AI)" },
+        { type: "video", src: "./assets/works/07-ai/grok-ai-03.mp4", label: "SG.CR — Happy Halloween Mascot (Grok AI)" },
+        { type: "video", src: "./assets/works/07-ai/coming-soon.mp4", label: "SG.CR Electric — Coming Soon Teaser (AI Video)" },
         { type: "image", src: "./assets/works/05-event/media-01.jpg", label: "AI Trong Kỷ Nguyên Số — Visual Concept" },
         { type: "image", src: "./assets/project-07.jpg", label: "AI Creative Studio & Workflow 3D" }
       ]
