@@ -194,13 +194,13 @@
       title: "COMMERCIAL & ADVERTISING DESIGN",
       summary:
         "Thiết kế hình ảnh quảng cáo sản phẩm công nghệ, thiết bị điện tử (ASUS ProArt, NUC Mini PC, HP, phụ kiện...) với ánh sáng studio nổi bật và bố cục kích thích mua hàng.",
-      result: "✦ 13 Ấn phẩm · Tech & Electronics",
+      result: "✦ Tech & Electronics",
       client: "ASUS ProArt · HP · Chính Nhân",
       year: "2023 — 2026",
       scope: "Key Visual · Product Banner · Retouching",
-      tools: "Photoshop, Illustrator, AI Image Gen",
+      tools: "Photoshop, Illustrator, ChatGPT",
       badge: "./assets/icon-ps.png",
-      cover: { type: "image", src: "./assets/works/01-commercial/media-13.jpg" },
+      cover: { type: "image", src: "./assets/works/01-commercial/media-04.jpg" },
       gallery: [
         { type: "image", src: "./assets/works/01-commercial/media-13.jpg", label: "ASUS ProArt & NUC — Key Visual 20/11" },
         { type: "image", src: "./assets/works/01-commercial/media-04.jpg", label: "ASUS ProArt PA248QFV — Hiển thị sắc nét" },
