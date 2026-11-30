@@ -357,7 +357,7 @@
       client: "R&D & Ứng dụng Thực tế Doanh nghiệp",
       year: "2024 — 2026",
       scope: "Prompt Engineering · AI Video · Workflow",
-      tools: "ChatGPT, Claude, Antigravity, Grok AI",
+      tools: "ChatGPT, Claude, Antigravity, Grok AI, Gemini, Codex",
       badge: "./assets/icon-ai-img.png",
       cover: { type: "video", src: "./assets/works/06-video/media-03.mp4" },
       gallery: [
