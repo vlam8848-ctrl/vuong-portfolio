@@ -1,0 +1,90 @@
+{
+  "slug": "be-nghia-nang-luong",
+  "index": "02",
+  "name": "Bé Nghĩa Năng Lượng",
+  "handle": "@nghia.nang.luong",
+  "direction": "CHARACTER-DRIVEN SOCIAL CONTENT",
+  "tagline": "Nhân vật sáng tạo nội dung trẻ trung xoay quanh trải nghiệm thực tế tại trạm sạc & xe điện.",
+  "theme": {
+    "bg": "#FFF9EC",
+    "surface": "#FFFFFF",
+    "accent": "#F97316",
+    "accentSecondary": "#0EA5E9",
+    "highlight": "#FACC15",
+    "text": "#192B58",
+    "muted": "#51617F"
+  },
+  "logo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+  "cover": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+  "badges": [
+    "Character-based Content",
+    "Creative Storytelling",
+    "Social Entertainment",
+    "Character Identity",
+    "Creative Video Editing"
+  ],
+  "capabilities": [
+    "Video dọc 9:16",
+    "Hệ thống nhận diện nhân vật",
+    "Ý tưởng nội dung",
+    "Kịch bản",
+    "Sản xuất hình ảnh và video",
+    "Dựng video giải trí",
+    "Hậu kỳ âm thanh",
+    "Triển khai nội dung Social Media"
+  ],
+  "socialLinks": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61594418755375",
+      "label": "Facebook · Bé Nghĩa Năng Lượng",
+      "verifiedNote": "1,556 followers (công khai)"
+    },
+    "tiktok": {
+      "url": "https://www.tiktok.com/@nghia.nang.luong",
+      "label": "TikTok · @nghia.nang.luong",
+      "verifiedNote": "273 followers · 2,248 likes"
+    }
+  },
+  "featuredPhone": {
+    "mediaType": "image",
+    "src": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+    "badge": "02 · Character Content",
+    "caption": "Series Khắc Phục Lỗi Xe Điện 🔧⚡",
+    "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
+  },
+  "seedItems": [
+    {
+      "id": "bnnl-series-loi-xe-dien",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Series – Khắc Phục Lỗi Xe Điện 🔧⚡ (Pinned)",
+      "subtitle": "Nội dung thực tế tại trạm sạc · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "41.4K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
+    },
+    {
+      "id": "bnnl-doi-tram-sac",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Nay Định Đổi Trạm Sạc, Mà Cuối Cùng Vẫn Không Thoát Được! 🤣⚡",
+      "subtitle": "Social Entertainment · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "17.1K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707231639444770049"
+    },
+    {
+      "id": "bnnl-vf5-tap2",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Series Khắc Phục Lỗi Xe Điện | Tập 2: VF5 Bị Đơ Màn Hình, Ngậm Súng Sạc",
+      "subtitle": "Hướng dẫn thực tế · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "3.3K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7709375257441733889"
+    }
+  ]
+}

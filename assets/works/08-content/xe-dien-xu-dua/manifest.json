@@ -1,0 +1,74 @@
+{
+  "slug": "xe-dien-xu-dua",
+  "index": "03",
+  "name": "Xe Điện Xứ Dừa",
+  "handle": "SG.CR · Xe Điện Xứ Dừa",
+  "direction": "GREEN MOBILITY & LOCAL BRAND STORYTELLING",
+  "tagline": "Thương hiệu đưa đón & cho thuê xe điện tự lái mang bản sắc xanh hiện đại của miền Tây — Bến Tre.",
+  "theme": {
+    "bg": "#F2FBF5",
+    "surface": "#FFFFFF",
+    "accent": "#008F3A",
+    "accentSecondary": "#7BE000",
+    "sky": "#0EA5E9",
+    "text": "#123121",
+    "muted": "#3F6250"
+  },
+  "logo": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+  "cover": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+  "badges": [
+    "Automotive Content",
+    "Electric Mobility",
+    "Local Storytelling",
+    "Mascot Content",
+    "Social Video Branding"
+  ],
+  "capabilities": [
+    "Video giới thiệu xe điện",
+    "Video giới thiệu dịch vụ",
+    "Video truyền thông thương hiệu",
+    "Nội dung trạm sạc",
+    "Video mascot",
+    "Video quảng bá theo mùa",
+    "Social Video Branding"
+  ],
+  "socialLinks": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61595520689138",
+      "label": "Facebook · Xe Điện Xứ Dừa",
+      "verifiedNote": "2,031 followers (công khai)"
+    }
+  },
+  "featuredPhone": {
+    "mediaType": "video",
+    "src": "assets/works/07-ai/coming-soon.mp4",
+    "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+    "badge": "03 · Green Mobility",
+    "caption": "SG.CR Electric — Coming Soon Teaser",
+    "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+  },
+  "seedItems": [
+    {
+      "id": "xdxd-coming-soon",
+      "mediaType": "video",
+      "aspect": "9:16",
+      "src": "assets/works/07-ai/coming-soon.mp4",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "title": "SG.CR Electric — Coming Soon Teaser Video",
+      "subtitle": "9:16 Vertical Brand Motion · Social Reel & Teaser",
+      "platform": "Facebook Reels",
+      "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+    },
+    {
+      "id": "xdxd-limo-green-halloween",
+      "mediaType": "video",
+      "aspect": "4:3",
+      "src": "assets/works/07-ai/grok-ai-03.mp4",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "title": "SG.CR VinFast Limo Green — Happy Halloween Mascot",
+      "subtitle": "Seasonal Mascot Video · Thương hiệu Xe Điện Xứ Dừa",
+      "platform": "Facebook",
+      "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+    }
+  ]
+}

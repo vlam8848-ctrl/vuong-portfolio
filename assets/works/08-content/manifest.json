@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "no": "08",
+    "slug": "08-content",
+    "title": "CONTENT CREATION & SOCIAL VIDEO PRODUCTION",
+    "concept": "FROM IDEAS TO SOCIAL STORIES.",
+    "subtitle": "Social Media · Content Strategy · Video Production · Storytelling",
+    "field": "Content Creation · Social Media · Multimedia Production",
+    "year": "2024 — Present",
+    "scope": "Content Planning · Scriptwriting · Filming · Video Editing · Post-production · Social Publishing",
+    "platforms": "Facebook · TikTok · Facebook Reels"
+  },
+  "channelPerformance": {
+    "enabled": false,
+    "note": "Populate verified aggregate metrics from TikTok Studio / Meta Business Suite to enable this section.",
+    "metrics": null
+  },
+  "brands": [
+    {
+      "slug": "nguoi-dan-truyen",
+      "index": "01",
+      "name": "Người Dẫn Truyện",
+      "handle": "@nguoidantruyen__",
+      "direction": "CINEMATIC STORYTELLING",
+      "tagline": "Kể chuyện lịch sử, giai thoại & bí ẩn theo ngôn ngữ điện ảnh dọc 9:16.",
+      "theme": {
+        "bg": "#14161D",
+        "surface": "#1D202A",
+        "accent": "#D98A3A",
+        "accentSoft": "#F6C88A",
+        "text": "#F5F2E9",
+        "muted": "#C0B9AA"
+      },
+      "logo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+      "cover": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+      "badges": [
+        "Video Storytelling",
+        "Kịch bản dẫn chuyện",
+        "Cinematic Editing",
+        "Voice-over",
+        "AI-assisted Storytelling"
+      ],
+      "capabilities": [
+        "Phát triển ý tưởng kể chuyện",
+        "Viết kịch bản và Hook",
+        "Xây dựng phân cảnh",
+        "Tạo hình ảnh và bối cảnh",
+        "Voice-over",
+        "Dựng video",
+        "Âm thanh và hậu kỳ",
+        "Triển khai nội dung Facebook, TikTok"
+      ],
+      "socialLinks": {
+        "facebook": {
+          "url": "https://www.facebook.com/profile.php?id=61588975392012",
+          "label": "Facebook · Người Dẫn Truyện",
+          "verifiedNote": "951 followers (công khai)"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@nguoidantruyen__",
+          "label": "TikTok · @nguoidantruyen__",
+          "verifiedNote": "44.3K followers · 460.8K likes"
+        }
+      },
+      "featuredPhone": {
+        "mediaType": "video",
+        "src": "assets/works/06-video/media-05.mp4",
+        "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+        "badge": "01 · Cinematic Storytelling",
+        "caption": "Vết Sẹo Lịch Sử | Đế Chế Ngầm (P1)",
+        "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082"
+      },
+      "seedItems": [
+        {
+          "id": "ndt-de-che-ngam-p1",
+          "mediaType": "video",
+          "aspect": "9:16",
+          "src": "assets/works/06-video/media-05.mp4",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+          "title": "Vết Sẹo Lịch Sử | Đế Chế Ngầm Tam Giác Vàng (P1)",
+          "subtitle": "9:16 Vertical Storytelling · Voice-over & AI Cinematic Editing",
+          "platform": "TikTok / Reels",
+          "verifiedViews": "1.4M views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082"
+        },
+        {
+          "id": "ndt-thien-linh-cai-p1",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+          "title": "Hồ Sơ Vụ Án | Thiên Linh Cái: Bí Mật Kinh Hoàng Sau Căn Chòi Ven Rạch (P1)",
+          "subtitle": "Series Hồ Sơ Tội Ác · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "751.8K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7698197372064566534"
+        },
+        {
+          "id": "ndt-khmer-do",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+          "title": "Sự Thật Kinh Hoàng Về Khmer Đỏ Và Pol Pot",
+          "subtitle": "Series Vết Sẹo Lịch Sử · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "843K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7615561377679215893"
+        },
+        {
+          "id": "ndt-kumanthong",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+          "title": "Chuyện Lạ Có Thật | Bí Ẩn 71 Búp Bê Kumanthong Ở Cần Thơ",
+          "subtitle": "Series Chuyện Lạ Có Thật · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "237.2K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7699812979591630132"
+        }
+      ],
+      "items": [
+        {
+          "id": "ndt-de-che-ngam-p1",
+          "mediaType": "video",
+          "aspect": "9:16",
+          "src": "assets/works/06-video/media-05.mp4",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+          "title": "Vết Sẹo Lịch Sử | Đế Chế Ngầm Tam Giác Vàng (P1)",
+          "subtitle": "9:16 Vertical Storytelling · Voice-over & AI Cinematic Editing",
+          "platform": "TikTok / Reels",
+          "verifiedViews": "1.4M views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082"
+        },
+        {
+          "id": "ndt-thien-linh-cai-p1",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+          "title": "Hồ Sơ Vụ Án | Thiên Linh Cái: Bí Mật Kinh Hoàng Sau Căn Chòi Ven Rạch (P1)",
+          "subtitle": "Series Hồ Sơ Tội Ác · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "751.8K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7698197372064566534"
+        },
+        {
+          "id": "ndt-khmer-do",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+          "title": "Sự Thật Kinh Hoàng Về Khmer Đỏ Và Pol Pot",
+          "subtitle": "Series Vết Sẹo Lịch Sử · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "843K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7615561377679215893"
+        },
+        {
+          "id": "ndt-kumanthong",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+          "title": "Chuyện Lạ Có Thật | Bí Ẩn 71 Búp Bê Kumanthong Ở Cần Thơ",
+          "subtitle": "Series Chuyện Lạ Có Thật · Video gốc trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "237.2K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7699812979591630132"
+        }
+      ]
+    },
+    {
+      "slug": "be-nghia-nang-luong",
+      "index": "02",
+      "name": "Bé Nghĩa Năng Lượng",
+      "handle": "@nghia.nang.luong",
+      "direction": "CHARACTER-DRIVEN SOCIAL CONTENT",
+      "tagline": "Nhân vật sáng tạo nội dung trẻ trung xoay quanh trải nghiệm thực tế tại trạm sạc & xe điện.",
+      "theme": {
+        "bg": "#FFF9EC",
+        "surface": "#FFFFFF",
+        "accent": "#F97316",
+        "accentSecondary": "#0EA5E9",
+        "highlight": "#FACC15",
+        "text": "#192B58",
+        "muted": "#51617F"
+      },
+      "logo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "cover": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "badges": [
+        "Character-based Content",
+        "Creative Storytelling",
+        "Social Entertainment",
+        "Character Identity",
+        "Creative Video Editing"
+      ],
+      "capabilities": [
+        "Video dọc 9:16",
+        "Hệ thống nhận diện nhân vật",
+        "Ý tưởng nội dung",
+        "Kịch bản",
+        "Sản xuất hình ảnh và video",
+        "Dựng video giải trí",
+        "Hậu kỳ âm thanh",
+        "Triển khai nội dung Social Media"
+      ],
+      "socialLinks": {
+        "facebook": {
+          "url": "https://www.facebook.com/profile.php?id=61594418755375",
+          "label": "Facebook · Bé Nghĩa Năng Lượng",
+          "verifiedNote": "1,556 followers (công khai)"
+        },
+        "tiktok": {
+          "url": "https://www.tiktok.com/@nghia.nang.luong",
+          "label": "TikTok · @nghia.nang.luong",
+          "verifiedNote": "273 followers · 2,248 likes"
+        }
+      },
+      "featuredPhone": {
+        "mediaType": "image",
+        "src": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+        "badge": "02 · Character Content",
+        "caption": "Series Khắc Phục Lỗi Xe Điện 🔧⚡",
+        "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
+      },
+      "seedItems": [
+        {
+          "id": "bnnl-series-loi-xe-dien",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Series – Khắc Phục Lỗi Xe Điện 🔧⚡ (Pinned)",
+          "subtitle": "Nội dung thực tế tại trạm sạc · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "41.4K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
+        },
+        {
+          "id": "bnnl-doi-tram-sac",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Nay Định Đổi Trạm Sạc, Mà Cuối Cùng Vẫn Không Thoát Được! 🤣⚡",
+          "subtitle": "Social Entertainment · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "17.1K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707231639444770049"
+        },
+        {
+          "id": "bnnl-vf5-tap2",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Series Khắc Phục Lỗi Xe Điện | Tập 2: VF5 Bị Đơ Màn Hình, Ngậm Súng Sạc",
+          "subtitle": "Hướng dẫn thực tế · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "3.3K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7709375257441733889"
+        }
+      ],
+      "items": [
+        {
+          "id": "bnnl-series-loi-xe-dien",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Series – Khắc Phục Lỗi Xe Điện 🔧⚡ (Pinned)",
+          "subtitle": "Nội dung thực tế tại trạm sạc · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "41.4K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
+        },
+        {
+          "id": "bnnl-doi-tram-sac",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Nay Định Đổi Trạm Sạc, Mà Cuối Cùng Vẫn Không Thoát Được! 🤣⚡",
+          "subtitle": "Social Entertainment · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "17.1K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707231639444770049"
+        },
+        {
+          "id": "bnnl-vf5-tap2",
+          "mediaType": "link-card",
+          "aspect": "9:16",
+          "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+          "title": "Series Khắc Phục Lỗi Xe Điện | Tập 2: VF5 Bị Đơ Màn Hình, Ngậm Súng Sạc",
+          "subtitle": "Hướng dẫn thực tế · Xem trên TikTok",
+          "platform": "TikTok",
+          "verifiedViews": "3.3K views (TikTok)",
+          "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7709375257441733889"
+        }
+      ]
+    },
+    {
+      "slug": "xe-dien-xu-dua",
+      "index": "03",
+      "name": "Xe Điện Xứ Dừa",
+      "handle": "SG.CR · Xe Điện Xứ Dừa",
+      "direction": "GREEN MOBILITY & LOCAL BRAND STORYTELLING",
+      "tagline": "Thương hiệu đưa đón & cho thuê xe điện tự lái mang bản sắc xanh hiện đại của miền Tây — Bến Tre.",
+      "theme": {
+        "bg": "#F2FBF5",
+        "surface": "#FFFFFF",
+        "accent": "#008F3A",
+        "accentSecondary": "#7BE000",
+        "sky": "#0EA5E9",
+        "text": "#123121",
+        "muted": "#3F6250"
+      },
+      "logo": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "cover": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "badges": [
+        "Automotive Content",
+        "Electric Mobility",
+        "Local Storytelling",
+        "Mascot Content",
+        "Social Video Branding"
+      ],
+      "capabilities": [
+        "Video giới thiệu xe điện",
+        "Video giới thiệu dịch vụ",
+        "Video truyền thông thương hiệu",
+        "Nội dung trạm sạc",
+        "Video mascot",
+        "Video quảng bá theo mùa",
+        "Social Video Branding"
+      ],
+      "socialLinks": {
+        "facebook": {
+          "url": "https://www.facebook.com/profile.php?id=61595520689138",
+          "label": "Facebook · Xe Điện Xứ Dừa",
+          "verifiedNote": "2,031 followers (công khai)"
+        }
+      },
+      "featuredPhone": {
+        "mediaType": "video",
+        "src": "assets/works/07-ai/coming-soon.mp4",
+        "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+        "badge": "03 · Green Mobility",
+        "caption": "SG.CR Electric — Coming Soon Teaser",
+        "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+      },
+      "seedItems": [
+        {
+          "id": "xdxd-coming-soon",
+          "mediaType": "video",
+          "aspect": "9:16",
+          "src": "assets/works/07-ai/coming-soon.mp4",
+          "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+          "title": "SG.CR Electric — Coming Soon Teaser Video",
+          "subtitle": "9:16 Vertical Brand Motion · Social Reel & Teaser",
+          "platform": "Facebook Reels",
+          "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+        },
+        {
+          "id": "xdxd-limo-green-halloween",
+          "mediaType": "video",
+          "aspect": "4:3",
+          "src": "assets/works/07-ai/grok-ai-03.mp4",
+          "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+          "title": "SG.CR VinFast Limo Green — Happy Halloween Mascot",
+          "subtitle": "Seasonal Mascot Video · Thương hiệu Xe Điện Xứ Dừa",
+          "platform": "Facebook",
+          "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+        }
+      ],
+      "items": [
+        {
+          "id": "xdxd-coming-soon",
+          "mediaType": "video",
+          "aspect": "9:16",
+          "src": "assets/works/07-ai/coming-soon.mp4",
+          "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+          "title": "SG.CR Electric — Coming Soon Teaser Video",
+          "subtitle": "9:16 Vertical Brand Motion · Social Reel & Teaser",
+          "platform": "Facebook Reels",
+          "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+        },
+        {
+          "id": "xdxd-limo-green-halloween",
+          "mediaType": "video",
+          "aspect": "4:3",
+          "src": "assets/works/07-ai/grok-ai-03.mp4",
+          "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+          "title": "SG.CR VinFast Limo Green — Happy Halloween Mascot",
+          "subtitle": "Seasonal Mascot Video · Thương hiệu Xe Điện Xứ Dừa",
+          "platform": "Facebook",
+          "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ndt-de-che-ngam-p1",
+      "mediaType": "video",
+      "aspect": "9:16",
+      "src": "assets/works/06-video/media-05.mp4",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+      "title": "Vết Sẹo Lịch Sử | Đế Chế Ngầm Tam Giác Vàng (P1)",
+      "subtitle": "9:16 Vertical Storytelling · Voice-over & AI Cinematic Editing",
+      "platform": "TikTok / Reels",
+      "verifiedViews": "1.4M views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082",
+      "brandSlug": "nguoi-dan-truyen",
+      "brandName": "Người Dẫn Truyện",
+      "brandIndex": "01",
+      "brandLogo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg"
+    },
+    {
+      "id": "ndt-thien-linh-cai-p1",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+      "title": "Hồ Sơ Vụ Án | Thiên Linh Cái: Bí Mật Kinh Hoàng Sau Căn Chòi Ven Rạch (P1)",
+      "subtitle": "Series Hồ Sơ Tội Ác · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "751.8K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7698197372064566534",
+      "brandSlug": "nguoi-dan-truyen",
+      "brandName": "Người Dẫn Truyện",
+      "brandIndex": "01",
+      "brandLogo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg"
+    },
+    {
+      "id": "ndt-khmer-do",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+      "title": "Sự Thật Kinh Hoàng Về Khmer Đỏ Và Pol Pot",
+      "subtitle": "Series Vết Sẹo Lịch Sử · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "843K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7615561377679215893",
+      "brandSlug": "nguoi-dan-truyen",
+      "brandName": "Người Dẫn Truyện",
+      "brandIndex": "01",
+      "brandLogo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg"
+    },
+    {
+      "id": "ndt-kumanthong",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+      "title": "Chuyện Lạ Có Thật | Bí Ẩn 71 Búp Bê Kumanthong Ở Cần Thơ",
+      "subtitle": "Series Chuyện Lạ Có Thật · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "237.2K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7699812979591630132",
+      "brandSlug": "nguoi-dan-truyen",
+      "brandName": "Người Dẫn Truyện",
+      "brandIndex": "01",
+      "brandLogo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg"
+    },
+    {
+      "id": "bnnl-series-loi-xe-dien",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Series – Khắc Phục Lỗi Xe Điện 🔧⚡ (Pinned)",
+      "subtitle": "Nội dung thực tế tại trạm sạc · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "41.4K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773",
+      "brandSlug": "be-nghia-nang-luong",
+      "brandName": "Bé Nghĩa Năng Lượng",
+      "brandIndex": "02",
+      "brandLogo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg"
+    },
+    {
+      "id": "bnnl-doi-tram-sac",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Nay Định Đổi Trạm Sạc, Mà Cuối Cùng Vẫn Không Thoát Được! 🤣⚡",
+      "subtitle": "Social Entertainment · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "17.1K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707231639444770049",
+      "brandSlug": "be-nghia-nang-luong",
+      "brandName": "Bé Nghĩa Năng Lượng",
+      "brandIndex": "02",
+      "brandLogo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg"
+    },
+    {
+      "id": "bnnl-vf5-tap2",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "title": "Series Khắc Phục Lỗi Xe Điện | Tập 2: VF5 Bị Đơ Màn Hình, Ngậm Súng Sạc",
+      "subtitle": "Hướng dẫn thực tế · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "3.3K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7709375257441733889",
+      "brandSlug": "be-nghia-nang-luong",
+      "brandName": "Bé Nghĩa Năng Lượng",
+      "brandIndex": "02",
+      "brandLogo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg"
+    },
+    {
+      "id": "xdxd-coming-soon",
+      "mediaType": "video",
+      "aspect": "9:16",
+      "src": "assets/works/07-ai/coming-soon.mp4",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "title": "SG.CR Electric — Coming Soon Teaser Video",
+      "subtitle": "9:16 Vertical Brand Motion · Social Reel & Teaser",
+      "platform": "Facebook Reels",
+      "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138",
+      "brandSlug": "xe-dien-xu-dua",
+      "brandName": "Xe Điện Xứ Dừa",
+      "brandIndex": "03",
+      "brandLogo": "assets/works/08-content/xe-dien-xu-dua/logo.jpg"
+    },
+    {
+      "id": "xdxd-limo-green-halloween",
+      "mediaType": "video",
+      "aspect": "4:3",
+      "src": "assets/works/07-ai/grok-ai-03.mp4",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "title": "SG.CR VinFast Limo Green — Happy Halloween Mascot",
+      "subtitle": "Seasonal Mascot Video · Thương hiệu Xe Điện Xứ Dừa",
+      "platform": "Facebook",
+      "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138",
+      "brandSlug": "xe-dien-xu-dua",
+      "brandName": "Xe Điện Xứ Dừa",
+      "brandIndex": "03",
+      "brandLogo": "assets/works/08-content/xe-dien-xu-dua/logo.jpg"
+    }
+  ]
+}

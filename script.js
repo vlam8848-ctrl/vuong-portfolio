@@ -368,6 +368,26 @@
         { type: "image", src: "./assets/works/05-event/media-01.jpg", label: "AI Trong Kỷ Nguyên Số — Visual Concept" },
         { type: "image", src: "./assets/project-07.jpg", label: "AI Creative Studio & Workflow 3D" }
       ]
+    },
+    {
+      no: "08",
+      slug: "08-content",
+      variant: "dl-v4",
+      pc: "#ec5c27",
+      pb: "#ffedd5",
+      cat: "08 · Content Creation & Social Video",
+      title: "CONTENT CREATION & SOCIAL VIDEO PRODUCTION",
+      summary:
+        "Phát triển ý tưởng, viết kịch bản, quay dựng, hậu kỳ và triển khai video Social Media cho các thương hiệu nội dung trên Facebook và TikTok.",
+      result: "✦ Người Dẫn Truyện · Bé Nghĩa Năng Lượng · Xe Điện Xứ Dừa",
+      client: "Người Dẫn Truyện · Bé Nghĩa Năng Lượng · Xe Điện Xứ Dừa",
+      year: "2024 — Present",
+      scope: "Content Strategy · Scriptwriting · Filming · Video Editing · Social Media",
+      tools: "Premiere Pro, After Effects, CapCut, Photoshop, Canva, ChatGPT, Gemini, Grok AI, Claude, Codex, Antigravity",
+      badge: "./assets/icon-pr.png",
+      manifestUrl: "./assets/works/08-content/manifest.json",
+      cover: { type: "video", src: "./assets/works/06-video/media-05.mp4" },
+      gallery: []
     }
   ];
 
@@ -412,13 +432,25 @@
     });
   }
 
+  const totalWorksEl = document.getElementById("totalWorksCount");
+  if (totalWorksEl) {
+    totalWorksEl.textContent = String(PROJECTS.length).padStart(2, "0");
+  }
+
   PROJECTS.forEach((p, idx) => {
     if (!p.manifestUrl) return;
-    fetch(`${p.manifestUrl}?v=social-v2`)
+    fetch(`${p.manifestUrl}?v=content-08-v1`)
       .then((res) => (res.ok ? res.json() : null))
       .then((manifest) => {
-        if (!manifest || !Array.isArray(manifest.artworks)) return;
+        if (!manifest) return;
         const cat = manifest.category || {};
+        const rawItems = Array.isArray(manifest.artworks)
+          ? manifest.artworks
+          : Array.isArray(manifest.items)
+            ? manifest.items
+            : null;
+        if (!rawItems) return;
+
         if (cat.heroSrc) {
           p.cover = { type: "image", src: `./${cat.heroSrc}` };
         }
@@ -430,10 +462,10 @@
         if (Array.isArray(cat.tools) && cat.tools.length) {
           p.tools = cat.tools.map((t) => t.name).join(", ");
         }
-        p.gallery = manifest.artworks.map((art) => ({
-          type: "image",
-          src: `./${art.src}`,
-          label: art.title
+        p.gallery = rawItems.map((item) => ({
+          type: item.mediaType === "video" ? "video" : "image",
+          src: `./${item.src || item.poster || ""}`,
+          label: item.title
         }));
 
         const article = workArticles[idx];
@@ -491,7 +523,7 @@
 
     caseModal.style.setProperty("--pc", p.pc);
     caseModal.style.setProperty("--pb", p.pb);
-    caseCount.textContent = `${p.no} / 0${PROJECTS.length}`;
+    caseCount.textContent = `${p.no} / ${String(PROJECTS.length).padStart(2, "0")}`;
     caseCat.textContent = p.cat;
     caseTitle.textContent = p.title;
     setHeroMedia(p.gallery[0], p.title);
@@ -546,7 +578,7 @@
 
   document.addEventListener("click", (e) => {
     const trigger = e.target.closest("[data-open-case]");
-    if (trigger) { const paths = ["01-commercial","02-campaign","03-social","04-ecommerce","05-event","06-video","07-ai"]; location.href = "./" + paths[Number(trigger.dataset.openCase)] + "/index.html"; }
+    if (trigger) { const paths = ["01-commercial","02-campaign","03-social","04-ecommerce","05-event","06-video","07-ai","08-content"]; location.href = "./" + (PROJECTS[Number(trigger.dataset.openCase)]?.slug || paths[Number(trigger.dataset.openCase)]) + "/index.html"; }
   });
 
   document.getElementById("casePrev")?.addEventListener("click", () => renderCase(activeIdx - 1));

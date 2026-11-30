@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "no": "01", "slug": "01-commercial", "title": "Commercial & Advertising Design" },
+    { "no": "02", "slug": "02-campaign", "title": "Marketing Campaign" },
+    { "no": "03", "slug": "03-social", "title": "Social Media Design" },
+    { "no": "04", "slug": "04-ecommerce", "title": "E-commerce & Website Design" },
+    { "no": "05", "slug": "05-event", "title": "Event & Print Design" },
+    { "no": "06", "slug": "06-video", "title": "Video & Motion Graphics" },
+    { "no": "07", "slug": "07-ai", "title": "AI Creative Projects" },
+    { "no": "08", "slug": "08-content", "title": "Content Creation & Social Video" }
+  ]
+}

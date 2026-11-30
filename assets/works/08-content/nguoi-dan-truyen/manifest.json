@@ -1,0 +1,102 @@
+{
+  "slug": "nguoi-dan-truyen",
+  "index": "01",
+  "name": "Người Dẫn Truyện",
+  "handle": "@nguoidantruyen__",
+  "direction": "CINEMATIC STORYTELLING",
+  "tagline": "Kể chuyện lịch sử, giai thoại & bí ẩn theo ngôn ngữ điện ảnh dọc 9:16.",
+  "theme": {
+    "bg": "#14161D",
+    "surface": "#1D202A",
+    "accent": "#D98A3A",
+    "accentSoft": "#F6C88A",
+    "text": "#F5F2E9",
+    "muted": "#C0B9AA"
+  },
+  "logo": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+  "cover": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+  "badges": [
+    "Video Storytelling",
+    "Kịch bản dẫn chuyện",
+    "Cinematic Editing",
+    "Voice-over",
+    "AI-assisted Storytelling"
+  ],
+  "capabilities": [
+    "Phát triển ý tưởng kể chuyện",
+    "Viết kịch bản và Hook",
+    "Xây dựng phân cảnh",
+    "Tạo hình ảnh và bối cảnh",
+    "Voice-over",
+    "Dựng video",
+    "Âm thanh và hậu kỳ",
+    "Triển khai nội dung Facebook, TikTok"
+  ],
+  "socialLinks": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61588975392012",
+      "label": "Facebook · Người Dẫn Truyện",
+      "verifiedNote": "951 followers (công khai)"
+    },
+    "tiktok": {
+      "url": "https://www.tiktok.com/@nguoidantruyen__",
+      "label": "TikTok · @nguoidantruyen__",
+      "verifiedNote": "44.3K followers · 460.8K likes"
+    }
+  },
+  "featuredPhone": {
+    "mediaType": "video",
+    "src": "assets/works/06-video/media-05.mp4",
+    "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+    "badge": "01 · Cinematic Storytelling",
+    "caption": "Vết Sẹo Lịch Sử | Đế Chế Ngầm (P1)",
+    "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082"
+  },
+  "seedItems": [
+    {
+      "id": "ndt-de-che-ngam-p1",
+      "mediaType": "video",
+      "aspect": "9:16",
+      "src": "assets/works/06-video/media-05.mp4",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+      "title": "Vết Sẹo Lịch Sử | Đế Chế Ngầm Tam Giác Vàng (P1)",
+      "subtitle": "9:16 Vertical Storytelling · Voice-over & AI Cinematic Editing",
+      "platform": "TikTok / Reels",
+      "verifiedViews": "1.4M views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7625265581427576082"
+    },
+    {
+      "id": "ndt-thien-linh-cai-p1",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+      "title": "Hồ Sơ Vụ Án | Thiên Linh Cái: Bí Mật Kinh Hoàng Sau Căn Chòi Ven Rạch (P1)",
+      "subtitle": "Series Hồ Sơ Tội Ác · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "751.8K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7698197372064566534"
+    },
+    {
+      "id": "ndt-khmer-do",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/cover.jpg",
+      "title": "Sự Thật Kinh Hoàng Về Khmer Đỏ Và Pol Pot",
+      "subtitle": "Series Vết Sẹo Lịch Sử · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "843K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7615561377679215893"
+    },
+    {
+      "id": "ndt-kumanthong",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/nguoi-dan-truyen/logo.jpg",
+      "title": "Chuyện Lạ Có Thật | Bí Ẩn 71 Búp Bê Kumanthong Ở Cần Thơ",
+      "subtitle": "Series Chuyện Lạ Có Thật · Video gốc trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "237.2K views (TikTok)",
+      "externalUrl": "https://www.tiktok.com/@nguoidantruyen__/video/7699812979591630132"
+    }
+  ]
+}

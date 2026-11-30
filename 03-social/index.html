@@ -838,7 +838,7 @@
       <div class="motion-orb orb-b" aria-hidden="true"></div>
       <div class="wrap">
         <div class="eyebrow">
-          <span>Selected works / 03 — 07</span>
+          <span>Selected works / 03 — <span data-total-categories>08</span></span>
           <span>Social media / Vietnam</span>
         </div>
 
@@ -1410,5 +1410,5 @@
       });
     })();
   </script>
-</body>
+<script>fetch('assets/portfolio-index.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.categories){const t=String(d.categories.length).padStart(2,'0');document.querySelectorAll('[data-total-categories]').forEach(e=>e.textContent=t)}}).catch(()=>{});</script></body>
 </html>
