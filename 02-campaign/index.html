@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Campaign | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Playfair+Display:ital,wght@0,500;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../style.css" />
+<style>.dl-case#caseModal{position:relative;inset:auto;display:block;height:auto;min-height:100vh;overflow:visible}.dl-case-bar{position:sticky;top:0}.dl-case-in{padding-bottom:60px}</style><base href="../"></head><body><main id="dlRoot" class="dl-root dl-ready"><div class="dl-case" id="caseModal" role="main" aria-labelledby="caseTitle">
+      <div class="dl-case-bar">
+        <span id="caseCount">01 / 07</span>
+        <div>
+          <button type="button" id="casePrev" aria-label="Dự án trước">←</button>
+          <button type="button" id="caseNext" aria-label="Dự án sau">→</button>
+          <button type="button" class="dl-case-x" id="caseClose">Portfolio ↗</button>
+        </div>
+      </div>
+      <div class="dl-case-in">
+        <span class="dl-case-cat" id="caseCat"></span>
+        <h2 class="dl-case-t" id="caseTitle"></h2>
+        <div class="dl-case-hero" id="caseHero"></div>
+        <dl class="dl-meta" id="caseMeta"></dl>
+        <div class="dl-case-cols">
+          <p class="dl-case-desc" id="caseDesc"></p>
+          <p class="dl-case-res" id="caseRes"></p>
+        </div>
+        <h3 class="dl-case-gallery-title" id="caseGalleryTitle">Sản phẩm thực tế đã triển khai</h3>
+        <div class="dl-case-gallery" id="caseGallery"></div>
+        <div class="dl-case-nav">
+          <button type="button" class="dl-w-btn" id="caseCloseBottom">← Quay lại danh sách dự án</button>
+          <button type="button" class="dl-next-big" id="caseNextBig">
+            <small>Dự án tiếp theo →</small>
+            <b id="caseNextTitle"></b>
+          </button>
+        </div>
+      </div>
+    </div></main><script>const PROJECTS=[
+    {
+      no: "01",
+      variant: "dl-v0",
+      pc: "#ea580c",
+      pb: "#ffedd5",
+      cat: "01 · Commercial & Advertising",
+      title: "COMMERCIAL & ADVERTISING DESIGN",
+      summary:
+        "Thiết kế hình ảnh quảng cáo sản phẩm công nghệ, thiết bị điện tử (ASUS ProArt, NUC Mini PC, HP, phụ kiện...) với ánh sáng studio nổi bật và bố cục kích thích mua hàng.",
+      result: "✦ 13 Ấn phẩm · Tech & Electronics",
+      client: "ASUS ProArt · HP · Chính Nhân",
+      year: "2023 — 2026",
+      scope: "Key Visual · Product Banner · Retouching",
+      tools: "Photoshop, Illustrator, AI Image Gen",
+      badge: "./assets/icon-ps.png",
+      cover: { type: "image", src: "./assets/works/01-commercial/media-13.jpg" },
+      gallery: [
+        { type: "image", src: "./assets/works/01-commercial/media-13.jpg", label: "ASUS ProArt & NUC — Key Visual 20/11" },
+        { type: "image", src: "./assets/works/01-commercial/media-04.jpg", label: "ASUS ProArt PA248QFV — Hiển thị sắc nét" },
+        { type: "image", src: "./assets/works/01-commercial/media-05.jpg", label: "Commercial Tech Banner 02" },
+        { type: "image", src: "./assets/works/01-commercial/media-06.jpg", label: "Commercial Tech Banner 03" },
+        { type: "image", src: "./assets/works/01-commercial/media-08.jpg", label: "Commercial Tech Banner 04" },
+        { type: "image", src: "./assets/works/01-commercial/media-01.jpg", label: "Product Feature Highlight 01" },
+        { type: "image", src: "./assets/works/01-commercial/media-02.jpg", label: "Product Feature Highlight 02" },
+        { type: "image", src: "./assets/works/01-commercial/media-03.jpg", label: "Product Feature Highlight 03" },
+        { type: "image", src: "./assets/works/01-commercial/media-10.jpg", label: "HP 280 G9 Business Desktop" },
+        { type: "image", src: "./assets/works/01-commercial/media-11.jpg", label: "Commercial Key Visual OP1" },
+        { type: "image", src: "./assets/works/01-commercial/media-07.jpg", label: "Commercial Showcase 07" },
+        { type: "image", src: "./assets/works/01-commercial/media-09.jpg", label: "Commercial Showcase 09" },
+        { type: "image", src: "./assets/works/01-commercial/media-12.jpg", label: "Commercial Showcase 12" }
+      ]
+    },
+    {
+      no: "02",
+      variant: "dl-v1",
+      pc: "#dc2626",
+      pb: "#fee2e2",
+      cat: "02 · Marketing Campaign",
+      title: "MARKETING CAMPAIGN",
+      summary:
+        "Phát triển concept và hệ thống hình ảnh đồng bộ cho các chiến dịch lớn: Black Friday, Giáng Sinh, Halloween, FujiHome và các chương trình ưu đãi theo mùa.",
+      result: "✦ Black Friday · Giáng Sinh · Halloween",
+      client: "FujiHome · ASUS · Logitech · Chính Nhân",
+      year: "2023 — 2026",
+      scope: "Concept · Key Visual · Seasonal Campaign",
+      tools: "Photoshop, Illustrator, Canva, AI Gen",
+      badge: "./assets/icon-ai.png",
+      cover: { type: "image", src: "./assets/works/02-campaign/media-02.jpg" },
+      gallery: [
+        { type: "image", src: "./assets/works/02-campaign/media-02.jpg", label: "Black Friday — Build cấu hình giảm linh đình" },
+        { type: "image", src: "./assets/works/02-campaign/media-01.jpg", label: "FujiHome — Gia dụng chính hãng giá tốt" },
+        { type: "image", src: "./assets/works/02-campaign/media-05.jpg", label: "Halloween — Logitech Giải pháp hội họp" },
+        { type: "image", src: "./assets/works/02-campaign/media-03.jpg", label: "Giáng Sinh — ASUS NUC 15 Series" },
+        { type: "image", src: "./assets/works/02-campaign/media-04.jpg", label: "Giáng Sinh — Dell Laptop Campaign" }
+      ]
+    },
+    {
+      no: "03",
+      variant: "dl-v2",
+      pc: "#1d4ed8",
+      pb: "#dbeafe",
+      cat: "03 · Social Media",
+      title: "SOCIAL MEDIA DESIGN",
+      summary:
+        "Thiết kế hệ thống bài đăng đa ảnh (Album Facebook, TikTok & Digital Post) cho Nguyễn Kim, Chính Nhân, máy quét Ricoh với bố cục rõ ràng, bắt mắt và đồng bộ nhận diện.",
+      result: "✦ Facebook Album · TikTok · Digital Post",
+      client: "Nguyễn Kim · HP Poly · Ricoh · Chính Nhân",
+      year: "2023 — 2026",
+      scope: "Social Album · Product Cards · Templates",
+      tools: "Photoshop, Canva, CapCut, ChatGPT",
+      badge: "./assets/icon-canva.png",
+      cover: { type: "image", src: "./assets/works/03-social/media-03.jpg" },
+      gallery: [
+        { type: "image", src: "./assets/works/03-social/media-03.jpg", label: "Nguyễn Kim × HP Poly — Social Album" },
+        { type: "image", src: "./assets/works/03-social/media-02.jpg", label: "Giáng Sinh Gõ Cửa — Máy quét Ricoh" },
+        { type: "image", src: "./assets/works/03-social/media-01.jpg", label: "Chính Nhân — Social Media Series" }
+      ]
+    },
+    {
+      no: "04",
+      variant: "dl-v3",
+      pc: "#f59e0b",
+      pb: "#e0f2fe",
+      cat: "04 · E-commerce & Web",
+      title: "E-COMMERCE & WEBSITE DESIGN",
+      summary:
+        "Thiết kế banner website, pop-up trang chủ, thumbnail sản phẩm và giao diện chiến dịch thương mại điện tử cho Chính Nhân & Nguyễn Kim.",
+      result: "✦ Website Banner · Pop-up · Sàn TMĐT",
+      client: "Chính Nhân · Nguyễn Kim Computer",
+      year: "2023 — 2026",
+      scope: "Web Header · Hero Pop-up · E-commerce UI",
+      tools: "Photoshop, Illustrator, Antigravity",
+      badge: "./assets/icon-antigravity.png",
+      cover: { type: "image", src: "./assets/works/04-ecommerce/media-01.jpg" },
+      gallery: [
+        { type: "image", src: "./assets/works/04-ecommerce/media-01.jpg", label: "Chính Nhân — Black Friday Web Pop-up" },
+        { type: "image", src: "./assets/works/04-ecommerce/media-05.jpg", label: "Nguyễn Kim — Giao diện Noel Web Pop-up" },
+        { type: "image", src: "./assets/works/04-ecommerce/media-03.jpg", label: "Chính Nhân — Noel E-commerce Banner" },
+        { type: "image", src: "./assets/works/04-ecommerce/media-04.jpg", label: "Noel Website Campaign" },
+        { type: "image", src: "./assets/works/04-ecommerce/media-02.jpg", label: "NKC Website Layout" }
+      ]
+    },
+    {
+      no: "05",
+      variant: "dl-v0",
+      pc: "#1d4ed8",
+      pb: "#e0e7ff",
+      cat: "05 · Event & Print POSM",
+      title: "EVENT & PRINT DESIGN",
+      summary:
+        "Thiết kế trọn bộ nhận diện sự kiện & in ấn khổ lớn: Backdrop 7m×4m, màn hình LED, standee tĩnh & động, cổng chào Tết và giải Pickleball Nguyễn Kim mở rộng.",
+      result: "✦ 18 Ấn phẩm · Backdrop · LED · Standee",
+      client: "Dell · Autodesk · TechData · Nguyễn Kim",
+      year: "2023 — 2026",
+      scope: "Event Identity · Large Print · LED Screen",
+      tools: "Illustrator, Photoshop, After Effects",
+      badge: "./assets/icon-ai.png",
+      cover: { type: "image", src: "./assets/works/05-event/media-01.jpg" },
+      gallery: [
+        { type: "image", src: "./assets/works/05-event/media-01.jpg", label: "Sự kiện AI Trong Kỷ Nguyên Số — Key Visual" },
+        { type: "image", src: "./assets/works/05-event/media-02.jpg", label: "Backdrop Đón Khách — AI Kỷ Nguyên Số" },
+        { type: "image", src: "./assets/works/05-event/media-03.jpg", label: "Photobooth Check-in Sự Kiện" },
+        { type: "video", src: "./assets/works/05-event/media-04.mp4", label: "Standee Động LED (MP4) — AI Kỷ Nguyên Số" },
+        { type: "image", src: "./assets/works/05-event/media-06.jpg", label: "Màn Hình LED Sân Khấu Chính" },
+        { type: "image", src: "./assets/works/05-event/media-13.jpg", label: "Backdrop Gala Dinner Pickleball 4m×2.5m" },
+        { type: "image", src: "./assets/works/05-event/media-12.jpg", label: "Backdrop Sân Thi Đấu 7m×4m" },
+        { type: "image", src: "./assets/works/05-event/media-10.jpg", label: "Cổng Chào Tết Sự Kiện" },
+        { type: "image", src: "./assets/works/05-event/media-09.jpg", label: "Backdrop Thời Trang Giấy" },
+        { type: "image", src: "./assets/works/05-event/media-16.jpg", label: "Standee Gala 1m8×0.8m" }
+      ]
+    },
+    {
+      no: "06",
+      variant: "dl-v4",
+      pc: "#ff5a1f",
+      pb: "#dbeafe",
+      cat: "06 · Video & Motion",
+      title: "VIDEO & MOTION GRAPHICS",
+      summary:
+        "Sản xuất video quảng cáo (TVC, BIDV Cashback), motion graphics 16:9, video ngắn TikTok Storytelling & hậu kỳ âm thanh/chuyển động chuyên nghiệp.",
+      result: "✦ TVC · Motion Graphics · TikTok Story",
+      client: "BIDV · Bầu LPI · TikTok Series",
+      year: "2023 — 2026",
+      scope: "Video Editing · Motion Graphics · Storytelling",
+      tools: "After Effects, Premiere Pro, CapCut",
+      badge: "./assets/icon-ae.png",
+      cover: { type: "video", src: "./assets/works/06-video/media-01.mp4" },
+      gallery: [
+        { type: "video", src: "./assets/works/06-video/media-01.mp4", label: "BAU_LPI_16X9 — Motion & Commercial Video" },
+        { type: "video", src: "./assets/works/06-video/media-02.mp4", label: "BIDV CASHBACK — Quảng cáo & Motion" },
+        { type: "video", src: "./assets/works/06-video/media-05.mp4", label: "Đế Chế Ngầm (P1) — TikTok Storytelling" },
+        { type: "video", src: "./assets/works/05-event/media-04.mp4", label: "Standee Motion LED — AI Kỷ Nguyên Số" }
+      ]
+    },
+    {
+      no: "07",
+      variant: "dl-v5",
+      pc: "#1d4ed8",
+      pb: "#e0e7ff",
+      cat: "07 · AI Creative Projects",
+      title: "AI CREATIVE PROJECTS",
+      summary:
+        "Ứng dụng trí tuệ nhân tạo (ChatGPT, Claude, Grok AI, Google Antigravity) vào sáng tạo hình ảnh 3D, video AI chuyển động điện ảnh, nhân vật và tự động hóa quy trình thiết kế.",
+      result: "✦ AI Video · AI Image · Antigravity Automation",
+      client: "R&D & Ứng dụng Thực tế Doanh nghiệp",
+      year: "2024 — 2026",
+      scope: "Prompt Engineering · AI Video · Workflow",
+      tools: "ChatGPT, Claude, Antigravity, Grok AI",
+      badge: "./assets/icon-ai-img.png",
+      cover: { type: "video", src: "./assets/works/06-video/media-03.mp4" },
+      gallery: [
+        { type: "video", src: "./assets/works/06-video/media-03.mp4", label: "AI Video Generation 01 (Grok AI)" },
+        { type: "video", src: "./assets/works/06-video/media-04.mp4", label: "AI Video Generation 02 (Grok AI)" },
+        { type: "image", src: "./assets/works/05-event/media-01.jpg", label: "AI Trong Kỷ Nguyên Số — Visual Concept" },
+        { type: "image", src: "./assets/project-07.jpg", label: "AI Creative Studio & Workflow 3D" }
+      ]
+    }
+  ];
+  const caseModal = document.getElementById("caseModal");
+  const caseCount = document.getElementById("caseCount");
+  const caseCat = document.getElementById("caseCat");
+  const caseTitle = document.getElementById("caseTitle");
+  const caseHero = document.getElementById("caseHero");
+  const caseMeta = document.getElementById("caseMeta");
+  const caseDesc = document.getElementById("caseDesc");
+  const caseRes = document.getElementById("caseRes");
+  const caseGallery = document.getElementById("caseGallery");
+  const caseGalleryTitle = document.getElementById("caseGalleryTitle");
+  const caseNextTitle = document.getElementById("caseNextTitle");
+  let activeIdx = 0;
+
+  function setHeroMedia(item, title) {
+    if (item.type === "video") {
+      caseHero.innerHTML = `<video src="${item.src}" controls playsinline aria-label="${title}"></video>`;
+    } else {
+      caseHero.innerHTML = `<img src="${item.src}" alt="${title}" />`;
+    }
+  }
+
+  function renderCase(idx) {
+    activeIdx = (idx + PROJECTS.length) % PROJECTS.length;
+    const p = PROJECTS[activeIdx];
+    const next = PROJECTS[(activeIdx + 1) % PROJECTS.length];
+
+    caseModal.style.setProperty("--pc", p.pc);
+    caseModal.style.setProperty("--pb", p.pb);
+    caseCount.textContent = `${p.no} / 0${PROJECTS.length}`;
+    caseCat.textContent = p.cat;
+    caseTitle.textContent = p.title;
+    setHeroMedia(p.gallery[0], p.title);
+    caseMeta.innerHTML = `
+      <div><dt>Thương hiệu / Lĩnh vực</dt><dd>${p.client}</dd></div>
+      <div><dt>Thời gian</dt><dd>${p.year}</dd></div>
+      <div><dt>Phạm vi</dt><dd>${p.scope}</dd></div>
+      <div><dt>Công cụ</dt><dd>${p.tools}</dd></div>
+    `;
+    caseDesc.textContent = p.summary;
+    caseRes.textContent = p.result;
+    caseGalleryTitle.textContent = `Bộ sưu tập thực tế (${p.gallery.length} sản phẩm — bấm ảnh để phóng to)`;
+    const videos = p.gallery.map((item, i) => ({ ...item, i })).filter((x) => x.type === "video");
+    const images = p.gallery.map((item, i) => ({ ...item, i })).filter((x) => x.type === "image");
+    let html = "";
+    if (videos.length) {
+      html += `<div><h4 class="dl-gallery-subhead">Video &amp; Motion (${videos.length})</h4><div class="dl-gallery-videos">` +
+        videos.map((v) => `<div class="dl-gallery-item"><video src="${v.src}" controls preload="metadata" playsinline></video><span>${v.label}</span></div>`).join("") +
+        `</div></div>`;
+    }
+    if (images.length) {
+      html += `<div><h4 class="dl-gallery-subhead">Hình ảnh thiết kế (${images.length})</h4><div class="dl-gallery-masonry">` +
+        images.map((im) => `<div class="dl-gallery-item"><img src="${im.src}" alt="${im.label}" loading="lazy" style="cursor:pointer" data-preview-idx="${im.i}" /><span>${im.label}</span></div>`).join("") +
+        `</div></div>`;
+    }
+    caseGallery.innerHTML = html;
+    caseNextTitle.textContent = next.title;
+    caseModal.scrollTop = 0;
+  }
+
+  caseGallery?.addEventListener("click", (e) => {
+    const img = e.target.closest("[data-preview-idx]");
+    if (img) {
+      const item = PROJECTS[activeIdx].gallery[Number(img.dataset.previewIdx)];
+      setHeroMedia(item, item.label);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  });
+
+
+const paths=["01-commercial","02-campaign","03-social","04-ecommerce","05-event","06-video","07-ai"];renderCase(1);const go=n=>location.href=new URL(paths[(n+7)%7]+'/index.html',document.baseURI);const home=()=>location.href=new URL('index.html#works',document.baseURI);document.getElementById('casePrev').onclick=()=>go(1-1);document.getElementById('caseNext').onclick=()=>go(1+1);document.getElementById('caseNextBig').onclick=()=>go(1+1);document.getElementById('caseClose').onclick=home;document.getElementById('caseCloseBottom').onclick=home;</script></body></html>
