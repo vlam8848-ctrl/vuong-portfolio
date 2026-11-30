@@ -293,7 +293,7 @@
       title: "EVENT & PRINT DESIGN",
       summary:
         "Thiết kế trọn bộ nhận diện sự kiện & in ấn khổ lớn: Backdrop 7m×4m, màn hình LED, standee tĩnh & động, cổng chào Tết và giải Pickleball Nguyễn Kim mở rộng.",
-      result: "✦ 18 Ấn phẩm · Backdrop · LED · Standee",
+      result: "✦ Backdrop · LED · Standee",
       client: "Dell · Autodesk · TechData · Nguyễn Kim",
       year: "2023 — 2026",
       scope: "Event Identity · Large Print · LED Screen",
@@ -304,13 +304,21 @@
         { type: "image", src: "./assets/works/05-event/media-01.jpg", label: "Sự kiện AI Trong Kỷ Nguyên Số — Key Visual" },
         { type: "image", src: "./assets/works/05-event/media-02.jpg", label: "Backdrop Đón Khách — AI Kỷ Nguyên Số" },
         { type: "image", src: "./assets/works/05-event/media-03.jpg", label: "Photobooth Check-in Sự Kiện" },
-        { type: "video", src: "./assets/works/05-event/media-04.mp4", label: "Standee Động LED (MP4) — AI Kỷ Nguyên Số" },
+        { type: "video", src: "./assets/works/05-event/media-04.mp4", label: "Standee Động LED — AI Kỷ Nguyên Số" },
         { type: "image", src: "./assets/works/05-event/media-06.jpg", label: "Màn Hình LED Sân Khấu Chính" },
-        { type: "image", src: "./assets/works/05-event/media-13.jpg", label: "Backdrop Gala Dinner Pickleball 4m×2.5m" },
+        { type: "image", src: "./assets/works/05-event/media-07.jpg", label: "ASUS Expert Series — Nền tảng công nghệ AI" },
+        { type: "image", src: "./assets/works/05-event/media-05.jpg", label: "ASUS Expert Series — Thông tin sự kiện" },
+        { type: "image", src: "./assets/works/05-event/media-08.jpg", label: "Giải bóng đá NKC — Vươn tầm cao mới" },
         { type: "image", src: "./assets/works/05-event/media-12.jpg", label: "Backdrop Sân Thi Đấu 7m×4m" },
+        { type: "image", src: "./assets/works/05-event/media-13.jpg", label: "Backdrop Gala Dinner Pickleball 4m×2.5m" },
+        { type: "image", src: "./assets/works/05-event/media-11.jpg", label: "Pickleball Nguyễn Kim — Banner nhà tài trợ" },
+        { type: "image", src: "./assets/works/05-event/media-14.jpg", label: "Bảng thi đấu Pickleball Nguyễn Kim" },
+        { type: "image", src: "./assets/works/05-event/media-15.jpg", label: "Banner chào mừng vận động viên" },
+        { type: "image", src: "./assets/works/05-event/media-17.jpg", label: "Standee nhà tài trợ Pickleball" },
+        { type: "image", src: "./assets/works/05-event/media-16.jpg", label: "Standee Gala 1m8×0.8m" },
         { type: "image", src: "./assets/works/05-event/media-10.jpg", label: "Cổng Chào Tết Sự Kiện" },
         { type: "image", src: "./assets/works/05-event/media-09.jpg", label: "Backdrop Thời Trang Giấy" },
-        { type: "image", src: "./assets/works/05-event/media-16.jpg", label: "Standee Gala 1m8×0.8m" }
+        { type: "image", src: "./assets/works/05-event/media-18.jpg", label: "Back to School 2025" }
       ]
     },
     {
