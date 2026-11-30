@@ -249,19 +249,16 @@
       cat: "03 · Social Media",
       title: "SOCIAL MEDIA DESIGN",
       summary:
-        "Thiết kế hệ thống bài đăng đa ảnh (Album Facebook, TikTok & Digital Post) cho Nguyễn Kim, Chính Nhân, máy quét Ricoh với bố cục rõ ràng, bắt mắt và đồng bộ nhận diện.",
-      result: "✦ Facebook Album · TikTok · Digital Post",
-      client: "Nguyễn Kim · HP Poly · Ricoh · Chính Nhân",
+        "Thiết kế hệ thống bài đăng mạng xã hội, Social Album và Product Banner cho Nguyễn Kim, HP, Ricoh, Chính Nhân, Smart Connection, Silicon Power và Wanbo với bố cục đồng bộ, bắt mắt.",
+      result: "✦ Social Album · Digital Posts · Product Banner",
+      client: "Nguyễn Kim · HP · Ricoh · Chính Nhân · Smart Connection · Silicon Power · Wanbo",
       year: "2023 — 2026",
-      scope: "Social Album · Product Cards · Templates",
+      scope: "Social Media · Social Album · Product Banner · Digital Content · Creative Templates",
       tools: "Photoshop, Canva, CapCut, ChatGPT",
       badge: "./assets/icon-canva.png",
-      cover: { type: "image", src: "./assets/works/03-social/media-03.jpg" },
-      gallery: [
-        { type: "image", src: "./assets/works/03-social/media-03.jpg", label: "Nguyễn Kim × HP Poly — Social Album" },
-        { type: "image", src: "./assets/works/03-social/media-02.jpg", label: "Giáng Sinh Gõ Cửa — Máy quét Ricoh" },
-        { type: "image", src: "./assets/works/03-social/media-01.jpg", label: "Chính Nhân — Social Media Series" }
-      ]
+      manifestUrl: "./assets/works/03-social/manifest.json",
+      cover: { type: "image", src: "./assets/works/03-social/hp-officejet-pro-9730.jpg" },
+      gallery: []
     },
     {
       no: "04",
@@ -373,13 +370,19 @@
   }
 
   const worksList = document.getElementById("worksList");
+  const workArticles = [];
   if (worksList) {
     PROJECTS.forEach((p, idx) => {
       const article = document.createElement("article");
       article.className = `dl-wk ${p.variant}`;
       article.style.setProperty("--pc", p.pc);
       article.style.setProperty("--pb", p.pb);
-      const countLabel = `${p.gallery.length} sản phẩm · Bấm để xem`;
+      const countLabel = p.gallery.length
+        ? `${p.gallery.length} sản phẩm · Bấm để xem`
+        : "Khám phá bộ sưu tập · Bấm để xem";
+      const btnLabel = p.gallery.length
+        ? `Xem toàn bộ (${p.gallery.length}) sản phẩm →`
+        : "Xem toàn bộ sản phẩm →";
       article.innerHTML = `
         <button type="button" class="dl-media" data-open-case="${idx}" aria-label="Xem chi tiết ${p.title}">
           <span class="dl-mask">${renderCoverMarkup(p.cover, p.title, countLabel)}</span>
@@ -391,12 +394,48 @@
           <h3>${p.title}</h3>
           <p>${p.summary}</p>
           <span class="dl-res">${p.result}</span>
-          <button type="button" class="dl-w-btn" data-open-case="${idx}">Xem toàn bộ (${p.gallery.length}) sản phẩm →</button>
+          <button type="button" class="dl-w-btn" data-open-case="${idx}">${btnLabel}</button>
         </div>
       `;
       worksList.appendChild(article);
+      workArticles[idx] = article;
     });
   }
+
+  PROJECTS.forEach((p, idx) => {
+    if (!p.manifestUrl) return;
+    fetch(`${p.manifestUrl}?v=social-v2`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((manifest) => {
+        if (!manifest || !Array.isArray(manifest.artworks)) return;
+        const cat = manifest.category || {};
+        if (cat.heroSrc) {
+          p.cover = { type: "image", src: `./${cat.heroSrc}` };
+        }
+        if (Array.isArray(cat.brands) && cat.brands.length) {
+          p.client = cat.brands.join(" · ");
+        }
+        if (cat.scope) p.scope = cat.scope;
+        if (cat.year) p.year = cat.year;
+        if (Array.isArray(cat.tools) && cat.tools.length) {
+          p.tools = cat.tools.map((t) => t.name).join(", ");
+        }
+        p.gallery = manifest.artworks.map((art) => ({
+          type: "image",
+          src: `./${art.src}`,
+          label: art.title
+        }));
+
+        const article = workArticles[idx];
+        if (!article) return;
+        const countLabel = `${p.gallery.length} sản phẩm · Bấm để xem`;
+        const mask = article.querySelector(".dl-mask");
+        if (mask) mask.innerHTML = renderCoverMarkup(p.cover, p.title, countLabel);
+        const btn = article.querySelector(".dl-w-btn");
+        if (btn) btn.textContent = `Xem toàn bộ (${p.gallery.length}) sản phẩm →`;
+      })
+      .catch(() => {});
+  });
 
   /* 3D tilt hover on project media cards */
   document.querySelectorAll(".dl-media").forEach((card) => {

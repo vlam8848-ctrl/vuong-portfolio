@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "no": "03",
+    "slug": "03-social",
+    "title": "SOCIAL MEDIA DESIGN",
+    "heroImage": "hp-officejet-pro-9730.jpg",
+    "featuredFallback": "media-03.jpg",
+    "eyebrowLeft": "Selected works / 03 — 07",
+    "eyebrowRight": "Social media / Vietnam",
+    "concept": "MADE TO STOP THE SCROLL",
+    "brands": [
+      "Nguyễn Kim",
+      "HP",
+      "Ricoh",
+      "Chính Nhân",
+      "Smart Connection",
+      "Silicon Power",
+      "Wanbo"
+    ],
+    "year": "2023 — 2026",
+    "scope": "Social Media · Social Album · Product Banner · Digital Content · Creative Templates",
+    "tools": [
+      {
+        "name": "Photoshop",
+        "icon": "assets/icon-ps.png"
+      },
+      {
+        "name": "Canva",
+        "icon": "assets/icon-canva.png"
+      },
+      {
+        "name": "CapCut",
+        "icon": "assets/icon-capcut.png"
+      },
+      {
+        "name": "ChatGPT",
+        "icon": "assets/icon-chatgpt.png"
+      }
+    ],
+    "heroSrc": "assets/works/03-social/hp-officejet-pro-9730.jpg",
+    "heroAlt": "HP OfficeJet Pro 9730 (537P5C)",
+    "heroCaption": "Nguyễn Kim × HP · Máy in phun màu A3 đa năng",
+    "heroWidth": 2048,
+    "heroHeight": 1152
+  },
+  "filters": [
+    {
+      "id": "all",
+      "label": "All Works"
+    },
+    {
+      "id": "social-album",
+      "label": "Social Album"
+    },
+    {
+      "id": "laptop-pc",
+      "label": "Laptop & PC"
+    },
+    {
+      "id": "printer-scanner",
+      "label": "Printer & Scanner"
+    },
+    {
+      "id": "components-accessories",
+      "label": "Components & Accessories"
+    },
+    {
+      "id": "digital-posts",
+      "label": "Digital Posts"
+    },
+    {
+      "id": "seasonal-design",
+      "label": "Seasonal Design"
+    }
+  ],
+  "artworks": [
+    {
+      "id": "hp-officejet-pro-9730",
+      "file": "hp-officejet-pro-9730.jpg",
+      "src": "assets/works/03-social/hp-officejet-pro-9730.jpg",
+      "title": "HP OfficeJet Pro 9730 (537P5C)",
+      "subtitle": "Nguyễn Kim × HP · Máy in phun màu A3 đa năng",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "printer-scanner",
+        "digital-posts"
+      ],
+      "width": 2048,
+      "height": 1152,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "ricoh-sp-2230",
+      "file": "ricoh-sp-2230.jpg",
+      "src": "assets/works/03-social/ricoh-sp-2230.jpg",
+      "title": "Ricoh SP-2230 — Số hóa tài liệu",
+      "subtitle": "Nguyễn Kim × Ricoh · Máy quét tài liệu tốc độ cao",
+      "brand": "Nguyễn Kim · Ricoh",
+      "categories": [
+        "printer-scanner",
+        "digital-posts"
+      ],
+      "width": 2048,
+      "height": 1152,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "hp-probook-blue",
+      "file": "hp-probook-blue.jpg",
+      "src": "assets/works/03-social/hp-probook-blue.jpg",
+      "title": "HP ProBook — Hiệu năng bứt phá",
+      "subtitle": "Nguyễn Kim × HP · Series Laptop văn phòng thế hệ mới",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "laptop-pc",
+        "digital-posts"
+      ],
+      "width": 2048,
+      "height": 1152,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "silicon-power-ddr5",
+      "file": "silicon-power-ddr5.jpg",
+      "src": "assets/works/03-social/silicon-power-ddr5.jpg",
+      "title": "Silicon Power 32GB DDR5 5600MHz",
+      "subtitle": "Chính Nhân × Silicon Power · RAM Laptop SO-DIMM",
+      "brand": "Chính Nhân · Silicon Power",
+      "categories": [
+        "components-accessories",
+        "digital-posts"
+      ],
+      "width": 1672,
+      "height": 941,
+      "aspectRatio": 1.7768
+    },
+    {
+      "id": "wanbo-dali-1",
+      "file": "wanbo-dali-1.jpg",
+      "src": "assets/works/03-social/wanbo-dali-1.jpg",
+      "title": "Wanbo Dali 1 — Máy chiếu di động thông minh",
+      "subtitle": "Smart Connection × Wanbo · Giải trí vượt giới hạn",
+      "brand": "Smart Connection · Wanbo",
+      "categories": [
+        "components-accessories",
+        "digital-posts"
+      ],
+      "width": 1672,
+      "height": 941,
+      "aspectRatio": 1.7768
+    },
+    {
+      "id": "hp-probook-orange-stage",
+      "file": "hp-probook-orange-stage.jpg",
+      "src": "assets/works/03-social/hp-probook-orange-stage.jpg",
+      "title": "HP ProBook 4 G2i 14 — Đón đầu nhịp làm việc",
+      "subtitle": "Nguyễn Kim × HP · Bố cục sân khấu 3D & bảng giá",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "laptop-pc",
+        "digital-posts"
+      ],
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "hp-15-orange",
+      "file": "hp-15-orange.jpg",
+      "src": "assets/works/03-social/hp-15-orange.jpg",
+      "title": "HP 15-fd2184TU — Khởi động hiệu suất mới",
+      "subtitle": "Nguyễn Kim × HP · Intel Core Ultra 7 255U",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "laptop-pc",
+        "digital-posts"
+      ],
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "hp-probook-orange",
+      "file": "hp-probook-orange.jpg",
+      "src": "assets/works/03-social/hp-probook-orange.jpg",
+      "title": "HP ProBook 4 G2i 14 — Chuyển động cùng hiệu suất",
+      "subtitle": "Nguyễn Kim × HP · Trình bày đa cấu hình Doanh nghiệp",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "laptop-pc",
+        "digital-posts"
+      ],
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "hp-15-ultra7",
+      "file": "hp-15-ultra7.jpg",
+      "src": "assets/works/03-social/hp-15-ultra7.jpg",
+      "title": "HP 15-fd2184TU — Ultra 7 Hiệu năng bứt phá",
+      "subtitle": "Nguyễn Kim × HP · Key Visual công nghệ tương lai",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "laptop-pc",
+        "digital-posts"
+      ],
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": 1.7778
+    },
+    {
+      "id": "media-03",
+      "file": "media-03.jpg",
+      "src": "assets/works/03-social/media-03.jpg",
+      "title": "Nguyễn Kim × HP Poly — Social Album",
+      "subtitle": "Hệ thống bài đăng đa ảnh ra mắt đại lý phân phối",
+      "brand": "Nguyễn Kim · HP",
+      "categories": [
+        "social-album",
+        "components-accessories"
+      ],
+      "width": 662,
+      "height": 551,
+      "aspectRatio": 1.2015
+    },
+    {
+      "id": "media-02",
+      "file": "media-02.jpg",
+      "src": "assets/works/03-social/media-02.jpg",
+      "title": "Giáng Sinh Gõ Cửa — Máy quét Ricoh",
+      "subtitle": "Social Album chiến dịch mùa lễ hội cho dòng Ricoh SP",
+      "brand": "Ricoh",
+      "categories": [
+        "social-album",
+        "printer-scanner",
+        "seasonal-design"
+      ],
+      "width": 663,
+      "height": 551,
+      "aspectRatio": 1.2033
+    },
+    {
+      "id": "media-01",
+      "file": "media-01.jpg",
+      "src": "assets/works/03-social/media-01.jpg",
+      "title": "Chính Nhân — Black Friday Build Cấu Hình",
+      "subtitle": "Social Album đa khung hình ưu đãi Black Friday",
+      "brand": "Chính Nhân",
+      "categories": [
+        "social-album",
+        "laptop-pc",
+        "printer-scanner",
+        "components-accessories",
+        "seasonal-design"
+      ],
+      "width": 655,
+      "height": 550,
+      "aspectRatio": 1.1909
+    }
+  ]
+}
