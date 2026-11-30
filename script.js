@@ -109,18 +109,18 @@
       desc: "AI-assisted Coding & Creative Automation xây dựng giao diện và công cụ hỗ trợ thiết kế."
     },
     {
-      name: "Google Stitch",
-      category: "AI & Creative Tech",
-      icon: "./assets/icon-stitch.png",
-      pct: 91,
-      desc: "Thiết kế UI/UX App & Web bằng AI nhanh chóng từ prompt và wireframe."
-    },
-    {
-      name: "AI Image & Video",
+      name: "AI Image Gen",
       category: "AI & Creative Tech",
       icon: "./assets/icon-ai-img.png",
       pct: 94,
-      desc: "Tạo hình ảnh quảng cáo, video AI chuyển động điện ảnh và concept nhân vật."
+      desc: "Tạo hình ảnh quảng cáo, concept nhân vật và key visual chất lượng cao bằng AI."
+    },
+    {
+      name: "AI Video Gen",
+      category: "AI & Creative Tech",
+      icon: "./assets/icon-ai-vid.png",
+      pct: 88,
+      desc: "Sản xuất video AI, chuyển động điện ảnh và hiệu ứng thị giác sáng tạo."
     },
     {
       name: "AI Automation",
