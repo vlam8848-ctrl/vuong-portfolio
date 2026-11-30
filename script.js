@@ -334,7 +334,7 @@
       client: "BIDV · Bầu LPI · TikTok Series",
       year: "2023 — 2026",
       scope: "Video Editing · Motion Graphics · Storytelling",
-      tools: "After Effects, Premiere Pro, CapCut",
+      tools: "After Effects, Premiere Pro, CapCut, Gemini, Codex",
       badge: "./assets/icon-ae.png",
       cover: { type: "video", src: "./assets/works/06-video/media-01.mp4" },
       gallery: [
