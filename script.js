@@ -230,7 +230,7 @@
       client: "FujiHome · ASUS · Logitech · Chính Nhân",
       year: "2023 — 2026",
       scope: "Concept · Key Visual · Seasonal Campaign",
-      tools: "Photoshop, Illustrator, Canva, AI Gen",
+      tools: "Photoshop, Illustrator, Canva, ChatGPT",
       badge: "./assets/icon-ai.png",
       cover: { type: "image", src: "./assets/works/02-campaign/media-02.jpg" },
       gallery: [
