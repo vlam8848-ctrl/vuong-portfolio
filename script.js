@@ -232,7 +232,7 @@
       scope: "Concept · Key Visual · Seasonal Campaign",
       tools: "Photoshop, Illustrator, Canva, ChatGPT",
       badge: "./assets/icon-ai.png",
-      cover: { type: "image", src: "./assets/works/02-campaign/media-02.jpg" },
+      cover: { type: "image", src: "./assets/works/02-campaign/media-03.jpg" },
       gallery: [
         { type: "image", src: "./assets/works/02-campaign/media-02.jpg", label: "Black Friday — Build cấu hình giảm linh đình" },
         { type: "image", src: "./assets/works/02-campaign/media-01.jpg", label: "FujiHome — Gia dụng chính hãng giá tốt" },
