@@ -1947,7 +1947,7 @@ video {
   aspect-ratio: 3 / 2;
   cursor: pointer;
   perspective: 900px;
-  width: min(440px, 86vw);
+  width: min(460px, 88vw);
   background: transparent;
   border: 0;
   margin: 70px auto 0;
@@ -1962,7 +1962,7 @@ video {
 }
 
 .dl-env-back {
-  background: linear-gradient(#1e40af, #1e3a8a);
+  background: linear-gradient(180deg, #1e3a8a, #172554);
   border-radius: 22px;
   position: absolute;
   inset: 0;
@@ -1971,22 +1971,23 @@ video {
 
 .dl-note {
   text-align: left;
-  min-height: 84%;
+  height: 114%;
   z-index: 1;
   opacity: 0;
+  pointer-events: none;
   background: #fffdf8 repeating-linear-gradient(#0000 0 27px, #dbeafe 27px 28px);
   border-radius: 14px;
   display: grid;
   align-content: start;
   justify-items: start;
   gap: 6px;
-  padding: 22px 24px;
+  padding: 20px 22px 92px;
   position: absolute;
-  top: 8%;
-  left: 7%;
-  right: 7%;
-  transform: translateY(12%);
-  box-shadow: 0 6px 20px #0000001f;
+  top: 6%;
+  left: 8%;
+  right: 8%;
+  transform: translateY(10%) scale(0.95);
+  box-shadow: 0 6px 24px #0f172a26;
   transition: transform 0.9s 0.2s var(--spring), opacity 0.3s 0.15s;
 }
 
@@ -1999,7 +2000,7 @@ video {
   font-family: var(--hd);
   font-weight: 800;
   letter-spacing: -0.02em;
-  font-size: clamp(17px, 1.9vw, 22px);
+  font-size: clamp(16px, 1.85vw, 22px);
   line-height: 1.22;
 }
 
@@ -2022,7 +2023,7 @@ video {
 
 .dl-env-front {
   z-index: 2;
-  clip-path: polygon(0 18%, 50% 62%, 100% 18%, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
   background: linear-gradient(160deg, #3b82f6, #2563eb 60%, #1d4ed8);
   border-radius: 22px;
   position: absolute;
@@ -2032,15 +2033,15 @@ video {
 .dl-flap {
   z-index: 3;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
-  transform-origin: top;
-  height: 64%;
-  background: linear-gradient(#60a5fa, #3b82f6);
+  transform-origin: top center;
+  height: 60%;
+  background: linear-gradient(180deg, #60a5fa, #3b82f6);
   border-radius: 22px 22px 0 0;
   position: absolute;
   top: 0;
   left: 0;
   right: 0;
-  transition: transform 0.7s var(--ease), z-index 0s 0.35s;
+  transition: transform 0.7s var(--ease), z-index 0s 0.35s, filter 0.7s var(--ease);
 }
 
 .dl-seal {
@@ -2062,12 +2063,16 @@ video {
 }
 
 .dl-env-open {
-  margin-top: calc(min(440px, 86vw) / 2.17391 + 50px);
+  animation: none;
+  margin-top: calc(min(460px, 88vw) * 0.46 + 44px);
 }
 
 .dl-env-open .dl-flap {
   z-index: 0;
-  transform: rotateX(180deg);
+  clip-path: polygon(3% 0, 97% 0, 50% 100%);
+  border-radius: 0;
+  transform: rotateX(180deg) scaleY(1.1);
+  filter: brightness(0.92);
 }
 
 .dl-env-open .dl-seal {
@@ -2077,7 +2082,8 @@ video {
 
 .dl-env-open .dl-note {
   opacity: 1;
-  transform: translateY(-86%);
+  pointer-events: auto;
+  transform: translateY(-54%) scale(1);
 }
 
 .dl-env-hint {
@@ -2228,8 +2234,11 @@ video {
   .dl-case-cols { grid-template-columns: 1fr; }
 
   .dl-env { margin-top: 40px; }
-  .dl-env-open { margin-top: calc(39.56vw + 34px); }
-  .dl-note { padding: 16px 18px; }
+  .dl-env-open { margin-top: calc(88vw * 0.48 + 44px); }
+  .dl-note { padding: 14px 16px 86px; gap: 4px; }
+  .dl-note em { font-size: 16px; }
+  .dl-note-mail { font-size: 12.5px; }
+  .dl-note-sign { font-size: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
