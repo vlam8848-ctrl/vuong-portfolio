@@ -9,15 +9,15 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23192B58'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' fill='%23EC5C27' font-family='sans-serif' font-weight='800' font-size='32'>V</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
   <style>
     :root {
       --ink: #192B58;
       --blue: #1944C4;
       --orange: #EC5C27;
-      --cream: #F5F2E9;
-      --paper: #FAF8F3;
-      --line: rgba(25, 43, 88, 0.14);
+      --cream: #F8F6F0;
+      --white: #FFFFFF;
+      --line: rgba(25, 43, 88, 0.13);
       --muted: #526180;
     }
 
@@ -25,14 +25,14 @@
     html, body {
       margin: 0;
       padding: 0;
-      background: #E2DDD0;
+      background: #E5E2D9;
       color: var(--ink);
-      font: 11px/1.52 'Plus Jakarta Sans', sans-serif;
+      font: 10.6px/1.54 'Plus Jakarta Sans', sans-serif;
     }
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
 
-    /* Web-only toolbar */
+    /* Web Toolbar */
     .pdf-toolbar {
       position: sticky;
       top: 0;
@@ -46,7 +46,7 @@
       gap: 16px;
       flex-wrap: wrap;
       backdrop-filter: blur(12px);
-      box-shadow: 0 10px 28px rgba(15, 23, 42, .22);
+      box-shadow: 0 10px 28px rgba(15, 23, 42, .2);
     }
     .pdf-toolbar-title { font-weight: 800; font-size: 13px; letter-spacing: -.02em; }
     .pdf-toolbar-title i { color: var(--orange); font-style: normal; }
@@ -73,22 +73,23 @@
       justify-items: center;
     }
 
-    /* Strict A4 Portrait Canvas */
+    /* Strict A4 Canvas */
     .page {
       width: 210mm;
       height: 297mm;
-      background: var(--cream);
+      background: var(--white);
       position: relative;
       overflow: hidden;
-      padding: 13mm 14mm 12mm;
+      padding: 13mm 15mm 11mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 24px 60px rgba(15, 23, 42, .18);
+      box-shadow: 0 24px 60px rgba(15, 23, 42, .16);
       page-break-after: always;
       break-after: page;
     }
     .page:last-child { page-break-after: auto; break-after: auto; }
+    .page.cream { background: var(--cream); }
 
     @page { size: A4 portrait; margin: 0; }
     @media print {
@@ -98,172 +99,119 @@
       .page { box-shadow: none; margin: 0; }
     }
 
-    /* Running Header & Footer */
+    /* Minimal Running Bar */
     .p-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid var(--line);
       padding-bottom: 7px;
-      margin-bottom: 10px;
-      font-size: 8.8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 8.5px;
       font-weight: 800;
-      letter-spacing: .16em;
+      letter-spacing: .18em;
       text-transform: uppercase;
-      color: var(--orange);
+      color: var(--muted);
       flex-shrink: 0;
     }
-    .p-head span:last-child { color: var(--muted); }
+    .p-head strong { color: var(--blue); }
     .p-foot {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-top: 1px solid var(--line);
       padding-top: 7px;
-      margin-top: 8px;
-      font-size: 8.5px;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--muted);
-      flex-shrink: 0;
-    }
-
-    /* Shared Editorial Titles */
-    .p-title {
-      font-size: 29px;
-      line-height: 1.05;
-      letter-spacing: -.04em;
-      font-weight: 800;
-      margin: 0 0 5px;
-      color: var(--ink);
-    }
-    .p-title em {
-      font-family: 'Playfair Display', serif;
-      font-style: italic;
-      font-weight: 500;
-      color: var(--orange);
-    }
-    .p-sub {
-      font-size: 10.6px;
-      color: var(--muted);
-      margin: 0 0 9px;
-      max-width: 165mm;
-    }
-    .meta-strip {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
       border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      padding: 7px 0;
-      margin-bottom: 10px;
+      font-size: 8.2px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
       flex-shrink: 0;
     }
-    .meta-strip small {
-      display: block;
-      font-size: 8px;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      color: var(--orange);
-      font-weight: 800;
-    }
-    .meta-strip b { font-size: 9.8px; line-height: 1.32; display: block; margin-top: 2px; color: var(--ink); }
 
-    /* ==================== PAGE 01: EDITORIAL SWISS AGENCY COVER ==================== */
+    /* ==================== PAGE 01: ULTRA-CLEAN EDITORIAL COVER ==================== */
     .cover-page {
-      background: var(--cream);
-      padding: 13mm 14mm 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
+      padding: 14mm 15mm 0;
+      background: var(--white);
     }
-    .cov-masthead {
+    .cov-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-bottom: 9px;
+      padding-bottom: 8px;
       border-bottom: 1px solid var(--line);
       font-size: 8.8px;
       font-weight: 800;
       letter-spacing: .18em;
       text-transform: uppercase;
       color: var(--ink);
-      flex-shrink: 0;
     }
-    .cov-masthead span:last-child { color: var(--orange); }
+    .cov-top span:last-child { color: var(--orange); }
 
-    .cov-hero {
-      padding: 10mm 0 8mm;
-      flex-shrink: 0;
+    .cov-title-wrap {
+      padding: 14mm 0 10mm;
     }
-    .cov-eyebrow {
+    .cov-kicker {
       font-size: 9.5px;
       font-weight: 800;
       letter-spacing: .2em;
       text-transform: uppercase;
-      color: var(--orange);
-      margin-bottom: 8px;
+      color: var(--blue);
+      margin-bottom: 10px;
     }
-    .cov-h1 {
-      margin: 0 0 10px;
-      font-size: 56px;
-      line-height: 0.98;
-      letter-spacing: -.045em;
-      font-weight: 800;
+    .cov-display {
+      margin: 0;
+      font-family: 'Oswald', 'Plus Jakarta Sans', sans-serif;
+      font-size: 76px;
+      line-height: 0.92;
+      font-weight: 700;
+      letter-spacing: -.01em;
+      text-transform: uppercase;
       color: var(--ink);
     }
-    .cov-h1 em {
+    .cov-display em {
       display: block;
       font-family: 'Playfair Display', serif;
       font-style: italic;
       font-weight: 500;
+      font-size: 48px;
+      line-height: 1.08;
+      text-transform: none;
+      letter-spacing: -.02em;
       color: var(--orange);
-      margin-top: 2px;
-    }
-    .cov-lead-row {
-      display: grid;
-      grid-template-columns: 1.25fr .75fr;
-      gap: 14mm;
-      align-items: end;
-      border-top: 1px solid var(--line);
-      padding-top: 10px;
-      margin-top: 10px;
-    }
-    .cov-lead-row p {
-      margin: 0;
-      font-size: 11px;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-    .cov-kpis {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      border-left: 1px solid var(--line);
-      padding-left: 12px;
-    }
-    .cov-kpi b {
-      display: block;
-      font-size: 22px;
-      line-height: 1;
-      letter-spacing: -.04em;
-      color: var(--ink);
-      font-weight: 800;
-    }
-    .cov-kpi span {
-      display: block;
-      font-size: 8px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .08em;
-      color: var(--muted);
       margin-top: 4px;
     }
+    .cov-subrow {
+      margin-top: 12mm;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 12mm;
+      align-items: start;
+    }
+    .cov-subrow p {
+      margin: 0;
+      font-size: 11px;
+      line-height: 1.62;
+      color: var(--muted);
+    }
+    .cov-meta-list {
+      border-left: 2px solid var(--blue);
+      padding-left: 12px;
+      display: grid;
+      gap: 5px;
+      font-size: 9.5px;
+    }
+    .cov-meta-list div b {
+      display: block;
+      font-size: 7.8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
 
-    /* Full-bleed Bottom Visual Anchor: Zero floating cutout */
-    .cov-stage {
-      margin: 0 -14mm;
+    .cov-bottom {
+      margin: 0 -15mm;
       flex: 1;
       min-height: 0;
       display: grid;
@@ -272,448 +220,748 @@
       color: #fff;
       overflow: hidden;
     }
-    .cov-info {
-      padding: 12mm 10mm 11mm 14mm;
+    .cov-bottom-left {
+      padding: 12mm 10mm 11mm 15mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      border-right: 1px solid rgba(255, 255, 255, 0.14);
     }
-    .cov-name-kicker {
-      font-size: 8.5px;
-      font-weight: 800;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: #FFBA8E;
-      margin-bottom: 5px;
-    }
-    .cov-name {
+    .cov-author {
       margin: 0 0 4px;
-      font-size: 27px;
-      line-height: 1.08;
-      letter-spacing: -.03em;
-      font-weight: 800;
+      font-family: 'Oswald', sans-serif;
+      font-size: 30px;
+      line-height: 1.05;
+      letter-spacing: .02em;
+      text-transform: uppercase;
       color: #fff;
     }
     .cov-role {
       font-size: 10px;
-      font-weight: 600;
       color: #CBD5E1;
       margin: 0;
     }
-    .cov-index-title {
-      font-size: 8px;
-      font-weight: 800;
-      letter-spacing: .18em;
+    .cov-year-big {
+      font-family: 'Oswald', sans-serif;
+      font-size: 56px;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.14);
+      letter-spacing: .02em;
+    }
+    .cov-bottom-foot {
+      font-size: 8.6px;
+      letter-spacing: .1em;
       text-transform: uppercase;
       color: #93C5FD;
-      margin-bottom: 6px;
-    }
-    .cov-index {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4px 10px;
-      font-size: 9px;
-      color: #E2E8F0;
+      border-top: 1px solid rgba(255, 255, 255, .16);
       padding-top: 8px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
     }
-    .cov-index div b { color: var(--orange); margin-right: 4px; font-weight: 800; }
-    .cov-contact-mini {
-      font-size: 9px;
-      color: #CBD5E1;
-      padding-top: 8px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      letter-spacing: .04em;
-    }
-
-    /* Portrait Panel: Anchored flush at bottom-center with zero gap */
-    .cov-photo-panel {
+    .cov-portrait-stage {
       position: relative;
-      background:
-        radial-gradient(circle at 52% 28%, rgba(236, 92, 39, 0.28) 0%, transparent 56%),
-        radial-gradient(circle at 20% 80%, rgba(25, 68, 196, 0.55) 0%, transparent 60%),
-        linear-gradient(160deg, #1E3570 0%, #111F44 100%);
-      overflow: hidden;
       height: 100%;
-    }
-    .cov-photo-panel::before {
-      content: 'CREATIVE STUDIO';
-      position: absolute;
-      top: 12mm;
-      right: 12mm;
-      font-size: 8px;
-      font-weight: 800;
-      letter-spacing: .2em;
-      color: rgba(255, 255, 255, 0.5);
+      background: linear-gradient(155deg, #1E3775 0%, #101D3E 100%);
+      overflow: hidden;
     }
     .cov-portrait-img {
       position: absolute;
       left: 50%;
       bottom: 0;
       transform: translateX(-50%);
-      height: 96%;
+      height: 95%;
       width: auto;
       max-width: none;
       object-fit: contain;
       object-position: bottom center;
-      filter: drop-shadow(0 16px 32px rgba(8, 13, 30, 0.5));
     }
 
-    /* ==================== PAGE 02: EXECUTIVE PROFILE & CAPABILITIES ==================== */
-    .p2-layout {
+    /* ==================== PAGE 02: CLEAN RESUME CV (INSPIRED BY HUYNH TRI + NHI HUYNH) ==================== */
+    .cv-page {
+      background: var(--white);
+      padding: 13mm 15mm 11mm;
+      justify-content: space-between;
+    }
+    .cv-hero {
       display: grid;
-      grid-template-columns: .94fr 1.06fr;
-      gap: 12px;
+      grid-template-columns: 36mm 1fr;
+      gap: 9mm;
+      align-items: start;
+      padding: 4mm 0 6mm;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .cv-avatar-box {
+      width: 36mm;
+      height: 44mm;
+      border-radius: 6px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #E2EBFA 0%, #CBD8F0 100%);
+      position: relative;
+    }
+    .cv-avatar-box img {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      height: 98%;
+      width: auto;
+      max-width: none;
+      object-fit: contain;
+      object-position: bottom;
+    }
+    .cv-eyebrow {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+    .cv-name {
+      margin: 0 0 7px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 42px;
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+    .cv-bio {
+      margin: 0;
+      font-size: 10.2px;
+      line-height: 1.56;
+      color: #2B364F;
+    }
+
+    .cv-body {
+      display: grid;
+      grid-template-columns: .78fr 1.22fr;
+      gap: 11mm;
       flex: 1;
+      padding: 6mm 0 4mm;
       min-height: 0;
     }
-    .col-stack { display: flex; flex-direction: column; gap: 10px; }
-    .panel {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 11px 13px;
+    .cv-col { display: flex; flex-direction: column; gap: 6mm; }
+    .cv-sec-title {
+      font-family: 'Oswald', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin: 0 0 3.5mm;
+      padding-bottom: 2mm;
+      border-bottom: 1px solid var(--line);
     }
-    .panel.navy { background: var(--ink); color: #fff; border-color: var(--ink); }
-    .panel.cream-sub { background: var(--paper); }
-    .kicker {
+    .cv-block-list { display: grid; gap: 4mm; }
+    .cv-subitem b {
+      display: block;
+      font-size: 10.2px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+    .cv-subitem p {
+      margin: 0;
+      font-size: 9.4px;
+      line-height: 1.48;
+      color: var(--muted);
+    }
+
+    /* Outline Pill Tags (Huỳnh Trí CV style) */
+    .cv-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .cv-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--blue);
+      color: var(--ink);
+      font-size: 8.6px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    /* Clean Tools Split (Visual vs AI like R R Sakir / Nhi Huỳnh) */
+    .cv-tool-group { margin-bottom: 4mm; }
+    .cv-tool-group:last-child { margin-bottom: 0; }
+    .cv-tool-label {
       font-size: 8px;
       font-weight: 800;
-      letter-spacing: .16em;
+      letter-spacing: .12em;
       text-transform: uppercase;
       color: var(--orange);
       margin-bottom: 4px;
-      display: block;
     }
-    .panel.navy .kicker { color: #FFBA8E; }
-    .panel h3 { margin: 0 0 6px; font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; }
-    .panel p { margin: 0 0 6px; font-size: 9.8px; color: var(--muted); line-height: 1.55; }
-    .panel p:last-child { margin-bottom: 0; }
-    .panel.navy p { color: #D8E2FA; }
-    .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
-    .chip {
-      font-size: 8.8px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: var(--cream);
-      color: var(--ink);
-    }
-    .exp-cols {
+    .cv-tools-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 7px;
-      margin-top: 6px;
+      gap: 5px;
     }
-    .exp-box {
-      background: var(--cream);
-      border-radius: 8px;
-      padding: 8px;
-    }
-    .exp-box b { display: block; font-size: 9.6px; color: var(--blue); margin-bottom: 4px; }
-    .exp-box ul { margin: 0; padding-left: 12px; font-size: 8.6px; color: var(--ink); line-height: 1.46; }
-    .tools-mini {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-top: 6px;
-    }
-    .tool-mini {
+    .cv-tool {
       display: flex;
       align-items: center;
       gap: 5px;
-      padding: 5px 6px;
-      border: 1px solid rgba(255, 255, 255, .18);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, .07);
-      font-size: 8.4px;
+      font-size: 8.6px;
       font-weight: 700;
+      color: var(--ink);
+      padding: 3px 0;
+    }
+    .cv-tool img { width: 17px; height: 17px; object-fit: contain; border-radius: 4px; flex-shrink: 0; }
+    .cv-tool span.badge {
+      width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: var(--ink);
       color: #fff;
+      display: inline-grid;
+      place-items: center;
+      font-size: 8px;
+      flex-shrink: 0;
     }
-    .tool-mini img { width: 17px; height: 17px; object-fit: contain; border-radius: 4px; flex-shrink: 0; }
-    .milestone-list { display: grid; gap: 6px; margin-top: 4px; }
-    .milestone {
-      display: grid;
-      grid-template-columns: 20px 1fr;
-      gap: 8px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--line);
-      font-size: 9.1px;
-      line-height: 1.45;
-      color: var(--muted);
-    }
-    .milestone:last-child { border-bottom: 0; padding-bottom: 0; }
-    .milestone b { color: var(--orange); font-size: 10.5px; }
-    .milestone strong { display: block; font-size: 9.8px; color: var(--ink); margin-bottom: 1px; }
 
-    /* ==================== ARTWORK EXHIBITION GRIDS ==================== */
-    .art-grid {
-      display: grid;
-      gap: 8px;
-      flex: 1;
-      align-content: start;
-      min-height: 0;
+    /* Clean Timeline Experience Column */
+    .cv-exp-list { display: grid; gap: 4.5mm; }
+    .cv-exp-item {
+      position: relative;
+      padding-left: 14px;
+      border-left: 1px dashed rgba(25, 68, 196, 0.35);
     }
-    .art-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
-    .art-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
-    .art-card {
-      background: #fff;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
+    .cv-exp-item::before {
+      content: '';
+      position: absolute;
+      left: -3.5px;
+      top: 4px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
     }
-    .art-card.span-2 { grid-column: 1 / -1; }
-    .art-frame {
-      background: #F0EFEA;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 0;
-      overflow: hidden;
-    }
-    .art-frame img {
-      max-width: 100%;
-      max-height: 100%;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-    .art-card.h-hero .art-frame { height: 76mm; }
-    .art-card.h-med .art-frame { height: 52mm; }
-    .art-card.h-tall .art-frame { height: 58mm; }
-    .art-card.h-sm .art-frame { height: 42mm; }
-    .art-cap {
-      padding: 5px 9px;
-      border-top: 1px solid var(--line);
+    .cv-exp-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       gap: 8px;
-      background: #fff;
+      margin-bottom: 2px;
     }
-    .art-cap strong { font-size: 9.2px; color: var(--ink); font-weight: 700; }
-    .art-cap span { font-size: 8px; color: var(--orange); font-weight: 800; letter-spacing: .06em; white-space: nowrap; }
+    .cv-exp-head strong {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .cv-exp-head span {
+      font-size: 8.8px;
+      font-weight: 700;
+      color: var(--blue);
+      white-space: nowrap;
+    }
+    .cv-exp-sub {
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--orange);
+      margin-bottom: 2px;
+    }
+    .cv-exp-item p {
+      margin: 0;
+      font-size: 9.4px;
+      line-height: 1.48;
+      color: var(--muted);
+    }
 
-    .split-half {
+    /* Clean Bottom Contact Bar (Huỳnh Trí CV style) */
+    .cv-contact-bar {
+      border-top: 1.5px solid var(--ink);
+      padding-top: 4mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .cv-contact-bar h4 {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 17px;
+      color: var(--blue);
+      letter-spacing: .04em;
+    }
+    .cv-contact-items {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-size: 9.6px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .cv-ci { display: flex; align-items: center; gap: 6px; }
+    .cv-ci-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      display: inline-grid;
+      place-items: center;
+      font-size: 9px;
+    }
+
+    /* ==================== PAGE 03: CREATIVE WORKFLOW & TABLE OF CONTENTS ==================== */
+    .wf-page {
+      background: var(--white);
+      padding: 13mm 15mm 0;
+    }
+    .wf-intro {
+      padding: 4mm 0 5mm;
+    }
+    .wf-eyebrow {
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 7px;
+    }
+    .wf-title {
+      margin: 0 0 7px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 36px;
+      line-height: 1.1;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .wf-title em {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 500;
+      text-transform: none;
+      color: var(--blue);
+    }
+    .wf-lead {
+      margin: 0;
+      font-size: 10.5px;
+      color: var(--muted);
+      max-width: 155mm;
+    }
+
+    /* 5-Stage Linear Agency Workflow */
+    .wf-flow {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      padding: 5mm 0 7mm;
+      border-top: 1px solid var(--line);
+    }
+    .wf-step {
+      padding-top: 6px;
+      border-top: 2px solid var(--blue);
+    }
+    .wf-step:nth-child(4) { border-top-color: var(--orange); }
+    .wf-step-num {
+      font-family: 'Oswald', sans-serif;
+      font-size: 22px;
+      line-height: 1;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .wf-step:nth-child(4) .wf-step-num { color: var(--orange); }
+    .wf-step strong {
+      display: block;
+      font-size: 9.8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .wf-step p {
+      margin: 0;
+      font-size: 8.6px;
+      line-height: 1.44;
+      color: var(--muted);
+    }
+
+    /* Full-bleed Bold Table of Contents Band (inspired by Nhi Huỳnh red spread) */
+    .toc-band {
+      margin: 0 -15mm;
+      flex: 1;
+      min-height: 0;
+      background: var(--ink);
+      color: #fff;
+      padding: 10mm 15mm 9mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .toc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid rgba(255, 255, 255, .18);
+      padding-bottom: 6px;
+    }
+    .toc-head h3 {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 28px;
+      color: #fff;
+    }
+    .toc-head span {
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #FFBA8E;
+    }
+    .toc-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      flex: 1;
+      align-content: center;
+    }
+    .toc-col {
+      display: grid;
+      gap: 6mm;
+      padding: 4mm 0;
+    }
+    .toc-col:first-child { padding-right: 10mm; border-right: 1px solid rgba(255, 255, 255, .2); }
+    .toc-col:last-child { padding-left: 10mm; }
+    .toc-row {
+      display: grid;
+      grid-template-columns: 38px 1fr auto;
+      gap: 10px;
+      align-items: center;
+    }
+    .toc-num {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--orange);
+    }
+    .toc-name strong {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .toc-name small {
+      display: block;
+      font-size: 8.5px;
+      color: #CBD5E1;
+      margin-top: 1px;
+    }
+    .toc-pg {
+      font-size: 8.5px;
+      font-weight: 800;
+      color: #93C5FD;
+      letter-spacing: .1em;
+    }
+    .toc-foot {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, .18);
+      padding-top: 7px;
+      font-size: 8.2px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #94A3B8;
+    }
+
+    /* ==================== EXHIBITION CATEGORY HEADERS & FRAMELESS GALLERY ==================== */
+    .cat-header {
+      padding: 3mm 0 5px;
+    }
+    .cat-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .cat-title {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 32px;
+      line-height: 1;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .cat-title em {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 500;
+      text-transform: none;
+      color: var(--orange);
+    }
+    .cat-sub {
+      margin: 5px 0 7px;
+      font-size: 10px;
+      color: var(--muted);
+    }
+    .cat-meta {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 6px 0;
+      font-size: 9.2px;
+    }
+    .cat-meta small {
+      display: block;
+      font-size: 7.5px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 1px;
+    }
+    .cat-meta b { color: var(--ink); font-weight: 700; }
+
+    /* Clean Unboxed Gallery Items (Bớt rối rắm: no clunky double cards) */
+    .ex-grid {
+      display: grid;
+      gap: 8px 10px;
+      flex: 1;
+      align-content: start;
+      min-height: 0;
+      padding: 6px 0 4px;
+    }
+    .ex-grid.c2 { grid-template-columns: repeat(2, 1fr); }
+    .ex-grid.c3 { grid-template-columns: repeat(3, 1fr); }
+    .ex-item {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .ex-item.span-2 { grid-column: 1 / -1; }
+    .ex-img-box {
+      width: 100%;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      min-height: 0;
+    }
+    .ex-img-box img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    .ex-item.h-hero .ex-img-box { height: 78mm; }
+    .ex-item.h-tall .ex-img-box { height: 59mm; }
+    .ex-item.h-med .ex-img-box { height: 54mm; }
+    .ex-item.h-sm .ex-img-box { height: 43mm; }
+    .ex-cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 8.8px;
+    }
+    .ex-cap strong { font-weight: 700; color: var(--ink); }
+    .ex-cap span { font-size: 7.8px; font-weight: 800; color: var(--orange); letter-spacing: .06em; white-space: nowrap; }
+
+    .split-sec {
       display: grid;
       gap: 10px;
       flex: 1;
     }
-    .half-block { display: flex; flex-direction: column; }
-    .half-head {
+    .split-sec-block { display: flex; flex-direction: column; }
+    .split-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 4px;
+      margin-bottom: 7px;
     }
-    .half-head h3 { margin: 0; font-size: 16.5px; font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
-    .half-head span { font-size: 8.5px; font-weight: 800; color: var(--orange); text-transform: uppercase; letter-spacing: .1em; }
+    .split-head h3 {
+      margin: 0;
+      font-family: 'Oswald', sans-serif;
+      font-size: 20px;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .split-head h3 em {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 500;
+      text-transform: none;
+      color: var(--orange);
+    }
+    .split-head span {
+      font-size: 8px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
 
-    /* ==================== PAGE 08: DARK CONTENT PRODUCTION SPREAD ==================== */
+    /* ==================== PAGE 09: 08 SOCIAL VIDEO DARK SPREAD ==================== */
     .dark-page {
-      background: linear-gradient(155deg, #0D1428 0%, #16244B 60%, #101933 100%);
+      background: #0F172A;
       color: #fff;
     }
-    .dark-page .p-title { color: #fff; }
-    .dark-page .p-head { border-color: rgba(255, 255, 255, .16); }
-    .dark-page .p-head span:last-child,
-    .dark-page .p-foot { color: #94A3B8; border-color: rgba(255, 255, 255, .16); }
-    .dark-page .p-sub { color: #CBD5E1; }
-    .wf-bar {
+    .dark-page .p-head { border-color: rgba(255, 255, 255, .15); color: #94A3B8; }
+    .dark-page .p-head strong { color: #FFBA8E; }
+    .dark-page .p-foot { border-color: rgba(255, 255, 255, .15); color: #94A3B8; }
+    .dark-page .cat-title { color: #fff; }
+    .dark-page .cat-sub { color: #CBD5E1; }
+
+    .wf8-strip {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
-      gap: 4px;
-      margin-bottom: 10px;
+      gap: 5px;
+      margin: 4px 0 9px;
     }
-    .wf-pill {
-      background: rgba(255, 255, 255, .07);
-      border: 1px solid rgba(255, 255, 255, .14);
-      border-radius: 8px;
-      padding: 5px 4px;
-      text-align: center;
-      font-size: 7.8px;
-      font-weight: 800;
+    .wf8-item {
+      border-top: 2px solid var(--orange);
+      padding-top: 4px;
+      font-size: 8px;
+      font-weight: 700;
       color: #E2E8F0;
     }
-    .wf-pill b { display: block; color: #FFBA8E; font-size: 9px; }
-    .brands-pdf {
-      display: grid;
-      gap: 9px;
-      flex: 1;
-    }
-    .brand-pdf-card {
-      border-radius: 12px;
-      padding: 9px 11px;
+    .wf8-item b { display: block; color: #FFBA8E; font-size: 9px; }
+
+    .social-rows { display: grid; gap: 9px; flex: 1; }
+    .social-row {
       display: grid;
       grid-template-columns: .92fr 1.08fr;
       gap: 10px;
       align-items: center;
-    }
-    .brand-pdf-card.ndt { background: #171B26; border: 1px solid rgba(217, 138, 58, .45); color: #F5F2E9; }
-    .brand-pdf-card.bnnl { background: #FFF9EC; border: 1px solid #F97316; color: #192B58; }
-    .brand-pdf-card.xdxd { background: #F1FBF4; border: 1px solid #008F3A; color: #123121; }
-    .bp-info-top { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
-    .bp-info-top img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 2px solid var(--orange); }
-    .bp-info-top h4 { margin: 0; font-size: 13px; font-weight: 800; }
-    .bp-info-top small { display: block; font-size: 8.2px; font-weight: 800; color: var(--orange); letter-spacing: .08em; }
-    .bp-desc { margin: 0 0 6px; font-size: 9.2px; opacity: .88; line-height: 1.48; }
-    .bp-links { font-size: 8.5px; font-weight: 800; opacity: .92; }
-    .bp-thumbs {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
-    }
-    .bp-thumb {
-      aspect-ratio: 9 / 15.5;
+      padding: 9px 11px;
       border-radius: 8px;
+    }
+    .social-row.ndt { background: #182035; border: 1px solid rgba(255, 186, 142, .3); color: #F8F6F0; }
+    .social-row.bnnl { background: #FFFDF7; color: #192B58; }
+    .social-row.xdxd { background: #F2FBF5; color: #123121; }
+    .sr-top { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+    .sr-top img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--orange); }
+    .sr-top h4 { margin: 0; font-size: 12.5px; font-weight: 800; }
+    .sr-top small { display: block; font-size: 7.8px; font-weight: 800; letter-spacing: .1em; color: var(--orange); }
+    .sr-desc { margin: 0 0 6px; font-size: 9px; line-height: 1.46; opacity: .88; }
+    .sr-stats { font-size: 8.2px; font-weight: 800; opacity: .92; }
+    .sr-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .sr-thumb {
+      aspect-ratio: 9 / 15.5;
+      background: #070B16;
+      border-radius: 6px;
       overflow: hidden;
-      background: #0B1120;
       position: relative;
     }
-    .bp-thumb img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
-    .bp-thumb span {
+    .sr-thumb img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+    .sr-thumb span {
       position: absolute;
       left: 4px;
       bottom: 4px;
       background: rgba(15, 23, 42, .88);
       color: #fff;
-      font-size: 7.4px;
+      font-size: 7.2px;
       font-weight: 800;
       padding: 2px 5px;
       border-radius: 99px;
     }
 
-    /* ==================== PAGE 09: CLEAN AGENCY CLOSING (NO LINK GRID) ==================== */
+    /* ==================== PAGE 10: CLEAN THANK YOU / CLOSING ==================== */
     .close-page {
-      background: var(--ink);
-      color: #fff;
-      justify-content: space-between;
+      background: var(--white);
+      color: var(--ink);
     }
-    .close-page .p-head { border-color: rgba(255, 255, 255, .16); color: #FFBA8E; }
-    .close-page .p-head span:last-child { color: #94A3B8; }
-    .close-page .p-foot { border-color: rgba(255, 255, 255, .16); color: #94A3B8; }
-
-    .close-center {
+    .close-body {
       flex: 1;
       display: flex;
       flex-direction: column;
       justify-content: center;
       gap: 14mm;
-      padding: 0 6mm;
     }
-    .close-eyebrow {
-      font-size: 9.5px;
+    .close-kicker {
+      font-size: 9px;
       font-weight: 800;
-      letter-spacing: .22em;
+      letter-spacing: .2em;
       text-transform: uppercase;
-      color: #FFBA8E;
-      margin-bottom: 10px;
+      color: var(--blue);
+      margin-bottom: 8px;
     }
     .close-h2 {
-      margin: 0 0 12px;
-      font-size: 52px;
-      line-height: 1.0;
-      letter-spacing: -.045em;
-      font-weight: 800;
-      color: #fff;
+      margin: 0 0 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 58px;
+      line-height: 0.96;
+      text-transform: uppercase;
+      color: var(--ink);
     }
     .close-h2 em {
       display: block;
       font-family: 'Playfair Display', serif;
       font-style: italic;
       font-weight: 500;
+      font-size: 46px;
+      line-height: 1.08;
+      text-transform: none;
       color: var(--orange);
-      margin-top: 3px;
+      margin-top: 2px;
     }
-    .close-statement {
-      font-size: 12px;
-      line-height: 1.7;
-      color: #CBD5E1;
-      max-width: 140mm;
+    .close-note {
       margin: 0;
+      font-size: 11.5px;
+      line-height: 1.68;
+      color: var(--muted);
+      max-width: 145mm;
     }
-    .close-contact-grid {
+    .close-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      gap: 12px;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1.5px solid var(--ink);
       padding: 14px 0;
     }
-    .cc-item small {
+    .close-grid small {
       display: block;
-      font-size: 8px;
+      font-size: 7.8px;
       font-weight: 800;
       letter-spacing: .16em;
       text-transform: uppercase;
-      color: #93C5FD;
+      color: var(--blue);
       margin-bottom: 4px;
     }
-    .cc-item strong {
-      font-size: 12px;
-      font-weight: 700;
-      color: #fff;
-      display: block;
-    }
-    .close-services {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
-    .cs-col small {
-      display: block;
-      font-size: 8px;
-      font-weight: 800;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: #FFBA8E;
-      margin-bottom: 5px;
-    }
-    .cs-col p {
-      margin: 0;
-      font-size: 10px;
-      line-height: 1.55;
-      color: #E2E8F0;
-    }
+    .close-grid strong { font-size: 11.5px; font-weight: 800; color: var(--ink); }
 
-    /* Mobile Web Viewer Only */
     @media screen and (max-width: 820px) {
-      .page {
-        width: 100%;
-        height: auto;
-        min-height: auto;
-        padding: 20px 16px;
-        gap: 16px;
-      }
-      .cover-page { padding: 18px 16px 0; }
-      .cov-h1 { font-size: 38px; }
-      .cov-lead-row, .cov-stage, .p2-layout, .exp-cols, .meta-strip,
-      .art-grid.cols-2, .art-grid.cols-3, .brand-pdf-card,
-      .close-contact-grid, .close-services {
+      .page { width: 100%; height: auto; min-height: auto; padding: 20px 16px; gap: 16px; }
+      .cover-page, .wf-page { padding: 18px 16px 0; }
+      .cov-display { font-size: 46px; }
+      .cov-display em { font-size: 32px; }
+      .cov-subrow, .cov-bottom, .cv-hero, .cv-body, .wf-flow, .toc-cols,
+      .cat-meta, .ex-grid.c2, .ex-grid.c3, .social-row, .close-grid {
         grid-template-columns: 1fr !important;
       }
-      .cov-kpis { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-top: 10px; }
-      .cov-stage { margin: 0 -16px; }
-      .cov-info { border-right: 0; padding: 20px 16px; }
-      .cov-photo-panel { min-height: 300px; }
-      .wf-bar { grid-template-columns: repeat(4, 1fr); }
-      .tools-mini { grid-template-columns: repeat(2, 1fr); }
-      .close-h2 { font-size: 36px; }
-      .close-center { padding: 16px 0; }
+      .cov-bottom, .toc-band { margin: 0 -16px; }
+      .cov-bottom-left { padding: 20px 16px; }
+      .cov-portrait-stage { min-height: 300px; }
+      .toc-band { padding: 22px 16px; }
+      .toc-col:first-child { padding-right: 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.16); }
+      .toc-col:last-child { padding-left: 0; }
+      .wf8-strip { grid-template-columns: repeat(4, 1fr); }
+      .cv-contact-bar { flex-direction: column; align-items: flex-start; }
+      .cv-contact-items { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .close-h2 { font-size: 40px; }
+      .close-h2 em { font-size: 30px; }
     }
   </style>
 </head>
 <body>
   <header class="pdf-toolbar no-print">
-    <div class="pdf-toolbar-title">VƯƠNG<i>.</i> PORTFOLIO LOOKBOOK (9 TRANG A4)</div>
+    <div class="pdf-toolbar-title">VƯƠNG<i>.</i> PORTFOLIO PDF LOOKBOOK (10 TRANG A4)</div>
     <div class="pdf-toolbar-actions">
       <a class="pdf-btn primary" href="assets/Lam-Quoc-Vuong-Portfolio.pdf" download="Lam-Quoc-Vuong-Portfolio.pdf">⬇ Tải file PDF chính thức</a>
       <button class="pdf-btn" type="button" onclick="window.print()">🖨 In / Xuất PDF trực tiếp</button>
@@ -726,521 +974,605 @@
     <!-- ==================== PAGE 01: EDITORIAL COVER ==================== -->
     <section class="page cover-page">
       <div>
-        <header class="cov-masthead">
-          <span>LÂM QUỐC VƯƠNG — PORTFOLIO 2026</span>
-          <span>EDITION 01—08 · HO CHI MINH CITY</span>
+        <header class="cov-top">
+          <span>LÂM QUỐC VƯƠNG</span>
+          <span>PORTFOLIO LOOKBOOK · 2023—2026</span>
         </header>
 
-        <div class="cov-hero">
-          <div class="cov-eyebrow">CREATIVE DESIGNER · MULTIMEDIA · AI WORKFLOWS</div>
-          <h1 class="cov-h1">
-            Visual Storytelling
-            <em>Across Every Screen.</em>
+        <div class="cov-title-wrap">
+          <div class="cov-kicker">GRAPHIC DESIGNER · MULTIMEDIA · AI CREATIVE</div>
+          <h1 class="cov-display">
+            PORTFOLIO
+            <em>Visual &amp; Creative Storytelling.</em>
           </h1>
-          <div class="cov-lead-row">
+          <div class="cov-subrow">
             <p>
-              Tuyển tập các dự án Thiết kế Đồ họa Quảng cáo, Chiến dịch Marketing, Social Media,
-              E-commerce, Ấn phẩm Sự kiện, Video Motion, AI Creative và Sản xuất Nội dung Kênh Số
-              thực hiện từ 2023 đến 2026.
+              Hồ sơ năng lực tổng hợp các dự án Thiết kế Đồ họa Quảng cáo, Chiến dịch Marketing,
+              Social Media, E-commerce, Ấn phẩm Sự kiện, Video Motion, AI Creative và Sản xuất
+              Nội dung Kênh Số thực chiến.
             </p>
-            <div class="cov-kpis">
-              <div class="cov-kpi"><b>03+</b><span>Năm K/N</span></div>
-              <div class="cov-kpi"><b>08</b><span>Lĩnh Vực</span></div>
-              <div class="cov-kpi"><b>12+</b><span>Tools &amp; AI</span></div>
+            <div class="cov-meta-list">
+              <div><b>EXPERIENCE</b>03+ Years Practical Work</div>
+              <div><b>DISCIPLINES</b>08 Creative Categories</div>
+              <div><b>LOCATION</b>Thủ Đức, TP. Hồ Chí Minh</div>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="cov-stage">
-        <div class="cov-info">
+      <div class="cov-bottom">
+        <div class="cov-bottom-left">
           <div>
-            <div class="cov-name-kicker">DESIGNER &amp; CREATIVE PRODUCER</div>
-            <h2 class="cov-name">Lâm Quốc Vương</h2>
+            <h2 class="cov-author">LÂM QUỐC VƯƠNG</h2>
             <p class="cov-role">Graphic Designer | Multimedia Designer | AI Creative Designer</p>
           </div>
-
-          <div>
-            <div class="cov-index-title">LOOKBOOK CONTENTS</div>
-            <div class="cov-index">
-              <div><b>01</b> Commercial Design</div>
-              <div><b>05</b> Event &amp; Print POSM</div>
-              <div><b>02</b> Marketing Campaign</div>
-              <div><b>06</b> Video &amp; Motion</div>
-              <div><b>03</b> Social Media Design</div>
-              <div><b>07</b> AI Creative Projects</div>
-              <div><b>04</b> E-commerce &amp; Web</div>
-              <div><b>08</b> Social Video Content</div>
-            </div>
-          </div>
-
-          <div class="cov-contact-mini">
-            LAMQUOCVUONG0106@GMAIL.COM · 0949 461 106 · THỦ ĐỨC, TP. HCM
-          </div>
+          <div class="cov-year-big">2026</div>
+          <div class="cov-bottom-foot">SELECTED WORKS · DESIGN SYSTEM · MOTION &amp; AI</div>
         </div>
 
-        <div class="cov-photo-panel">
+        <div class="cov-portrait-stage">
           <img class="cov-portrait-img" src="assets/designer-portrait.png" alt="Lâm Quốc Vương">
         </div>
       </div>
     </section>
 
-    <!-- ==================== PAGE 02: EXECUTIVE PROFILE & CAPABILITIES ==================== -->
-    <section class="page">
-      <div class="p-head"><span>01 — PROFILE &amp; CAPABILITIES</span><span>LÂM QUỐC VƯƠNG · CREATIVE PROFILE</span></div>
+    <!-- ==================== PAGE 02: CLEAN RESUME CV ==================== -->
+    <section class="page cv-page">
+      <div class="p-head"><strong>01 — RESUME / CURRICULUM VITAE</strong><span>LÂM QUỐC VƯƠNG · 2026</span></div>
 
-      <div class="p2-layout">
-        <div class="col-stack">
-          <div class="panel">
-            <span class="kicker">01 · ABOUT ME | GIỚI THIỆU</span>
-            <h3>Lâm Quốc Vương</h3>
-            <p>Graphic Designer với 3 năm kinh nghiệm trong lĩnh vực thiết kế đồ họa, truyền thông đa phương tiện và sáng tạo nội dung kỹ thuật số. Chuyên phát triển ý tưởng, thiết kế hình ảnh quảng cáo, xây dựng nhận diện thương hiệu, sản xuất video và triển khai ấn phẩm trên đa nền tảng.</p>
-            <p>Chủ động nghiên cứu và ứng dụng trí tuệ nhân tạo (AI) vào quy trình sáng tạo nhằm tối ưu hiệu suất, nâng cao chất lượng sản phẩm và mở rộng khả năng triển khai thực tế.</p>
-          </div>
+      <header class="cv-hero">
+        <div class="cv-avatar-box">
+          <img src="assets/designer-portrait.png" alt="Lâm Quốc Vương">
+        </div>
+        <div>
+          <div class="cv-eyebrow">RESUME | GRAPHIC DESIGNER | MULTIMEDIA &amp; AI | 2026</div>
+          <h2 class="cv-name">LÂM QUỐC VƯƠNG</h2>
+          <p class="cv-bio">
+            Graphic &amp; Multimedia Designer với 03 năm kinh nghiệm thực chiến thiết kế ấn phẩm truyền thông số,
+            Key Visual chiến dịch Marketing, giao diện E-commerce, ấn phẩm sự kiện khổ lớn và sản xuất Video Social Media.
+            Chủ động ứng dụng AI vào quy trình sáng tạo nhằm tối ưu tốc độ triển khai, chất lượng thị giác và hiệu quả truyền thông.
+          </p>
+        </div>
+      </header>
 
-          <div class="panel navy">
-            <span class="kicker">07 · CAREER OBJECTIVE</span>
-            <h3>Định hướng Creative Designer đa năng</h3>
-            <p>Kết hợp hài hòa giữa Thiết kế đồ họa, Truyền thông đa phương tiện và Công nghệ AI — tạo ra sản phẩm sáng tạo không chỉ có giá trị thẩm mỹ mà còn mang lại hiệu quả truyền thông và đáp ứng mục tiêu kinh doanh của doanh nghiệp.</p>
-          </div>
-
-          <div class="panel cream-sub">
-            <span class="kicker">06 · PERSONAL STRENGTHS | THẾ MẠNH</span>
-            <div class="chips">
-              <span class="chip">Creative Thinking</span>
-              <span class="chip">Visual Communication</span>
-              <span class="chip">Problem Solving</span>
-              <span class="chip">Tech Adaptability</span>
-              <span class="chip">Time Management</span>
-              <span class="chip">Teamwork</span>
-              <span class="chip">Continuous Learning</span>
+      <div class="cv-body">
+        <div class="cv-col">
+          <div>
+            <h3 class="cv-sec-title">CHUYÊN MÔN CHÍNH</h3>
+            <div class="cv-block-list">
+              <div class="cv-subitem">
+                <b>Graphic &amp; Brand Design</b>
+                <p>Advertising Banner, Key Visual, Social Media, E-commerce UI, Poster &amp; Large-format POSM, Retouching.</p>
+              </div>
+              <div class="cv-subitem">
+                <b>Multimedia &amp; Social Video</b>
+                <p>Content Planning, Scriptwriting, Filming, Video Editing, 2D Motion Graphics, Short-form 9:16.</p>
+              </div>
+              <div class="cv-subitem">
+                <b>AI &amp; Creative Technology</b>
+                <p>AI Visual &amp; Video Gen, Prompt Engineering, Creative Workflow Automation, AI-assisted Production.</p>
+              </div>
             </div>
           </div>
 
-          <div class="panel navy">
-            <span class="kicker">03 · SOFTWARE &amp; AI ECOSYSTEM</span>
-            <div class="tools-mini">
-              <div class="tool-mini"><img src="assets/icon-ps.png" alt="Ps">Ps</div>
-              <div class="tool-mini"><img src="assets/icon-ai.png" alt="Ai">Ai</div>
-              <div class="tool-mini"><img src="assets/icon-canva.png" alt="Canva">Canva</div>
-              <div class="tool-mini"><img src="assets/icon-ae.png" alt="Ae">Ae</div>
-              <div class="tool-mini"><img src="assets/icon-pr.png" alt="Pr">Pr</div>
-              <div class="tool-mini"><img src="assets/icon-capcut.png" alt="CapCut">CapCut</div>
-              <div class="tool-mini"><img src="assets/icon-chatgpt.png" alt="ChatGPT">ChatGPT</div>
-              <div class="tool-mini"><img src="assets/icon-claude.png" alt="Claude">Claude</div>
-              <div class="tool-mini"><img src="assets/icon-antigravity.png" alt="Antigravity">Antigravity</div>
-              <div class="tool-mini"><span>✦</span>Gemini</div>
-              <div class="tool-mini"><span>∅</span>Grok AI</div>
-              <div class="tool-mini"><span>&gt;_</span>Codex</div>
+          <div>
+            <h3 class="cv-sec-title">KỸ NĂNG</h3>
+            <div class="cv-pills">
+              <span class="cv-pill">Creative Thinking</span>
+              <span class="cv-pill">Visual Layout</span>
+              <span class="cv-pill">Typography</span>
+              <span class="cv-pill">Lên ý tưởng</span>
+              <span class="cv-pill">Storytelling</span>
+              <span class="cv-pill">AI Workflow</span>
+              <span class="cv-pill">Time Management</span>
+              <span class="cv-pill">Teamwork</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="cv-sec-title">CÔNG CỤ &amp; AI</h3>
+            <div class="cv-tool-group">
+              <div class="cv-tool-label">Visual &amp; Motion Tools</div>
+              <div class="cv-tools-row">
+                <div class="cv-tool"><img src="assets/icon-ps.png" alt="Ps">Photoshop</div>
+                <div class="cv-tool"><img src="assets/icon-ai.png" alt="Ai">Illustrator</div>
+                <div class="cv-tool"><img src="assets/icon-ae.png" alt="Ae">After Effects</div>
+                <div class="cv-tool"><img src="assets/icon-pr.png" alt="Pr">Premiere Pro</div>
+                <div class="cv-tool"><img src="assets/icon-canva.png" alt="Canva">Canva</div>
+                <div class="cv-tool"><img src="assets/icon-capcut.png" alt="CapCut">CapCut</div>
+              </div>
+            </div>
+            <div class="cv-tool-group">
+              <div class="cv-tool-label">AI Creative Ecosystem</div>
+              <div class="cv-tools-row">
+                <div class="cv-tool"><img src="assets/icon-chatgpt.png" alt="ChatGPT">ChatGPT</div>
+                <div class="cv-tool"><img src="assets/icon-claude.png" alt="Claude">Claude</div>
+                <div class="cv-tool"><img src="assets/icon-antigravity.png" alt="Antigravity">Antigravity</div>
+                <div class="cv-tool"><span class="badge">✦</span>Gemini</div>
+                <div class="cv-tool"><span class="badge">∅</span>Grok AI</div>
+                <div class="cv-tool"><span class="badge">&gt;_</span>Codex</div>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="col-stack">
-          <div class="panel">
-            <span class="kicker">02 · MY EXPERTISE | CHUYÊN MÔN</span>
-            <div class="exp-cols">
-              <div class="exp-box">
-                <b>Graphic Design</b>
-                <ul>
-                  <li>Advertising Banner</li>
-                  <li>Social Media Design</li>
-                  <li>E-commerce Design</li>
-                  <li>Branding &amp; Identity</li>
-                  <li>Poster &amp; POSM</li>
-                  <li>Typography &amp; Layout</li>
-                  <li>Photo Retouching</li>
-                </ul>
+        <div class="cv-col">
+          <div>
+            <h3 class="cv-sec-title">KINH NGHIỆM LÀM VIỆC</h3>
+            <div class="cv-exp-list">
+              <div class="cv-exp-item">
+                <div class="cv-exp-head">
+                  <strong>Key Visual &amp; Chiến dịch Marketing</strong>
+                  <span>2023 — 2026</span>
+                </div>
+                <div class="cv-exp-sub">ASUS ProArt · Logitech · FujiHome · Chính Nhân · Nguyễn Kim</div>
+                <p>Phát triển concept chủ đạo, thiết kế Key Visual thương mại, banner sản phẩm công nghệ và ấn phẩm khuyến mãi theo mùa (Black Friday, Giáng Sinh, 20/11, Halloween).</p>
               </div>
-              <div class="exp-box">
-                <b>Multimedia &amp; Video</b>
-                <ul>
-                  <li>Video Editing</li>
-                  <li>Motion Graphics</li>
-                  <li>Short-form Video</li>
-                  <li>Visual Effects</li>
-                  <li>Creative Storytelling</li>
-                  <li>Script &amp; Storyboard</li>
-                </ul>
-              </div>
-              <div class="exp-box">
-                <b>AI &amp; Creative Tech</b>
-                <ul>
-                  <li>AI Image Gen</li>
-                  <li>AI Video Gen</li>
-                  <li>AI Content Creation</li>
-                  <li>Prompt Engineering</li>
-                  <li>AI Workflow Optimization</li>
-                  <li>AI-assisted Coding</li>
-                  <li>Creative Automation</li>
-                </ul>
-              </div>
-            </div>
-          </div>
 
-          <div class="panel" style="flex:1;">
-            <span class="kicker">04 · WORK EXPERIENCE (3 YEARS)</span>
-            <div class="milestone-list">
-              <div class="milestone"><b>01</b><div><strong>Key Visual &amp; Chiến dịch Marketing</strong>Thiết kế hình ảnh quảng cáo, phát triển concept, Key Visual cho chương trình khuyến mãi &amp; nhận diện thương hiệu.</div></div>
-              <div class="milestone"><b>02</b><div><strong>Website Banner &amp; Thương mại điện tử</strong>Thiết kế banner website, pop-up trang chủ, thumbnail sản phẩm và giao diện landing page bán hàng.</div></div>
-              <div class="milestone"><b>03</b><div><strong>Ấn phẩm Sự kiện &amp; In ấn POSM</strong>Thiết kế poster, backdrop 7m×4m, màn hình LED, standee, bảng hiệu và cổng chào sự kiện.</div></div>
-              <div class="milestone"><b>04</b><div><strong>Sản xuất Video &amp; Social Content</strong>Xây dựng ý tưởng, kịch bản, storyboard, quay dựng và hậu kỳ video quảng cáo, TVC &amp; Social Media.</div></div>
-              <div class="milestone"><b>05</b><div><strong>Phối hợp Liên phòng ban &amp; AI Workflow</strong>Làm việc chặt chẽ cùng Marketing, Sales, đối tác và ứng dụng AI tối ưu quy trình sáng tạo.</div></div>
+              <div class="cv-exp-item">
+                <div class="cv-exp-head">
+                  <strong>Social Media Design &amp; E-commerce UI</strong>
+                  <span>2023 — 2026</span>
+                </div>
+                <div class="cv-exp-sub">Nguyễn Kim · HP · Ricoh · Smart Connection · Silicon Power</div>
+                <p>Xây dựng hệ thống bài đăng mạng xã hội, Social Album, Product Card, banner website, pop-up trang chủ và giao diện tối ưu tỷ lệ chuyển đổi bán hàng.</p>
+              </div>
+
+              <div class="cv-exp-item">
+                <div class="cv-exp-head">
+                  <strong>Ấn phẩm Sự kiện &amp; In ấn POSM Khổ lớn</strong>
+                  <span>2024 — 2026</span>
+                </div>
+                <div class="cv-exp-sub">Dell · Autodesk · TechData · ASUS Business · Lenovo · HP</div>
+                <p>Thiết kế trọn bộ nhận diện sự kiện doanh nghiệp: Backdrop sân khấu 7m×4m, màn hình LED hội nghị, Gala Dinner, photobooth, standee và cổng chào.</p>
+              </div>
+
+              <div class="cv-exp-item">
+                <div class="cv-exp-head">
+                  <strong>Sản xuất Video &amp; Phát triển Kênh Social</strong>
+                  <span>2024 — 2026</span>
+                </div>
+                <div class="cv-exp-sub">Người Dẫn Truyện · Bé Nghĩa Năng Lượng · Xe Điện Xứ Dừa (SG.CR)</div>
+                <p>Tham gia trọn quy trình Research, viết kịch bản, quay dựng, Motion Graphics và ứng dụng AI sản xuất chuỗi video 9:16 đa kênh (TikTok &amp; Facebook Reels).</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="p-foot"><span>LAMQUOCVUONG0106@GMAIL.COM · 0949 461 106</span><span>PAGE 02 / 09</span></div>
+      <div class="cv-contact-bar">
+        <h4>THÔNG TIN LIÊN HỆ</h4>
+        <div class="cv-contact-items">
+          <div class="cv-ci"><span class="cv-ci-dot">☎</span><span>0949 461 106</span></div>
+          <div class="cv-ci"><span class="cv-ci-dot">✉</span><span>lamquocvuong0106@gmail.com</span></div>
+          <div class="cv-ci"><span class="cv-ci-dot">⌖</span><span>Thủ Đức, TP. Hồ Chí Minh</span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== PAGE 03: 01 COMMERCIAL & ADVERTISING ==================== -->
-    <section class="page">
-      <div class="p-head"><span>SELECTED WORKS / 01</span><span>COMMERCIAL &amp; ADVERTISING DESIGN</span></div>
+    <!-- ==================== PAGE 03: CREATIVE WORKFLOW & TABLE OF CONTENTS ==================== -->
+    <section class="page wf-page">
       <div>
-        <h2 class="p-title">01 · Commercial &amp; <em>Advertising.</em></h2>
-        <p class="p-sub">Thiết kế hình ảnh quảng cáo sản phẩm công nghệ, thiết bị điện tử với ánh sáng studio nổi bật và bố cục kích thích mua hàng.</p>
-        <div class="meta-strip">
+        <div class="p-head"><strong>02 — METHODOLOGY &amp; INDEX</strong><span>DESIGN WORKFLOW · CONTENTS</span></div>
+        <div class="wf-intro">
+          <div class="wf-eyebrow">STANDARDIZED CREATIVE WORKFLOW</div>
+          <h2 class="wf-title">Quy trình Sáng tạo <em>Từ Ý tưởng đến Thành phẩm</em></h2>
+          <p class="wf-lead">Mỗi dự án được triển khai theo lộ trình 5 giai đoạn rõ ràng, đảm bảo tính thẩm mỹ đồng bộ, đúng thông điệp thương hiệu và tối ưu thời gian sản xuất.</p>
+        </div>
+
+        <div class="wf-flow">
+          <div class="wf-step">
+            <div class="wf-step-num">01</div>
+            <strong>Brief &amp; Research</strong>
+            <p>Phân tích mục tiêu chiến dịch, đối tượng khách hàng, thông điệp chính và yêu cầu nền tảng.</p>
+          </div>
+          <div class="wf-step">
+            <div class="wf-step-num">02</div>
+            <strong>Concept &amp; Script</strong>
+            <p>Đề xuất ý tưởng thị giác, moodboard định hướng, bố cục Key Visual hoặc kịch bản video.</p>
+          </div>
+          <div class="wf-step">
+            <div class="wf-step-num">03</div>
+            <strong>Design &amp; Produce</strong>
+            <p>Triển khai thiết kế đồ họa, retouch sản phẩm, quay dựng video và motion graphics chi tiết.</p>
+          </div>
+          <div class="wf-step">
+            <div class="wf-step-num">04</div>
+            <strong>AI Acceleration</strong>
+            <p>Ứng dụng ChatGPT, Claude, Grok AI, Gemini tối ưu bối cảnh, motion và tốc độ biến thể.</p>
+          </div>
+          <div class="wf-step">
+            <div class="wf-step-num">05</div>
+            <strong>Adapt &amp; Deliver</strong>
+            <p>Kiểm soát màu sắc, in ấn hoặc xuất đa định dạng Social, Web, LED trước khi phát hành.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="toc-band">
+        <div class="toc-head">
+          <h3>table of contents</h3>
+          <span>08 CREATIVE DISCIPLINES</span>
+        </div>
+
+        <div class="toc-cols">
+          <div class="toc-col">
+            <a class="toc-row" href="#sec-01">
+              <div class="toc-num">01</div>
+              <div class="toc-name"><strong>Commercial &amp; Advertising</strong><small>Key Visual công nghệ &amp; banner quảng cáo sản phẩm</small></div>
+              <div class="toc-pg">P. 04</div>
+            </a>
+            <a class="toc-row" href="#sec-02">
+              <div class="toc-num">02</div>
+              <div class="toc-name"><strong>Marketing Campaign</strong><small>Chiến dịch thương hiệu &amp; khuyến mãi theo mùa</small></div>
+              <div class="toc-pg">P. 05</div>
+            </a>
+            <a class="toc-row" href="#sec-03">
+              <div class="toc-num">03</div>
+              <div class="toc-name"><strong>Social Media Design</strong><small>Hệ thống Social Post, Album &amp; Digital Visuals</small></div>
+              <div class="toc-pg">P. 06</div>
+            </a>
+            <a class="toc-row" href="#sec-04">
+              <div class="toc-num">04</div>
+              <div class="toc-name"><strong>E-commerce &amp; Web UI</strong><small>Giao diện thương mại điện tử, pop-up &amp; web banner</small></div>
+              <div class="toc-pg">P. 05</div>
+            </a>
+          </div>
+
+          <div class="toc-col">
+            <a class="toc-row" href="#sec-05">
+              <div class="toc-num">05</div>
+              <div class="toc-name"><strong>Event &amp; Print POSM</strong><small>Backdrop sự kiện 7m×4m, LED sân khấu &amp; cổng chào</small></div>
+              <div class="toc-pg">P. 07</div>
+            </a>
+            <a class="toc-row" href="#sec-06">
+              <div class="toc-num">06</div>
+              <div class="toc-name"><strong>Video &amp; Motion Graphics</strong><small>TVC quảng cáo, motion 2D &amp; hậu kỳ thương mại</small></div>
+              <div class="toc-pg">P. 08</div>
+            </a>
+            <a class="toc-row" href="#sec-07">
+              <div class="toc-num">07</div>
+              <div class="toc-name"><strong>AI Creative Projects</strong><small>Video AI Motion, nhân vật mascot &amp; workflow sáng tạo</small></div>
+              <div class="toc-pg">P. 08</div>
+            </a>
+            <a class="toc-row" href="#sec-08">
+              <div class="toc-num">08</div>
+              <div class="toc-name"><strong>Content &amp; Social Video</strong><small>Phát triển kênh &amp; sản xuất chuỗi video 9:16 đa nền tảng</small></div>
+              <div class="toc-pg">P. 09</div>
+            </a>
+          </div>
+        </div>
+
+        <div class="toc-foot"><span>LÂM QUỐC VƯƠNG PORTFOLIO</span><span>PAGE 03 / 10</span></div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 04: 01 COMMERCIAL & ADVERTISING ==================== -->
+    <section class="page" id="sec-01">
+      <div class="p-head"><strong>CATEGORY 01</strong><span>COMMERCIAL &amp; ADVERTISING DESIGN</span></div>
+      <div class="cat-header">
+        <h2 class="cat-title">01 · Commercial &amp; <em>Advertising.</em></h2>
+        <p class="cat-sub">Thiết kế hình ảnh quảng cáo sản phẩm công nghệ, màn hình và thiết bị doanh nghiệp với ánh sáng studio rõ nét.</p>
+        <div class="cat-meta">
           <div><small>Thương hiệu</small><b>ASUS ProArt · HP · Chính Nhân</b></div>
           <div><small>Thời gian</small><b>2023 — 2026</b></div>
-          <div><small>Phạm vi</small><b>Key Visual · Product Banner · Retouching</b></div>
+          <div><small>Phạm vi</small><b>Key Visual · Product Banner · Retouch</b></div>
           <div><small>Công cụ</small><b>Photoshop · Illustrator · AI Image</b></div>
         </div>
       </div>
-      <div class="art-grid cols-2">
-        <figure class="art-card span-2 h-hero" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/01-commercial/media-13.jpg" alt="ASUS ProArt 20/11 Key Visual"></div>
-          <figcaption class="art-cap"><strong>ASUS ProArt &amp; NUC — Key Visual 20/11</strong><span>KEY VISUAL</span></figcaption>
+      <div class="ex-grid c2">
+        <figure class="ex-item span-2 h-hero">
+          <div class="ex-img-box"><img src="assets/works/01-commercial/media-13.jpg" alt="ASUS ProArt 20/11 Key Visual"></div>
+          <figcaption class="ex-cap"><strong>ASUS ProArt &amp; NUC — Key Visual 20/11</strong><span>KEY VISUAL</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/01-commercial/media-04.jpg" alt="ASUS ProArt PA248QFV"></div>
-          <figcaption class="art-cap"><strong>ASUS ProArt PA248QFV — Hiển thị sắc nét</strong><span>MONITOR AD</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/01-commercial/media-04.jpg" alt="ASUS ProArt PA248QFV"></div>
+          <figcaption class="ex-cap"><strong>ASUS ProArt PA248QFV — Hiển thị sắc nét</strong><span>MONITOR AD</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/01-commercial/media-05.jpg" alt="ASUS ProArt PA278QGV"></div>
-          <figcaption class="art-cap"><strong>ASUS ProArt PA278QGV — Chuẩn màu trọn cảm hứng</strong><span>STUDIO VISUAL</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/01-commercial/media-05.jpg" alt="ASUS ProArt PA278QGV"></div>
+          <figcaption class="ex-cap"><strong>ASUS ProArt PA278QGV — Chuẩn màu trọn cảm hứng</strong><span>STUDIO VISUAL</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/01-commercial/media-06.jpg" alt="ASUS NUC 15 Pro Slim"></div>
-          <figcaption class="art-cap"><strong>ASUS NUC 15 Pro Slim — Nhỏ gọn tối đa</strong><span>MINI PC</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/01-commercial/media-06.jpg" alt="ASUS NUC 15 Pro Slim"></div>
+          <figcaption class="ex-cap"><strong>ASUS NUC 15 Pro Slim — Nhỏ gọn tối đa</strong><span>MINI PC</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/01-commercial/media-10.jpg" alt="HP 280 G9 Desktop"></div>
-          <figcaption class="art-cap"><strong>HP 280 G9 Business Desktop</strong><span>ENTERPRISE PC</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/01-commercial/media-10.jpg" alt="HP 280 G9 Desktop"></div>
+          <figcaption class="ex-cap"><strong>HP 280 G9 Business Desktop</strong><span>ENTERPRISE PC</span></figcaption>
         </figure>
       </div>
-      <div class="p-foot"><span>CATEGORY 01 · COMMERCIAL DESIGN</span><span>PAGE 03 / 09</span></div>
+      <div class="p-foot"><span>CATEGORY 01 · COMMERCIAL DESIGN</span><span>PAGE 04 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 04: 02 MARKETING CAMPAIGN + 04 E-COMMERCE ==================== -->
-    <section class="page">
-      <div class="p-head"><span>SELECTED WORKS / 02 &amp; 04</span><span>MARKETING CAMPAIGN · E-COMMERCE &amp; WEB</span></div>
-      <div class="split-half">
-        <div class="half-block">
-          <div class="half-head">
-            <h3>02 · Marketing Campaign</h3>
+    <!-- ==================== PAGE 05: 02 MARKETING CAMPAIGN & 04 E-COMMERCE ==================== -->
+    <section class="page cream" id="sec-02">
+      <div class="p-head"><strong>CATEGORIES 02 &amp; 04</strong><span>MARKETING CAMPAIGN · E-COMMERCE &amp; WEB</span></div>
+      <div class="split-sec">
+        <div class="split-sec-block">
+          <div class="split-head">
+            <h3>02 · Marketing <em>Campaign.</em></h3>
             <span>FujiHome · ASUS · Logitech · Chính Nhân</span>
           </div>
-          <div class="art-grid cols-2">
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/02-campaign/media-02.jpg" alt="Black Friday Campaign"></div>
-              <figcaption class="art-cap"><strong>Black Friday — Build cấu hình giảm linh đình</strong><span>SEASONAL</span></figcaption>
+          <div class="ex-grid c2">
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="assets/works/02-campaign/media-02.jpg" alt="Black Friday Campaign"></div>
+              <figcaption class="ex-cap"><strong>Black Friday — Build cấu hình giảm linh đình</strong><span>SEASONAL</span></figcaption>
             </figure>
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/02-campaign/media-03.jpg" alt="Christmas ASUS NUC"></div>
-              <figcaption class="art-cap"><strong>Giáng Sinh — ASUS NUC 15 Series</strong><span>CHRISTMAS</span></figcaption>
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="assets/works/02-campaign/media-03.jpg" alt="Christmas ASUS NUC"></div>
+              <figcaption class="ex-cap"><strong>Giáng Sinh — ASUS NUC 15 Series</strong><span>CHRISTMAS</span></figcaption>
             </figure>
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/02-campaign/media-05.jpg" alt="Halloween Logitech"></div>
-              <figcaption class="art-cap"><strong>Halloween — Logitech Giải pháp hội họp</strong><span>HALLOWEEN</span></figcaption>
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="assets/works/02-campaign/media-05.jpg" alt="Halloween Logitech"></div>
+              <figcaption class="ex-cap"><strong>Halloween — Logitech Giải pháp hội họp</strong><span>HALLOWEEN</span></figcaption>
             </figure>
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/02-campaign/media-01.jpg" alt="FujiHome Campaign"></div>
-              <figcaption class="art-cap"><strong>FujiHome — Gia dụng chính hãng giá tốt</strong><span>CAMPAIGN</span></figcaption>
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="assets/works/02-campaign/media-01.jpg" alt="FujiHome Campaign"></div>
+              <figcaption class="ex-cap"><strong>FujiHome — Gia dụng chính hãng giá tốt</strong><span>CAMPAIGN</span></figcaption>
             </figure>
           </div>
         </div>
 
-        <div class="half-block" style="border-top:1px solid var(--line);padding-top:10px;">
-          <div class="half-head">
-            <h3>04 · E-commerce &amp; Website Design</h3>
+        <div class="split-sec-block" id="sec-04">
+          <div class="split-head">
+            <h3>04 · E-commerce &amp; <em>Website UI.</em></h3>
             <span>Chính Nhân · Nguyễn Kim Computer</span>
           </div>
-          <div class="art-grid cols-3">
-            <figure class="art-card h-sm" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/04-ecommerce/media-01.jpg" alt="Black Friday Pop-up"></div>
-              <figcaption class="art-cap"><strong>Black Friday Web Pop-up</strong><span>UI / WEB</span></figcaption>
+          <div class="ex-grid c3">
+            <figure class="ex-item h-sm">
+              <div class="ex-img-box"><img src="assets/works/04-ecommerce/media-01.jpg" alt="Black Friday Pop-up"></div>
+              <figcaption class="ex-cap"><strong>Black Friday Web Pop-up</strong><span>UI / WEB</span></figcaption>
             </figure>
-            <figure class="art-card h-sm" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/04-ecommerce/media-05.jpg" alt="Noel Pop-up"></div>
-              <figcaption class="art-cap"><strong>Nguyễn Kim — Noel Pop-up</strong><span>E-COMMERCE</span></figcaption>
+            <figure class="ex-item h-sm">
+              <div class="ex-img-box"><img src="assets/works/04-ecommerce/media-05.jpg" alt="Noel Pop-up"></div>
+              <figcaption class="ex-cap"><strong>Nguyễn Kim — Noel Pop-up</strong><span>E-COMMERCE</span></figcaption>
             </figure>
-            <figure class="art-card h-sm" style="margin:0;">
-              <div class="art-frame"><img src="assets/works/04-ecommerce/media-03.jpg" alt="Noel E-commerce Banner"></div>
-              <figcaption class="art-cap"><strong>Chính Nhân — Noel Banner</strong><span>WEBSITE</span></figcaption>
+            <figure class="ex-item h-sm">
+              <div class="ex-img-box"><img src="assets/works/04-ecommerce/media-03.jpg" alt="Chính Nhân Noel Banner"></div>
+              <figcaption class="ex-cap"><strong>Chính Nhân — Noel Banner</strong><span>WEBSITE</span></figcaption>
             </figure>
           </div>
         </div>
       </div>
-      <div class="p-foot"><span>CATEGORIES 02 &amp; 04 · CAMPAIGN &amp; WEB</span><span>PAGE 04 / 09</span></div>
+      <div class="p-foot"><span>CATEGORIES 02 &amp; 04 · CAMPAIGN &amp; WEB</span><span>PAGE 05 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 05: 03 SOCIAL MEDIA DESIGN ==================== -->
-    <section class="page">
-      <div class="p-head"><span>SELECTED WORKS / 03</span><span>MADE TO STOP THE SCROLL · SOCIAL MEDIA</span></div>
-      <div>
-        <h2 class="p-title">03 · Social Media <em>Design.</em></h2>
-        <p class="p-sub">Hệ thống bài đăng mạng xã hội, Social Album và Product Banner tối ưu giữ chân người xem trên từng nền tảng số.</p>
-        <div class="meta-strip">
+    <!-- ==================== PAGE 06: 03 SOCIAL MEDIA DESIGN ==================== -->
+    <section class="page" id="sec-03">
+      <div class="p-head"><strong>CATEGORY 03</strong><span>MADE TO STOP THE SCROLL · SOCIAL MEDIA</span></div>
+      <div class="cat-header">
+        <h2 class="cat-title">03 · Social Media <em>Design.</em></h2>
+        <p class="cat-sub">Hệ thống bài đăng mạng xã hội, Social Album và Product Banner tối ưu giữ chân người xem trên nền tảng số.</p>
+        <div class="cat-meta">
           <div><small>Thương hiệu</small><b>Nguyễn Kim · HP · Ricoh · Chính Nhân · SM · SP · Wanbo</b></div>
           <div><small>Thời gian</small><b>2023 — 2026</b></div>
           <div><small>Phạm vi</small><b>Social Album · Product Banner · Templates</b></div>
           <div><small>Công cụ</small><b>Photoshop · Canva · CapCut · ChatGPT</b></div>
         </div>
       </div>
-      <div class="art-grid cols-3">
-        <figure class="art-card span-2 h-hero" style="margin:0;grid-column:1 / span 2;">
-          <div class="art-frame"><img src="assets/works/03-social/hp-officejet-pro-9730.jpg" alt="HP OfficeJet Pro 9730"></div>
-          <figcaption class="art-cap"><strong>HP OfficeJet Pro 9730 (537P5C) — Hero Social Post</strong><span>NGUYỄN KIM × HP</span></figcaption>
+      <div class="ex-grid c3">
+        <figure class="ex-item span-2 h-hero" style="grid-column:1 / span 2;">
+          <div class="ex-img-box"><img src="assets/works/03-social/hp-officejet-pro-9730.jpg" alt="HP OfficeJet Pro 9730"></div>
+          <figcaption class="ex-cap"><strong>HP OfficeJet Pro 9730 (537P5C) — Hero Social Post</strong><span>NGUYỄN KIM × HP</span></figcaption>
         </figure>
-        <figure class="art-card h-hero" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/media-03.jpg" alt="HP Poly Social Album"></div>
-          <figcaption class="art-cap"><strong>HP Poly — Social Album</strong><span>ALBUM</span></figcaption>
+        <figure class="ex-item h-hero">
+          <div class="ex-img-box"><img src="assets/works/03-social/media-03.jpg" alt="HP Poly Social Album"></div>
+          <figcaption class="ex-cap"><strong>HP Poly — Social Album</strong><span>ALBUM</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/ricoh-sp-2230.jpg" alt="Ricoh SP-2230"></div>
-          <figcaption class="art-cap"><strong>Ricoh SP-2230</strong><span>SCANNER</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/ricoh-sp-2230.jpg" alt="Ricoh SP-2230"></div>
+          <figcaption class="ex-cap"><strong>Ricoh SP-2230</strong><span>SCANNER</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/hp-probook-blue.jpg" alt="HP ProBook"></div>
-          <figcaption class="art-cap"><strong>HP ProBook — Văn phòng mới</strong><span>LAPTOP</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/hp-probook-blue.jpg" alt="HP ProBook"></div>
+          <figcaption class="ex-cap"><strong>HP ProBook — Văn phòng mới</strong><span>LAPTOP</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/silicon-power-ddr5.jpg" alt="Silicon Power DDR5"></div>
-          <figcaption class="art-cap"><strong>Silicon Power DDR5 5600MHz</strong><span>COMPONENTS</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/silicon-power-ddr5.jpg" alt="Silicon Power DDR5"></div>
+          <figcaption class="ex-cap"><strong>Silicon Power DDR5 5600MHz</strong><span>COMPONENTS</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/wanbo-dali-1.jpg" alt="Wanbo Dali 1"></div>
-          <figcaption class="art-cap"><strong>Wanbo Dali 1 — Máy chiếu</strong><span>ACCESSORIES</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/wanbo-dali-1.jpg" alt="Wanbo Dali 1"></div>
+          <figcaption class="ex-cap"><strong>Wanbo Dali 1 — Máy chiếu</strong><span>ACCESSORIES</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/hp-15-ultra7.jpg" alt="HP 15 Ultra 7"></div>
-          <figcaption class="art-cap"><strong>HP 15 Ultra 7 — Hiệu năng</strong><span>LAPTOP</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/hp-15-ultra7.jpg" alt="HP 15 Ultra 7"></div>
+          <figcaption class="ex-cap"><strong>HP 15 Ultra 7 — Hiệu năng</strong><span>LAPTOP</span></figcaption>
         </figure>
-        <figure class="art-card h-sm" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/03-social/media-02.jpg" alt="Ricoh Giáng Sinh Album"></div>
-          <figcaption class="art-cap"><strong>Giáng Sinh — Ricoh SP</strong><span>SEASONAL ALBUM</span></figcaption>
+        <figure class="ex-item h-sm">
+          <div class="ex-img-box"><img src="assets/works/03-social/media-02.jpg" alt="Ricoh Giáng Sinh Album"></div>
+          <figcaption class="ex-cap"><strong>Giáng Sinh — Ricoh SP</strong><span>SEASONAL ALBUM</span></figcaption>
         </figure>
       </div>
-      <div class="p-foot"><span>CATEGORY 03 · SOCIAL MEDIA DESIGN</span><span>PAGE 05 / 09</span></div>
+      <div class="p-foot"><span>CATEGORY 03 · SOCIAL MEDIA DESIGN</span><span>PAGE 06 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 06: 05 EVENT & PRINT DESIGN ==================== -->
-    <section class="page">
-      <div class="p-head"><span>SELECTED WORKS / 05</span><span>EVENT &amp; PRINT POSM DESIGN</span></div>
-      <div>
-        <h2 class="p-title">05 · Event &amp; <em>Print Design.</em></h2>
-        <p class="p-sub">Trọn bộ nhận diện sự kiện &amp; in ấn khổ lớn: Backdrop sân khấu 7m×4m, màn hình LED, standee, photobooth và cổng chào.</p>
-        <div class="meta-strip">
+    <!-- ==================== PAGE 07: 05 EVENT & PRINT DESIGN ==================== -->
+    <section class="page cream" id="sec-05">
+      <div class="p-head"><strong>CATEGORY 05</strong><span>EVENT &amp; LARGE-FORMAT PRINT POSM</span></div>
+      <div class="cat-header">
+        <h2 class="cat-title">05 · Event &amp; <em>Print Design.</em></h2>
+        <p class="cat-sub">Trọn bộ nhận diện sự kiện doanh nghiệp &amp; in ấn khổ lớn: Backdrop 7m×4m, màn hình LED, Gala Dinner và cổng chào.</p>
+        <div class="cat-meta">
           <div><small>Thương hiệu</small><b>Dell · Autodesk · TechData · Nguyễn Kim</b></div>
           <div><small>Thời gian</small><b>2023 — 2026</b></div>
           <div><small>Phạm vi</small><b>Backdrop · LED Screen · Large Print · POSM</b></div>
           <div><small>Công cụ</small><b>Illustrator · Photoshop · After Effects</b></div>
         </div>
       </div>
-      <div class="art-grid cols-2">
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-01.jpg" alt="AI Trong Kỷ Nguyên Số"></div>
-          <figcaption class="art-cap"><strong>AI Trong Kỷ Nguyên Số — Key Visual</strong><span>CONFERENCE</span></figcaption>
+      <div class="ex-grid c2">
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-01.jpg" alt="AI Trong Kỷ Nguyên Số"></div>
+          <figcaption class="ex-cap"><strong>AI Trong Kỷ Nguyên Số — Key Visual</strong><span>CONFERENCE</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-06.jpg" alt="LED Stage"></div>
-          <figcaption class="art-cap"><strong>Màn hình LED Sân khấu chính</strong><span>LED STAGE</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-06.jpg" alt="LED Stage"></div>
+          <figcaption class="ex-cap"><strong>Màn hình LED Sân khấu chính</strong><span>LED STAGE</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-12.jpg" alt="Pickleball Backdrop 7x4m"></div>
-          <figcaption class="art-cap"><strong>Pickleball Nguyễn Kim — Backdrop 7m×4m</strong><span>LARGE PRINT</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-12.jpg" alt="Pickleball Backdrop 7x4m"></div>
+          <figcaption class="ex-cap"><strong>Pickleball Nguyễn Kim — Backdrop 7m×4m</strong><span>LARGE PRINT</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-13.jpg" alt="Gala Dinner Backdrop"></div>
-          <figcaption class="art-cap"><strong>Gala Dinner Pickleball 4m×2.5m</strong><span>GALA STAGE</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-13.jpg" alt="Gala Dinner Backdrop"></div>
+          <figcaption class="ex-cap"><strong>Gala Dinner Pickleball 4m×2.5m</strong><span>GALA STAGE</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-02.jpg" alt="Backdrop đón khách"></div>
-          <figcaption class="art-cap"><strong>Backdrop Đón Khách — AI Kỷ Nguyên Số</strong><span>EVENT</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-02.jpg" alt="Backdrop đón khách"></div>
+          <figcaption class="ex-cap"><strong>Backdrop Đón Khách — AI Kỷ Nguyên Số</strong><span>EVENT</span></figcaption>
         </figure>
-        <figure class="art-card h-tall" style="margin:0;">
-          <div class="art-frame"><img src="assets/works/05-event/media-10.jpg" alt="Cổng chào Tết"></div>
-          <figcaption class="art-cap"><strong>Cổng Chào Tết Sự Kiện</strong><span>PRINT ARCH</span></figcaption>
+        <figure class="ex-item h-tall">
+          <div class="ex-img-box"><img src="assets/works/05-event/media-10.jpg" alt="Cổng chào Tết"></div>
+          <figcaption class="ex-cap"><strong>Cổng Chào Tết Sự Kiện</strong><span>PRINT ARCH</span></figcaption>
         </figure>
       </div>
-      <div class="p-foot"><span>CATEGORY 05 · EVENT &amp; PRINT POSM</span><span>PAGE 06 / 09</span></div>
+      <div class="p-foot"><span>CATEGORY 05 · EVENT &amp; PRINT POSM</span><span>PAGE 07 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 07: 06 VIDEO & MOTION + 07 AI CREATIVE ==================== -->
-    <section class="page">
-      <div class="p-head"><span>SELECTED WORKS / 06 &amp; 07</span><span>VIDEO MOTION GRAPHICS · AI CREATIVE PROJECTS</span></div>
-      <div class="split-half">
-        <div class="half-block">
-          <div class="half-head">
-            <h3>06 · Video &amp; Motion Graphics</h3>
-            <span>BIDV · Bầu LPI · TikTok Story · After Effects &amp; Premiere</span>
+    <!-- ==================== PAGE 08: 06 VIDEO & MOTION + 07 AI CREATIVE ==================== -->
+    <section class="page" id="sec-06">
+      <div class="p-head"><strong>CATEGORIES 06 &amp; 07</strong><span>VIDEO MOTION GRAPHICS · AI CREATIVE PROJECTS</span></div>
+      <div class="split-sec">
+        <div class="split-sec-block">
+          <div class="split-head">
+            <h3>06 · Video &amp; <em>Motion Graphics.</em></h3>
+            <span>BIDV · Bầu LPI · After Effects &amp; Premiere Pro</span>
           </div>
-          <div class="art-grid cols-2">
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="portfolio-pdf/posters/video-01.jpg" alt="Commercial Motion Video"></div>
-              <figcaption class="art-cap"><strong>Motion Graphics &amp; Commercial TVC 16:9</strong><span>MOTION VIDEO</span></figcaption>
+          <div class="ex-grid c2">
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="portfolio-pdf/posters/video-01.jpg" alt="Commercial Motion Video"></div>
+              <figcaption class="ex-cap"><strong>Motion Graphics &amp; Commercial TVC 16:9</strong><span>MOTION VIDEO</span></figcaption>
             </figure>
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="portfolio-pdf/posters/video-02.jpg" alt="BIDV Cashback Motion"></div>
-              <figcaption class="art-cap"><strong>BIDV Cashback — 2D Explainer Motion</strong><span>TVC / 2D</span></figcaption>
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="portfolio-pdf/posters/video-02.jpg" alt="BIDV Cashback Motion"></div>
+              <figcaption class="ex-cap"><strong>BIDV Cashback — 2D Explainer Motion</strong><span>TVC / 2D</span></figcaption>
             </figure>
           </div>
         </div>
 
-        <div class="half-block" style="border-top:1px solid var(--line);padding-top:10px;">
-          <div class="half-head">
-            <h3>07 · AI Creative Projects</h3>
+        <div class="split-sec-block" id="sec-07">
+          <div class="split-head">
+            <h3>07 · AI Creative <em>Projects.</em></h3>
             <span>SG.CR · R&amp;D · ChatGPT · Claude · Grok AI · Antigravity</span>
           </div>
-          <div class="art-grid cols-2">
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="portfolio-pdf/posters/ai-01.jpg" alt="AI Video 40K Milestone"></div>
-              <figcaption class="art-cap"><strong>Người Dẫn Truyện — 40K Follower AI Motion</strong><span>GROK AI</span></figcaption>
+          <div class="ex-grid c2">
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="portfolio-pdf/posters/ai-01.jpg" alt="AI Video 40K Milestone"></div>
+              <figcaption class="ex-cap"><strong>Người Dẫn Truyện — 40K Follower AI Motion</strong><span>GROK AI</span></figcaption>
             </figure>
-            <figure class="art-card h-med" style="margin:0;">
-              <div class="art-frame"><img src="portfolio-pdf/posters/ai-02.jpg" alt="SG.CR 20/10 AI Video"></div>
-              <figcaption class="art-cap"><strong>SG.CR Xe Điện Xứ Dừa — 20/10 Mascot Motion</strong><span>AI MOTION</span></figcaption>
+            <figure class="ex-item h-med">
+              <div class="ex-img-box"><img src="portfolio-pdf/posters/ai-02.jpg" alt="SG.CR 20/10 AI Video"></div>
+              <figcaption class="ex-cap"><strong>SG.CR Xe Điện Xứ Dừa — 20/10 Mascot Motion</strong><span>AI MOTION</span></figcaption>
             </figure>
-            <figure class="art-card h-sm" style="margin:0;">
-              <div class="art-frame" style="background:#050B06;"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg" alt="SG.CR Coming Soon"></div>
-              <figcaption class="art-cap"><strong>SG.CR Electric — Coming Soon Teaser 9:16</strong><span>AI TEASER</span></figcaption>
+            <figure class="ex-item h-sm">
+              <div class="ex-img-box" style="background:#050B06;"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg" alt="SG.CR Coming Soon"></div>
+              <figcaption class="ex-cap"><strong>SG.CR Electric — Coming Soon Teaser 9:16</strong><span>AI TEASER</span></figcaption>
             </figure>
-            <figure class="art-card h-sm" style="margin:0;">
-              <div class="art-frame"><img src="assets/project-07.jpg" alt="AI Creative Studio"></div>
-              <figcaption class="art-cap"><strong>AI Creative Studio &amp; Workflow 3D</strong><span>SYSTEM 3D</span></figcaption>
+            <figure class="ex-item h-sm">
+              <div class="ex-img-box"><img src="assets/project-07.jpg" alt="AI Creative Studio"></div>
+              <figcaption class="ex-cap"><strong>AI Creative Studio &amp; Workflow 3D</strong><span>SYSTEM 3D</span></figcaption>
             </figure>
           </div>
         </div>
       </div>
-      <div class="p-foot"><span>CATEGORIES 06 &amp; 07 · VIDEO &amp; AI CREATIVE</span><span>PAGE 07 / 09</span></div>
+      <div class="p-foot"><span>CATEGORIES 06 &amp; 07 · VIDEO &amp; AI CREATIVE</span><span>PAGE 08 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 08: 08 CONTENT CREATION & SOCIAL VIDEO ==================== -->
-    <section class="page dark-page">
-      <div class="p-head"><span>SELECTED WORKS / 08 · FROM IDEAS TO SOCIAL STORIES</span><span>CONTENT CREATION &amp; SOCIAL VIDEO</span></div>
+    <!-- ==================== PAGE 09: 08 CONTENT CREATION & SOCIAL VIDEO ==================== -->
+    <section class="page dark-page" id="sec-08">
+      <div class="p-head"><strong>CATEGORY 08 · FROM IDEAS TO SOCIAL STORIES</strong><span>CONTENT CREATION &amp; SOCIAL VIDEO</span></div>
       <div>
-        <h2 class="p-title">08 · Content Creation &amp; <em>Social Video.</em></h2>
-        <p class="p-sub">Sản xuất nội dung toàn trình: Research → Scriptwriting → Production → Video Editing → Social Publishing trên Facebook &amp; TikTok.</p>
+        <h2 class="cat-title">08 · Content Creation &amp; <em>Social Video.</em></h2>
+        <p class="cat-sub">Sản xuất nội dung toàn trình 8 bước: Research → Scriptwriting → Production → Video Editing → Social Publishing trên Facebook &amp; TikTok.</p>
       </div>
-      <div class="wf-bar">
-        <div class="wf-pill"><b>01</b>Research</div>
-        <div class="wf-pill"><b>02</b>Ideation</div>
-        <div class="wf-pill"><b>03</b>Script</div>
-        <div class="wf-pill"><b>04</b>Pre-Prod</div>
-        <div class="wf-pill"><b>05</b>Production</div>
-        <div class="wf-pill"><b>06</b>Editing</div>
-        <div class="wf-pill"><b>07</b>Publish</div>
-        <div class="wf-pill"><b>08</b>Optimize</div>
+      <div class="wf8-strip">
+        <div class="wf8-item"><b>01</b>Research</div>
+        <div class="wf8-item"><b>02</b>Ideation</div>
+        <div class="wf8-item"><b>03</b>Script</div>
+        <div class="wf8-item"><b>04</b>Pre-Prod</div>
+        <div class="wf8-item"><b>05</b>Production</div>
+        <div class="wf8-item"><b>06</b>Editing</div>
+        <div class="wf8-item"><b>07</b>Publish</div>
+        <div class="wf8-item"><b>08</b>Optimize</div>
       </div>
-      <div class="brands-pdf">
-        <article class="brand-pdf-card ndt">
+
+      <div class="social-rows">
+        <article class="social-row ndt">
           <div>
-            <div class="bp-info-top">
+            <div class="sr-top">
               <img src="assets/works/08-content/nguoi-dan-truyen/logo.jpg" alt="Người Dẫn Truyện">
               <div><small>01 · CINEMATIC STORYTELLING</small><h4>Người Dẫn Truyện</h4></div>
             </div>
-            <p class="bp-desc">Kể chuyện lịch sử, giai thoại &amp; bí ẩn theo ngôn ngữ điện ảnh 9:16. Phát triển kịch bản, Hook, bối cảnh AI, Voice-over và hậu kỳ trọn gói.</p>
-            <div class="bp-links">TikTok @nguoidantruyen__ (44.3K Followers · 460.8K Likes) · Facebook (951 Followers)</div>
+            <p class="sr-desc">Kể chuyện lịch sử, giai thoại &amp; bí ẩn theo ngôn ngữ điện ảnh 9:16. Phát triển kịch bản, Hook, bối cảnh AI, Voice-over và hậu kỳ trọn gói.</p>
+            <div class="sr-stats">TikTok @nguoidantruyen__ (44.3K Followers · 460.8K Likes) · Facebook (951 Followers)</div>
           </div>
-          <div class="bp-thumbs">
-            <div class="bp-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7625265581427576082.jpg" alt="1.4M"><span>▶ 1.4M</span></div>
-            <div class="bp-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7615561377679215893.jpg" alt="843.1K"><span>▶ 843.1K</span></div>
-            <div class="bp-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7698197372064566534.jpg" alt="753.2K"><span>▶ 753.2K</span></div>
+          <div class="sr-thumbs">
+            <div class="sr-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7625265581427576082.jpg" alt="1.4M"><span>▶ 1.4M</span></div>
+            <div class="sr-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7615561377679215893.jpg" alt="843.1K"><span>▶ 843.1K</span></div>
+            <div class="sr-thumb"><img src="assets/works/08-content/nguoi-dan-truyen/thumbnails/7698197372064566534.jpg" alt="753.2K"><span>▶ 753.2K</span></div>
           </div>
         </article>
 
-        <article class="brand-pdf-card bnnl">
+        <article class="social-row bnnl">
           <div>
-            <div class="bp-info-top">
+            <div class="sr-top">
               <img src="assets/works/08-content/be-nghia-nang-luong/logo.jpg" alt="Bé Nghĩa Năng Lượng">
               <div><small>02 · CHARACTER-DRIVEN SOCIAL</small><h4>Bé Nghĩa Năng Lượng</h4></div>
             </div>
-            <p class="bp-desc">Nhân vật sáng tạo nội dung trẻ trung xoay quanh trải nghiệm thực tế tại hệ thống trạm sạc và xe điện VinFast VF3 / VF5.</p>
-            <div class="bp-links">TikTok @nghia.nang.luong · Facebook Bé Nghĩa Năng Lượng (1,556 Followers)</div>
+            <p class="sr-desc">Nhân vật sáng tạo nội dung trẻ trung xoay quanh trải nghiệm thực tế tại hệ thống trạm sạc và xe điện VinFast VF3 / VF5.</p>
+            <div class="sr-stats">TikTok @nghia.nang.luong · Facebook Bé Nghĩa Năng Lượng (1,556 Followers)</div>
           </div>
-          <div class="bp-thumbs">
-            <div class="bp-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7713907763298225429.jpg" alt="VF3 GTA"><span>VF3 GTA</span></div>
-            <div class="bp-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7709375257441733889.jpg" alt="3.3K+"><span>▶ 3.3K+</span></div>
-            <div class="bp-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7707231639444770049.jpg" alt="17.2K"><span>▶ 17.2K</span></div>
+          <div class="sr-thumbs">
+            <div class="sr-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7713907763298225429.jpg" alt="VF3 GTA"><span>VF3 GTA</span></div>
+            <div class="sr-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7709375257441733889.jpg" alt="3.3K+"><span>▶ 3.3K+</span></div>
+            <div class="sr-thumb"><img src="assets/works/08-content/be-nghia-nang-luong/thumbnails/7707231639444770049.jpg" alt="17.2K"><span>▶ 17.2K</span></div>
           </div>
         </article>
 
-        <article class="brand-pdf-card xdxd">
+        <article class="social-row xdxd">
           <div>
-            <div class="bp-info-top">
+            <div class="sr-top">
               <img src="assets/works/08-content/xe-dien-xu-dua/logo.jpg" alt="Xe Điện Xứ Dừa">
               <div><small>03 · GREEN MOBILITY BRAND</small><h4>Xe Điện Xứ Dừa (SG.CR)</h4></div>
             </div>
-            <p class="bp-desc">Thương hiệu đưa đón &amp; cho thuê xe điện tự lái mang bản sắc xanh hiện đại của miền Tây — Bến Tre. Sản xuất video thương hiệu &amp; mascot.</p>
-            <div class="bp-links">Facebook Xe Điện Xứ Dừa (2,031 Followers)</div>
+            <p class="sr-desc">Thương hiệu đưa đón &amp; cho thuê xe điện tự lái mang bản sắc xanh hiện đại của miền Tây — Bến Tre. Sản xuất video thương hiệu &amp; mascot.</p>
+            <div class="sr-stats">Facebook Xe Điện Xứ Dừa (2,031 Followers)</div>
           </div>
-          <div class="bp-thumbs">
-            <div class="bp-thumb"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg" alt="Coming Soon"><span>9:16 Teaser</span></div>
-            <div class="bp-thumb"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/grok-ai-03.jpg" alt="Limo Green"><span>Limo Green</span></div>
-            <div class="bp-thumb"><img src="portfolio-pdf/posters/ai-02.jpg" alt="20/10 Mascot"><span>20/10 Mascot</span></div>
+          <div class="sr-thumbs">
+            <div class="sr-thumb"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg" alt="Coming Soon"><span>9:16 Teaser</span></div>
+            <div class="sr-thumb"><img src="assets/works/08-content/xe-dien-xu-dua/thumbnails/grok-ai-03.jpg" alt="Limo Green"><span>Limo Green</span></div>
+            <div class="sr-thumb"><img src="portfolio-pdf/posters/ai-02.jpg" alt="20/10 Mascot"><span>20/10 Mascot</span></div>
           </div>
         </article>
       </div>
-      <div class="p-foot"><span>CATEGORY 08 · SOCIAL CONTENT PRODUCTION</span><span>PAGE 08 / 09</span></div>
+      <div class="p-foot"><span>CATEGORY 08 · SOCIAL CONTENT PRODUCTION</span><span>PAGE 09 / 10</span></div>
     </section>
 
-    <!-- ==================== PAGE 09: CLEAN EXECUTIVE CLOSING PAGE (NO LINK GRID) ==================== -->
+    <!-- ==================== PAGE 10: CLEAN THANK YOU & CLOSING ==================== -->
     <section class="page close-page">
-      <div class="p-head"><span>09 — THANK YOU &amp; CONTACT</span><span>LÂM QUỐC VƯƠNG PORTFOLIO</span></div>
+      <div class="p-head"><strong>09 — THANK YOU &amp; CONTACT</strong><span>LÂM QUỐC VƯƠNG PORTFOLIO</span></div>
 
-      <div class="close-center">
+      <div class="close-body">
         <div>
-          <div class="close-eyebrow">AVAILABLE FOR CREATIVE COLLABORATION</div>
+          <div class="close-kicker">READY FOR CREATIVE COLLABORATION</div>
           <h2 class="close-h2">
-            Let's create
-            <em>something extraordinary.</em>
+            THANK YOU FOR VIEWING
+            <em>Let's create something extraordinary.</em>
           </h2>
-          <p class="close-statement">
-            Cảm ơn Quý Anh/Chị đã dành thời gian xem qua Portfolio Lookbook. Rất mong có cơ hội đồng hành
-            cùng đội ngũ Marketing &amp; Creative trong các dự án Thiết kế Đồ họa, Chiến dịch Truyền thông,
-            Sản xuất Video Social Media và Ứng dụng AI Sáng tạo.
+          <p class="close-note">
+            Cảm ơn Quý Anh/Chị đã dành thời gian theo dõi toàn bộ hồ sơ năng lực. Rất mong có cơ hội đồng hành cùng đội ngũ Marketing &amp; Creative trong các dự án Thiết kế Đồ họa, Chiến dịch Truyền thông, Sản xuất Video và Ứng dụng AI Sáng tạo.
           </p>
         </div>
 
-        <div class="close-contact-grid">
-          <div class="cc-item">
-            <small>EMAIL</small>
-            <strong>lamquocvuong0106@gmail.com</strong>
-          </div>
-          <div class="cc-item">
-            <small>PHONE / ZALO</small>
-            <strong>0949 461 106</strong>
-          </div>
-          <div class="cc-item">
-            <small>LOCATION</small>
-            <strong>Thủ Đức, TP. Hồ Chí Minh</strong>
-          </div>
-        </div>
-
-        <div class="close-services">
-          <div class="cs-col">
-            <small>CORE DESIGN SERVICES</small>
-            <p>Advertising Key Visuals · Social Media &amp; Campaign Systems · E-commerce Banners &amp; Landing UI · Event Backdrop &amp; Large-Format POSM.</p>
-          </div>
-          <div class="cs-col">
-            <small>VIDEO &amp; AI CREATIVE</small>
-            <p>2D Motion Graphics &amp; TVC · End-to-End Social Video Storytelling (9:16) · AI Visual Generation, Motion &amp; Creative Workflow Automation.</p>
-          </div>
+        <div class="close-grid">
+          <div><small>EMAIL</small><strong>lamquocvuong0106@gmail.com</strong></div>
+          <div><small>PHONE / ZALO</small><strong>0949 461 106</strong></div>
+          <div><small>LOCATION</small><strong>Thủ Đức, TP. Hồ Chí Minh</strong></div>
         </div>
       </div>
 
-      <div class="p-foot"><span>© 2026 LÂM QUỐC VƯƠNG · GRAPHIC, MULTIMEDIA &amp; AI CREATIVE DESIGNER</span><span>PAGE 09 / 09</span></div>
+      <div class="p-foot"><span>© 2026 LÂM QUỐC VƯƠNG · GRAPHIC, MULTIMEDIA &amp; AI DESIGNER</span><span>PAGE 10 / 10</span></div>
     </section>
 
   </main>
