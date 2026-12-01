@@ -15,7 +15,12 @@
     "muted": "#3F6250"
   },
   "logo": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
-  "cover": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+  "cover": "assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg",
+  "heroThumbs": [
+    "assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg",
+    "assets/works/08-content/xe-dien-xu-dua/thumbnails/grok-ai-03.jpg",
+    "assets/works/08-content/xe-dien-xu-dua/logo.jpg"
+  ],
   "badges": [
     "Automotive Content",
     "Electric Mobility",
@@ -42,8 +47,9 @@
   "featuredPhone": {
     "mediaType": "video",
     "src": "assets/works/07-ai/coming-soon.mp4",
-    "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
-    "badge": "03 · Green Mobility",
+    "poster": "assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg",
+    "badge": "03 · Green EV",
+    "statChip": "2,031 Followers · SG.CR",
     "caption": "SG.CR Electric — Coming Soon Teaser",
     "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
   },
@@ -53,10 +59,11 @@
       "mediaType": "video",
       "aspect": "9:16",
       "src": "assets/works/07-ai/coming-soon.mp4",
-      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/thumbnails/coming-soon.jpg",
       "title": "SG.CR Electric — Coming Soon Teaser Video",
       "subtitle": "9:16 Vertical Brand Motion · Social Reel & Teaser",
       "platform": "Facebook Reels",
+      "verifiedViews": "EV Brand Teaser",
       "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
     },
     {
@@ -64,10 +71,11 @@
       "mediaType": "video",
       "aspect": "4:3",
       "src": "assets/works/07-ai/grok-ai-03.mp4",
-      "poster": "assets/works/08-content/xe-dien-xu-dua/logo.jpg",
+      "poster": "assets/works/08-content/xe-dien-xu-dua/thumbnails/grok-ai-03.jpg",
       "title": "SG.CR VinFast Limo Green — Happy Halloween Mascot",
       "subtitle": "Seasonal Mascot Video · Thương hiệu Xe Điện Xứ Dừa",
       "platform": "Facebook",
+      "verifiedViews": "Seasonal Mascot",
       "externalUrl": "https://www.facebook.com/profile.php?id=61595520689138"
     }
   ]

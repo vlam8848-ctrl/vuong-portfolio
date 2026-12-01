@@ -439,7 +439,7 @@
 
   PROJECTS.forEach((p, idx) => {
     if (!p.manifestUrl) return;
-    fetch(`${p.manifestUrl}?v=content-08-v1`)
+    fetch(`${p.manifestUrl}?v=thumbs-v2`)
       .then((res) => (res.ok ? res.json() : null))
       .then((manifest) => {
         if (!manifest) return;

@@ -1182,12 +1182,14 @@ video {
 .dl-w-no {
   font: 800 clamp(76px, 9.5vw, 140px) var(--hd);
   color: var(--pb);
-  z-index: -1;
+  z-index: 0;
   letter-spacing: -0.05em;
-  line-height: 1;
+  line-height: 0.92;
   position: absolute;
-  top: -0.58em;
+  top: 0;
   right: 0;
+  pointer-events: none;
+  user-select: none;
 }
 
 .dl-w-text small {
@@ -1257,28 +1259,29 @@ video {
 
 .dl-v2 { background: var(--pb); border-radius: 48px; padding: 60px; }
 .dl-v2 .dl-media { grid-column: 2 / 12; }
-.dl-v2 .dl-w-text { grid-column: 2 / 10; }
+.dl-v2 .dl-w-text { grid-column: 2 / 12; padding-right: clamp(90px, 14vw, 190px); }
 .dl-v2 .dl-w-badge3d { left: -24px; right: auto; }
-.dl-v2 .dl-w-no { color: #ffffff95; z-index: 0; }
+.dl-v2 .dl-w-no { color: rgba(25, 68, 196, 0.14); z-index: 0; top: 0; right: 0; }
 
 .dl-v3 .dl-media { grid-column: 1 / 7; transform: rotate(-2.5deg); }
-.dl-v3 .dl-w-text { background: var(--pb); border-radius: 30px; grid-column: 7 / 13; padding: 30px; transform: rotate(1.5deg); }
-.dl-v3 .dl-w-no { color: #ffffffb0; z-index: 0; right: 16px; top: -0.35em; }
+.dl-v3 .dl-w-text { background: var(--pb); border-radius: 30px; grid-column: 7 / 13; padding: 30px; transform: rotate(1.5deg); overflow: hidden; }
+.dl-v3 .dl-w-no { color: #ffffffb0; z-index: 0; right: 18px; top: 10px; }
 
 .dl-v4 { color: #fff; background: linear-gradient(155deg, #0f172a, #1d4ed8); border-radius: 48px; padding: 60px; }
 .dl-v4 .dl-media { grid-column: 1 / 13; }
 .dl-v4 .dl-mask { aspect-ratio: 16 / 9; }
-.dl-v4 .dl-w-text { grid-column: 1 / 9; }
-.dl-v4 .dl-w-text p { color: #ffffffcc; }
-.dl-v4 .dl-w-no { color: #ffffff1f; z-index: 0; }
+.dl-v4 .dl-w-text { grid-column: 1 / 13; padding-right: clamp(96px, 15vw, 200px); }
+.dl-v4 .dl-w-text h3 { max-width: 780px; }
+.dl-v4 .dl-w-text p { color: #ffffffcc; max-width: 640px; }
+.dl-v4 .dl-w-no { color: rgba(255, 255, 255, 0.18); z-index: 0; top: 0; right: 0; }
 .dl-v4 .dl-w-btn { border-color: #fff; color: #fff; }
 .dl-v4 .dl-w-btn:hover { color: var(--butter); }
 
 .dl-v5 .dl-media { grid-column: 3 / 11; }
-.dl-v5 .dl-w-text { text-align: center; grid-column: 3 / 11; }
+.dl-v5 .dl-w-text { text-align: center; grid-column: 2 / 12; }
 .dl-v5 .dl-w-text p { margin-left: auto; margin-right: auto; }
 .dl-v5 .dl-w-btn { margin: 0 auto; }
-.dl-v5 .dl-w-no { text-align: center; left: 0; right: 0; }
+.dl-v5 .dl-w-no { text-align: right; left: auto; right: 0; top: 0; }
 
 /* ---------- Case Study Modal & Multi-Media Gallery ---------- */
 .dl-case {
@@ -2202,6 +2205,8 @@ video {
 
   .dl-wk { display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
   .dl-v2, .dl-v4 { border-radius: 30px; padding: 24px; }
+  .dl-v2 .dl-w-text, .dl-v4 .dl-w-text { padding-right: 0; }
+  .dl-w-no { font-size: clamp(54px, 15vw, 88px); top: -4px; right: 0; }
   .dl-v3 .dl-media, .dl-v3 .dl-w-text { transform: none; }
   .dl-v4 .dl-mask { aspect-ratio: 16 / 9; }
   .dl-v5 .dl-w-text { text-align: left; }

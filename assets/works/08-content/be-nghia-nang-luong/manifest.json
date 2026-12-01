@@ -15,7 +15,12 @@
     "muted": "#51617F"
   },
   "logo": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
-  "cover": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+  "cover": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7709375257441733889.jpg",
+  "heroThumbs": [
+    "assets/works/08-content/be-nghia-nang-luong/thumbnails/7709375257441733889.jpg",
+    "assets/works/08-content/be-nghia-nang-luong/thumbnails/7707231639444770049.jpg",
+    "assets/works/08-content/be-nghia-nang-luong/thumbnails/7678308989402090773.jpg"
+  ],
   "badges": [
     "Character-based Content",
     "Creative Storytelling",
@@ -47,8 +52,10 @@
   },
   "featuredPhone": {
     "mediaType": "image",
-    "src": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
-    "badge": "02 · Character Content",
+    "src": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7713907763298225429.jpg",
+    "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7713907763298225429.jpg",
+    "badge": "02 · 41.4K Views",
+    "statChip": "1.5K+ FB Followers · EV Series",
     "caption": "Series Khắc Phục Lỗi Xe Điện 🔧⚡",
     "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
   },
@@ -57,34 +64,89 @@
       "id": "bnnl-series-loi-xe-dien",
       "mediaType": "link-card",
       "aspect": "9:16",
-      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7678308989402090773.jpg",
       "title": "Series – Khắc Phục Lỗi Xe Điện 🔧⚡ (Pinned)",
       "subtitle": "Nội dung thực tế tại trạm sạc · Xem trên TikTok",
       "platform": "TikTok",
-      "verifiedViews": "41.4K views (TikTok)",
+      "verifiedViews": "41.4K views",
       "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7678308989402090773"
     },
     {
       "id": "bnnl-doi-tram-sac",
       "mediaType": "link-card",
       "aspect": "9:16",
-      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7707231639444770049.jpg",
       "title": "Nay Định Đổi Trạm Sạc, Mà Cuối Cùng Vẫn Không Thoát Được! 🤣⚡",
       "subtitle": "Social Entertainment · Xem trên TikTok",
       "platform": "TikTok",
-      "verifiedViews": "17.1K views (TikTok)",
+      "verifiedViews": "17.2K views",
       "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707231639444770049"
     },
     {
       "id": "bnnl-vf5-tap2",
       "mediaType": "link-card",
       "aspect": "9:16",
-      "poster": "assets/works/08-content/be-nghia-nang-luong/logo.jpg",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7709375257441733889.jpg",
       "title": "Series Khắc Phục Lỗi Xe Điện | Tập 2: VF5 Bị Đơ Màn Hình, Ngậm Súng Sạc",
       "subtitle": "Hướng dẫn thực tế · Xem trên TikTok",
       "platform": "TikTok",
-      "verifiedViews": "3.3K views (TikTok)",
+      "verifiedViews": "3.3K+ views",
       "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7709375257441733889"
+    },
+    {
+      "id": "bnnl-tram-sac-cn2",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7712697263612546324.jpg",
+      "title": "⚡ Trạm Sạc Xứ Dừa CN2 Lên Sóng — Phú Khương, Vĩnh Long",
+      "subtitle": "Giới thiệu địa điểm trạm sạc · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "544 views",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7712697263612546324"
+    },
+    {
+      "id": "bnnl-vf3-gta",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7713907763298225429.jpg",
+      "title": "GTA Phiên Bản Việt Nam: Không Cần Siêu Xe, VF3 Là Đủ Cháy! 🔥",
+      "subtitle": "Creative Entertainment · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "167 views",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7713907763298225429"
+    },
+    {
+      "id": "bnnl-liveshow-tram-sac",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7710239416031300884.jpg",
+      "title": "Sếp Kêu Nghĩ Cách Thu Hút Khách Tới Trạm Sạc… Nghĩa Mở Liveshow Tại Chỗ 🤣🎷",
+      "subtitle": "Trend Comedy · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "432 views",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7710239416031300884"
+    },
+    {
+      "id": "bnnl-tram-sac-lua-chon",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7707883924575259924.jpg",
+      "title": "Tưởng Là Trạm Sạc Duy Nhất Của Chị… Ai Dè Chỉ Là Một Trong Những Lựa Chọn! 🤡🔋",
+      "subtitle": "Social Entertainment · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "2.8K+ views",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7707883924575259924"
+    },
+    {
+      "id": "bnnl-hung-vuong-checkin",
+      "mediaType": "link-card",
+      "aspect": "9:16",
+      "poster": "assets/works/08-content/be-nghia-nang-luong/thumbnails/7706402928705178900.jpg",
+      "title": "⚡ Đi Xe Điện Ở Bến Tre, Sạc Ở Đâu? Check-in Trạm Sạc Xứ Dừa #1",
+      "subtitle": "Local Mobility Guide · Xem trên TikTok",
+      "platform": "TikTok",
+      "verifiedViews": "1.2K+ views",
+      "externalUrl": "https://www.tiktok.com/@nghia.nang.luong/video/7706402928705178900"
     }
   ]
 }
